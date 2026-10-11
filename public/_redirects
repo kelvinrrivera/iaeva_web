@@ -1,0 +1,44 @@
+# Redirecciones de Cloudflare Pages.
+#
+# Las URLs que salen del sitio no se dejan morir en 404: llevan años indexadas, y un 404
+# tira a la basura el posicionamiento que acumularon. Un 301 lo traslada a la página que
+# ocupa su lugar.
+#
+# El orden importa: la primera regla que coincide es la que se aplica.
+
+# ── Versión francesa, retirada ────────────────────────────────────────────────
+#
+# No es nuestro mercado por ahora. Cada página va a su equivalente en castellano —no a la
+# home— porque alguien que buscaba ortoptía no quiere aterrizar en la portada.
+/fr/dental-clinic-assistant        /dental-clinic-assistant        301
+/fr/medical-center-efficiency      /medical-center-efficiency      301
+/fr/ophthalmology-patient-care     /ophthalmology-patient-care     301
+/fr/patient-management-solutions   /patient-management-solutions   301
+/fr/physiotherapy-practice-management /physiotherapy-practice-management 301
+/fr/calculatrice-roi               /calculadora-roi                301
+/fr/politique-de-confidentialite   /politica-de-privacidad         301
+/fr/politique-des-cookies          /politica-de-cookies            301
+/fr/conditions-utilisation         /terminos-y-condiciones         301
+/fr/guide-definitif-ia-sante       /recursos/guia-eficiencia-clinica 301
+/fr/blog                           /blog                           301
+/fr/contact                        /                               301
+/fr                                /                               301
+/fr/*                              /                               301
+
+# ── Contacto, retirado ────────────────────────────────────────────────────────
+#
+# El producto pasó a ser autoservicio: quien llegaba buscando contacto ahora se registra.
+/contacto                          /                               301
+
+# ── Guía antigua ──────────────────────────────────────────────────────────────
+#
+# Estaba en el sitemap pero ya servía el fallback de la SPA, no una página real: llevaba
+# rota desde antes de este despliegue. Se traslada a la guía que sí existe.
+/guia-definitiva-ia-salud          /recursos/guia-eficiencia-clinica 301
+
+# ── Fallback de la SPA ────────────────────────────────────────────────────────
+#
+# Va al final: cualquier ruta no prerenderizada la resuelve el enrutador en el navegador.
+# El 200 es deliberado —no es una redirección, es la misma aplicación— y las páginas
+# reales ya están prerenderizadas, así que esto solo cubre rutas dinámicas.
+/*                                 /index.html                     200
