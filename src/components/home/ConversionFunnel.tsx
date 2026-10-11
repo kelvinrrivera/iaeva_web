@@ -98,7 +98,6 @@ const ConversionFunnel = () => {
               icon={false}
               className="text-sm px-4 py-2"
               dataTestId="funnel-step4-cta"
-              isCalendarButton={true}
             />
           </div>
         </div>
@@ -113,7 +112,6 @@ const ConversionFunnel = () => {
             variant="primary"
             className="px-8 py-4 text-lg"
             dataTestId="funnel-main-cta"
-            isCalendarButton={true}
           />
         </div>
       </div>

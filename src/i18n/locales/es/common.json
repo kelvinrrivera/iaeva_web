@@ -6,8 +6,8 @@
     "roi_calculator": "Calculadora ROI",
     "tools": "Recursos",
     "blog": "Blog",
-    "contact": "Contacto",
-    "contact_us": "Contáctanos",
+    "contact": "Empezar",
+    "contact_us": "Probar gratis",
     "useful_links": "Enlaces útiles",
     "dental_clinic": "Clínicas dentales",
     "physiotherapy": "Fisioterapia",
@@ -44,4 +44,4 @@
     "site_name": "IAEVA - Asistente Virtual Inteligente para Sector Salud"
   },
   "loading": "Cargando..."
-} 
+}

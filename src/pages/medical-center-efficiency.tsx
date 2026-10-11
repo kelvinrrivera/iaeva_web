@@ -76,7 +76,6 @@ const MedicalCenterEfficiency = () => {
                 text="Solicitar demo" 
                 path={SIGNUP_URL} 
                 variant="primary"
-                isCalendarButton={true}
               />
               <CTAButton 
                 className="px-6 py-3 rounded-full text-cyan-600 text-dark font-medium hover:bg-green-50 transition-colors"
@@ -331,7 +330,6 @@ const MedicalCenterEfficiency = () => {
               text="Solicitar demostración" 
               path={SIGNUP_URL} 
               variant="white"
-              isCalendarButton={true}
             />
             <CTAButton 
               className="px-8 py-3 rounded-full border border-white text-white font-medium hover:bg-opacity-10 hover:bg-white transition-colors"

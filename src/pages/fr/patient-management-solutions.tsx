@@ -58,7 +58,7 @@ const PatientManagementSolutionsFR = () => {
                 className="px-6 py-3 rounded-full text-white font-medium bg-gradient-to-r from-iaeva-blue to-iaeva-purple hover:opacity-90 transition-opacity"
                 text={t('solutions:common.cta.request_demo')}
                 path="/fr/contact"
-                variant="primary" isCalendarButton={true}
+                variant="primary"
               />
               <CTAButton
                 className="px-6 py-3 rounded-full border border-blue-500 text-blue-600 font-medium hover:bg-blue-50 transition-colors"
@@ -414,7 +414,7 @@ const PatientManagementSolutionsFR = () => {
                 className="px-8 py-4 rounded-full text-white font-medium bg-gradient-to-r from-iaeva-blue to-iaeva-purple hover:opacity-90 transition-opacity text-lg"
                 text={t('solutions:patient_management.cta.button')}
                 path="/fr/contact"
-                variant="primary" isCalendarButton={true}
+                variant="primary"
               />
               <CTAButton
                 className="px-8 py-4 rounded-full border border-blue-500 text-blue-600 font-medium hover:bg-blue-50 transition-colors text-lg"

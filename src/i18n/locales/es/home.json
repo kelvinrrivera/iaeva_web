@@ -10,10 +10,10 @@
   "hero": {
     "badge": "Nueva Generación",
     "title": "Asistente virtual IA para automatizar citas médicas sin perder el control humano",
-    "description": "Gestiona citas y atención al paciente 24/7 desde WhatsApp, web y teléfono, mientras tu equipo se enfoca en la atención clínica.",
-    "cta_primary": "Ver cómo funciona",
-    "cta_secondary": "Leer la guía estratégica",
-    "trust_line": "Solución de nueva generación, lanzada recientemente y diseñada para integrarse de forma segura en entornos sanitarios reales.",
+    "description": "Tu WhatsApp agenda citas, confirma y recuerda, sin que nadie del equipo tenga que estar pendiente. Tú supervisas desde una bandeja compartida y tomas el control cuando quieras.",
+    "cta_primary": "Probar 14 días gratis",
+    "cta_secondary": "Calcular lo que te ahorra",
+    "trust_line": "14 días gratis, sin tarjeta. Se conecta a tu WhatsApp Business en unos minutos.",
     "attention": "Atención",
     "attention_subtitle": "24/7"
   },
@@ -56,46 +56,46 @@
   },
   "features": {
     "badge": "Gestión Integral",
-    "heading": "Todo lo que tu clínica necesita para iniciar",
-    "description": "Herramientas diseñadas para maximizar la eficiencia desde el primer día.",
+    "heading": "Lo que hace por tu clínica",
+    "description": "Tu WhatsApp pasa a ocuparse de la agenda, y tu equipo ve todo lo que ocurre.",
     "items": {
       "ai": {
-        "title": "Asistente de voz humana",
-        "description": "Responde llamadas con naturalidad, agenda citas y resuelve dudas bajo supervisión de reglas predefinidas."
+        "title": "Agenda por WhatsApp",
+        "description": "El asistente responde, propone huecos reales de tu calendario y agenda la cita. Siempre dice que es un asistente, nunca se hace pasar por una persona."
       },
       "appointments": {
-        "title": "Gestión de agenda",
-        "description": "Sincronización en tiempo real con tu calendario. Reprograma, confirma y envía recordatorios automáticamente."
+        "title": "Recordatorios y confirmaciones",
+        "description": "Avisos antes de cada cita, con el horario que tú marques y respetando las horas de silencio. Quien confirma o cancela lo hace desde el mismo chat."
       },
       "omnichannel": {
-        "title": "Omnicanalidad real",
-        "description": "Atención fluida por teléfono, WhatsApp y web. La información se centraliza en un solo lugar."
+        "title": "Bandeja compartida",
+        "description": "Recepción ve todas las conversaciones, toma el control cuando hace falta y se lo devuelve al asistente al terminar. Con notas internas que el paciente no ve."
       },
       "analytics": {
-        "title": "Insights de pacientes",
-        "description": "Analiza las conversaciones para entender mejor las necesidades de tus pacientes."
+        "title": "Lista de espera",
+        "description": "Cuando alguien cancela, el hueco se ofrece a quien lo estaba esperando, solo en las franjas que esa persona aceptó."
       },
       "integration": {
-        "title": "Integración CRM/EHR",
-        "description": "Se conecta con tu software de gestión actual. Compatible con las principales plataformas."
+        "title": "Seguimientos que no se olvidan",
+        "description": "Una reserva a medias o una ausencia abren una gestión pendiente, con su responsable y su fecha. Nada se queda en «ya lo llamaré»."
       },
       "security": {
-        "title": "Seguridad y Control",
-        "description": "Diseñado siguiendo principios de privacidad por defecto. Tus datos están bajo tu control."
+        "title": "Resultados a la vista",
+        "description": "Cuántas citas se pidieron, cuántas se agendaron y a cuántas acudieron. Números descriptivos, sin atribuirse méritos que no se pueden demostrar."
       }
     }
   },
   "vapi_voice": {
-    "badge": "Voz IA humana",
-    "heading": "Llamadas que generan confianza",
-    "description": "Nuestra IA habla con la naturalidad de una persona, maneja interrupciones y gestiona citas con empatía.",
+    "badge": "Voz IA · próximamente",
+    "heading": "Llamadas de voz, en camino",
+    "description": "Estamos trabajando en que IAEVA también atienda y haga llamadas. Todavía no está disponible: hoy el asistente trabaja por WhatsApp.",
     "stats": {
-      "stat1_value": "Alta",
-      "stat1": "Precisión en citas",
+      "stat1_value": "Pronto",
+      "stat1": "En desarrollo",
       "stat2_value": "24/7",
-      "stat2": "Disponibilidad",
-      "stat3_value": "<1s",
-      "stat3": "Latencia de respuesta"
+      "stat2": "Como el chat de hoy",
+      "stat3_value": "WhatsApp",
+      "stat3": "Disponible ahora"
     },
     "demo_call": {
       "status": "Llamando...",
@@ -238,11 +238,11 @@
   },
   "cta": {
     "badge": "Empieza hoy",
-    "title": "¿Listo para automatizar tu clínica?",
-    "description": "Únete a las clínicas que lideran el futuro de la atención médica. Agenda una demo personalizada y descubre el potencial de IAEVA.",
-    "primary_button": "Solicitar demo gratuita",
-    "secondary_button": "Contactar ventas",
-    "guarantee": "Sin compromiso. Prueba piloto disponible."
+    "title": "¿Listo para dejar de perder citas?",
+    "description": "Conecta tu WhatsApp y empieza a agendar hoy mismo. Sin instalaciones, sin formación previa y sin permanencia.",
+    "primary_button": "Probar 14 días gratis",
+    "secondary_button": "Calcular lo que te ahorra",
+    "guarantee": "Sin tarjeta. Cancelas cuando quieras."
   },
   "footer": {
     "description": "Transformando la gestión médica con Inteligencia Artificial. Eficiencia para tu clínica, mejor atención para tus pacientes.",
@@ -286,9 +286,9 @@
     "question4": "¿Mis pacientes sabrán que hablan con una IA?",
     "answer4": "IAEVA es muy natural, pero creemos en la transparencia. Siempre recomendamos informar que es un asistente virtual.",
     "question5": "¿Qué pasa si la IA no sabe responder?",
-    "answer5": "Si IAEVA encuentra una situación compleja, transfiere la llamada o el chat inmediatamente a un humano, con todo el contexto.",
+    "answer5": "Pasa la conversación a tu equipo al momento, con todo lo que se habló hasta ahí. Recepción la ve en la bandeja y responde desde el mismo WhatsApp.",
     "more_questions": "¿No encuentra su respuesta?",
-    "contact_button": "Contactar soporte"
+    "contact_button": "Probar 14 días gratis"
   },
   "implementation": {
     "badge": "Implementación",

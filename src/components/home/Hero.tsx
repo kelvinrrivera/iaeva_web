@@ -275,12 +275,13 @@ const Hero = () => {
                   path={SIGNUP_URL}
                   variant="primary"
                   dataTestId="hero-cta-primary"
-                  isCalendarButton={true}
                 />
                 <CTAButton
                   className="px-6 py-3 rounded-full font-medium transition-all duration-300 inline-flex items-center border border-white/30 text-white hover:bg-white/10 px-6 py-3 rounded-full text-cyan-600 text-dark"
                   text={t('hero.cta_secondary')}
-                  path="/recursos/guia-eficiencia-clinica"
+                  // La calculadora responde a la pregunta real de quien duda —«¿esto me
+                  // compensa?»— mejor que una guía de lectura larga.
+                  path="/calculadora-roi"
                   variant="outline"
                   dataTestId="hero-cta-secondary"
                 />

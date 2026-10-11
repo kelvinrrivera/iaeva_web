@@ -56,13 +56,14 @@ const CTASection = () => {
                 path={SIGNUP_URL}
                 variant="white"
                 className="bg-white text-iaeva-blue px-8 py-3.5 rounded-full font-medium transition-all hover:shadow-lg hover:translate-y-[-2px] inline-flex items-center justify-center"
-                isCalendarButton={true}
               />
+              {/* El texto va por i18n, no cableado: estaba en castellano fijo, así que
+                  la versión francesa mostraba español. */}
               <Link
-                to="/recursos/guia-eficiencia-clinica"
+                to="/calculadora-roi"
                 className="bg-iaeva-purple/20 text-white border border-white/30 px-8 py-3.5 rounded-full font-medium transition-all hover:bg-iaeva-purple/30 inline-flex items-center justify-center gap-2"
               >
-                Leer guía estratégica
+                {t('cta.secondary_button')}
                 <ArrowRight size={16} />
               </Link>
             </div>

@@ -72,7 +72,6 @@ const PhysiotherapyPracticeManagement = () => {
                 text="Solicitar demo" 
                 path={SIGNUP_URL} 
                 variant="primary"
-                isCalendarButton={true}
               />
               <CTAButton 
                 className="px-6 py-3 rounded-full text-cyan-600 text-dark font-medium hover:bg-blue-50 transition-colors"
@@ -325,7 +324,6 @@ const PhysiotherapyPracticeManagement = () => {
             text="Solicitar demostración gratuita" 
             path={SIGNUP_URL} 
             variant="white"
-            isCalendarButton={true}
           />
         </div>
       </section>

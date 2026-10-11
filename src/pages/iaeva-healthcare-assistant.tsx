@@ -70,7 +70,6 @@ const IAEVAHealthcareAssistant = () => {
                 text="Solicitar demo" 
                 path={SIGNUP_URL} 
                 variant="primary"
-                isCalendarButton={true}
               />
               <CTAButton 
                 className="px-6 py-3 rounded-full border border-iaeva-blue text-iaeva-blue font-medium hover:bg-blue-50 transition-colors"
@@ -206,7 +205,6 @@ const IAEVAHealthcareAssistant = () => {
             text="Solicitar demostración gratuita" 
             path={SIGNUP_URL} 
             variant="white"
-            isCalendarButton={true}
           />
         </div>
       </section>
