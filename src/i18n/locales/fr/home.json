@@ -1,7 +1,11 @@
 {
   "meta": {
     "title": "IAEVA | Assistant virtuel IA pour centres médicaux",
-    "description": "IAEVA optimise la gestion des rendez-vous médicaux avec l'IA, réduisant les absences de 60% et améliorant l'expérience patient 24/7."
+    "description": "IAEVA optimise la gestion des rendez-vous médicaux avec l'IA, réduisant les absences de 60% et améliorant l'expérience patient 24/7.",
+    "siteName": "IAEVA",
+    "tagline": "Agenda, rappels et accueil par WhatsApp, sans perdre le contact humain.",
+    "benefits": "Moins d'absences, moins d'appels manqués et un agenda qui se remplit seul.",
+    "keywords": "assistant virtuel cliniques, prise de rendez-vous whatsapp, rappels patients, réduire absentéisme clinique, chatbot cabinet dentaire"
   },
   "hero": {
     "badge": "Nouvelle Génération",

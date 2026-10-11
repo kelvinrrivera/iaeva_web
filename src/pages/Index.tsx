@@ -105,7 +105,10 @@ const Index = () => {
   return (
     <PageLayout>
       <SEOHead
-        title={`${t('meta.title')} 🩺 | ${t('meta.siteName')}`}
+        // `meta.title` ya empieza por «IAEVA»: añadir el nombre otra vez daba
+        // «IAEVA … | IAEVA». Y los ~60 caracteres que Google muestra son escasos,
+        // así que repetir la marca quita sitio a lo que diferencia esta página.
+        title={`${t('meta.title')} 🩺`}
         description={`🤖 ${t('meta.description')} ✅ ${t('meta.tagline')} 📈 ${t('meta.benefits')}`}
         keywords={t('meta.keywords')}
         structuredData={[

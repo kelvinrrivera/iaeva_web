@@ -1,7 +1,11 @@
 {
   "meta": {
     "title": "IAEVA - Asistentes de IA para clínicas dentales y centros médicos",
-    "description": "Automatiza citas, responde llamadas 24/7 y reduce el absentismo con asistentes de voz y WhatsApp inteligentes. Especializado para clínicas dentales, fisioterapia y centros médicos."
+    "description": "Automatiza citas, responde llamadas 24/7 y reduce el absentismo con asistentes de voz y WhatsApp inteligentes. Especializado para clínicas dentales, fisioterapia y centros médicos.",
+    "siteName": "IAEVA",
+    "tagline": "Agenda, recordatorios y atención por WhatsApp, sin perder el trato humano.",
+    "benefits": "Menos ausencias, menos llamadas perdidas y una agenda que se llena sola.",
+    "keywords": "asistente virtual clínicas, agenda citas whatsapp, recordatorios pacientes, reducir ausencias clínica, chatbot clínica dental, automatizar citas médicas, recepcionista virtual salud"
   },
   "hero": {
     "badge": "Nueva Generación",

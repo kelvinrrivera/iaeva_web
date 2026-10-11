@@ -64,9 +64,25 @@ async function main() {
       problemas.push(`${ruta}: conserva el título por defecto de la home`);
     }
 
-    // 6. Sin claves de traducción sin resolver.
-    if (title?.match(/^[a-z_]+\.[a-z_]+$/)) {
-      problemas.push(`${ruta}: el título es una clave i18n sin resolver ("${title}")`);
+    // 6. Sin claves de traducción sin resolver, **también incrustadas**.
+    //
+    // La versión anterior anclaba con `^...$`, así que solo detectaba un título que
+    // fuera exactamente una clave. Eso dejó pasar `IAEVA - … 🩺 | meta.siteName`, que
+    // estuvo servido en producción: la clave existía en el código pero no en el JSON,
+    // y `t()` devuelve la clave tal cual cuando no la encuentra.
+    //
+    // Se buscan los namespaces reales del proyecto para no marcar como fallo un texto
+    // legítimo con un punto, como «IAEVA v2.0» o un dominio.
+    const NS = '(meta|hero|nav|cta|common|home|blog|contact|solutions|tools|use_cases|roi_calculator|not_found|chat)';
+    const claveSuelta = new RegExp(`\\b${NS}\\.[a-zA-Z_][a-zA-Z0-9_.]*`);
+
+    for (const [campo, valor] of [['título', title], ['descripción', desc]]) {
+      const m = valor?.match(claveSuelta);
+      if (m) {
+        problemas.push(
+          `${ruta}: la ${campo} lleva una clave i18n sin resolver ("${m[0]}")`,
+        );
+      }
     }
   }
 
