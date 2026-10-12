@@ -11,9 +11,9 @@
     "badge": "Nueva Generación",
     "title": "Asistente virtual IA para automatizar citas médicas sin perder el control humano",
     "description": "Tu WhatsApp agenda citas, confirma y recuerda, sin que nadie del equipo tenga que estar pendiente. Tú supervisas desde una bandeja compartida y tomas el control cuando quieras.",
-    "cta_primary": "Probar 14 días gratis",
+    "cta_primary": "Probar 7 días gratis",
     "cta_secondary": "Calcular lo que te ahorra",
-    "trust_line": "14 días gratis, sin tarjeta. Se conecta a tu WhatsApp Business en unos minutos.",
+    "trust_line": "7 días gratis, sin tarjeta. Se conecta a tu WhatsApp Business en unos minutos.",
     "attention": "Atención",
     "attention_subtitle": "24/7"
   },
@@ -240,7 +240,7 @@
     "badge": "Empieza hoy",
     "title": "¿Listo para dejar de perder citas?",
     "description": "Conecta tu WhatsApp y empieza a agendar hoy mismo. Sin instalaciones, sin formación previa y sin permanencia.",
-    "primary_button": "Probar 14 días gratis",
+    "primary_button": "Probar 7 días gratis",
     "secondary_button": "Calcular lo que te ahorra",
     "guarantee": "Sin tarjeta. Cancelas cuando quieras."
   },
@@ -288,7 +288,7 @@
     "question5": "¿Qué pasa si la IA no sabe responder?",
     "answer5": "Pasa la conversación a tu equipo al momento, con todo lo que se habló hasta ahí. Recepción la ve en la bandeja y responde desde el mismo WhatsApp.",
     "more_questions": "¿No encuentra su respuesta?",
-    "contact_button": "Probar 14 días gratis"
+    "contact_button": "Probar 7 días gratis"
   },
   "implementation": {
     "badge": "Implementación",

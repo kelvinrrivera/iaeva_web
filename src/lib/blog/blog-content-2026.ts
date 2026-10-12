@@ -134,7 +134,7 @@ export const guiaNoShowHTML = {
             <a href="https://wa.me/34685068461?text=Hola,%20quiero%20reducir%20el%20absentismo%20en%20mi%20clínica" class="inline-block bg-gradient-to-r from-iaeva-blue to-iaeva-purple text-white font-bold py-3 px-8 rounded-full hover:shadow-lg transition-all transform hover:scale-105 shadow-md">
                 Solicitar demo gratuita
             </a>
-            <p className="mt-4 text-sm text-gray-500">Prueba sin compromiso de 14 días.</p>
+            <p className="mt-4 text-sm text-gray-500">Prueba sin compromiso de 7 días.</p>
         </div>
       </section>
     </div>
