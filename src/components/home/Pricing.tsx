@@ -1,0 +1,72 @@
+import { Check } from 'lucide-react';
+import { SIGNUP_URL } from '@/config/app-urls';
+import { PLANS, TRIAL_DAYS, ANNUAL_DISCOUNT_PCT, FOUNDERS, MARKET_NAMES } from '@/content/platform';
+
+/** Planes con los precios reales de la app (`lib/billing/plans.ts`). */
+const Pricing = () => (
+  <section id="precios" aria-labelledby="precios-title" className="py-20 bg-white">
+    <div className="container mx-auto px-4 md:px-6 max-w-6xl">
+      <div className="max-w-2xl">
+        <h2 id="precios-title" className="text-3xl md:text-4xl font-display font-bold text-gray-900">
+          Precios claros, sin permanencia
+        </h2>
+        <p className="mt-4 text-lg text-gray-600 leading-relaxed">
+          {TRIAL_DAYS} días gratis, sin tarjeta. Precios en dólares al mes; al darte de alta ves el equivalente
+          aproximado en tu moneda. Pagando el año completo ahorras un {ANNUAL_DISCOUNT_PCT}&nbsp;%.
+        </p>
+      </div>
+
+      <div className="mt-12 grid md:grid-cols-3 gap-6">
+        {PLANS.map((p) => (
+          <article
+            key={p.id}
+            className={
+              p.popular
+                ? 'relative rounded-2xl border-2 border-iaeva-blue-dark p-7 bg-white shadow-lg'
+                : 'rounded-2xl border border-gray-200 p-7 bg-white'
+            }
+          >
+            {p.popular && (
+              <p className="absolute -top-3 left-7 rounded-full bg-iaeva-blue-dark px-3 py-0.5 text-xs font-semibold text-white">
+                El más elegido
+              </p>
+            )}
+            <h3 className="text-xl font-bold text-gray-900">{p.name}</h3>
+            <p className="mt-1 text-sm text-gray-500">{p.tagline}</p>
+            <p className="mt-5">
+              <span className="text-4xl font-display font-bold text-gray-900">{p.usd} USD</span>
+              <span className="text-gray-500"> / mes</span>
+            </p>
+            <ul className="mt-6 space-y-2.5">
+              {p.features.map((f) => (
+                <li key={f} className="flex gap-2.5 text-[15px] text-gray-700">
+                  <Check className="h-5 w-5 shrink-0 text-iaeva-teal" aria-hidden="true" />
+                  {f}
+                </li>
+              ))}
+            </ul>
+            <a
+              href={SIGNUP_URL}
+              className={
+                p.popular
+                  ? 'mt-8 block rounded-full bg-iaeva-blue-dark py-3 text-center font-semibold text-white hover:bg-iaeva-blue'
+                  : 'mt-8 block rounded-full border border-gray-300 py-3 text-center font-semibold text-gray-900 hover:border-iaeva-blue-dark'
+              }
+            >
+              Probar {TRIAL_DAYS} días gratis
+            </a>
+          </article>
+        ))}
+      </div>
+
+      <p className="mt-8 text-sm text-gray-600">
+        Todos los planes incluyen la bandeja compartida, la lista de espera y la API para conectar tu programa de
+        gestión. Las primeras {FOUNDERS.slots} clínicas tienen un {FOUNDERS.discountPct}&nbsp;% de descuento de por vida.
+        Disponible en {MARKET_NAMES.slice(0, -1).join(', ')} y {MARKET_NAMES.at(-1)}. Los mensajes de WhatsApp los
+        factura Meta directamente a tu cuenta.
+      </p>
+    </div>
+  </section>
+);
+
+export default Pricing;

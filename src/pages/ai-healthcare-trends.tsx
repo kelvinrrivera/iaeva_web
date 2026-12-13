@@ -45,7 +45,6 @@ const AIHealthcareTrends = () => {
         title="🧠 Tendencias de IA en el sector sanitario | Innovación médica | IAEVA"
         description="🔮 Descubra las últimas tendencias en inteligencia artificial aplicada al sector sanitario. Asistentes virtuales, análisis predictivo, diagnóstico por imagen y optimización de procesos clínicos."
         canonicalUrl="/ai-healthcare-trends"
-        ogImage="/images/ai-healthcare-trends.jpg"
         keywords="tendencias IA salud, inteligencia artificial sanitaria, innovación sector médico, futuro asistencia sanitaria, IA diagnóstico médico, automatización procesos clínicos, transformación digital salud, machine learning medicina"
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}

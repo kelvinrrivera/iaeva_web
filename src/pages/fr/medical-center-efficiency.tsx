@@ -28,7 +28,6 @@ const MedicalCenterEfficiencyFR = () => {
         title={t('meta:medical_center.title')}
         description={t('meta:medical_center.description')}
         canonicalUrl="/fr/medical-center-efficiency"
-        ogImage="/images/medical-center-efficiency.jpg"
         keywords={t('meta:medical_center.keywords')}
         structuredData={[organizationSchema]}
         socialProfiles={socialProfiles}

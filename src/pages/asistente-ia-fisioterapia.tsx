@@ -4,7 +4,9 @@ import PageLayout from "@/components/layout/PageLayout";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Activity, CalendarDays, Smartphone, Clock, CheckCircle2 } from "lucide-react";
 import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
+import SEOHead from "@/components/shared/SEOHead";
+import { organizationSchema, socialProfiles } from "@/lib/schema";
+import { PLANS } from "@/content/platform";
 import { motion } from "framer-motion";
 import FAQSection from "@/components/shared/FAQSection";
 
@@ -28,7 +30,7 @@ const AsistenteIAFisioterapia = () => {
         },
         {
             question: "¿Es rentable para un fisioterapeuta autónomo?",
-            answer: "Totalmente. Muchos de nuestros clientes son fisios que trabajan solos y no pueden parar un masaje para contestar el teléfono. IAEVA se paga sola con recuperar solo 2 citas al mes."
+            answer: "Totalmente. Muchos de nuestros clientes son fisios que trabajan solos y no pueden parar una sesión para contestar mensajes. IAEVA se paga sola con recuperar solo 2 citas al mes."
         }
     ];
 
@@ -39,12 +41,8 @@ const AsistenteIAFisioterapia = () => {
                 "@type": "SoftwareApplication",
                 "name": "IAEVA Asistente para Fisioterapia",
                 "applicationCategory": "BusinessApplication",
-                "operatingSystem": "Cloud",
-                "offers": {
-                    "@type": "Offer",
-                    "price": "89.00",
-                    "priceCurrency": "EUR"
-                },
+                "operatingSystem": "Web",
+                "offers": PLANS.map((p) => ({ "@type": "Offer", "name": p.name, "price": String(p.usd), "priceCurrency": "USD" })),
                 "description": "Asistente virtual de IA especializado para fisioterapeutas y clínicas de rehabilitación. Gestiona agenda, clases grupales y recordatorios automáticos."
             },
             {
@@ -63,17 +61,13 @@ const AsistenteIAFisioterapia = () => {
 
     return (
         <PageLayout>
-            <Helmet>
-                <title>Asistente IA para Fisioterapeutas y Osteópatas | Agenda Automática</title>
-                <meta
-                    name="description"
-                    content="Deja de interrumpir tus sesiones para contestar al teléfono. IAEVA gestiona tus citas, cambios y recordatorios de rehabilitación automáticamente."
-                />
-                <meta name="keywords" content="asistente ia fisioterapia, software fisioterapeutas, agenda online fisio, recordatorios citas whatsapp" />
-                <script type="application/ld+json">
-                    {JSON.stringify(structuredData)}
-                </script>
-            </Helmet>
+            <SEOHead
+                title="Asistente IA para fisioterapeutas: agenda por WhatsApp | IAEVA"
+                description="Deja de interrumpir tus sesiones para contestar mensajes. IAEVA da citas, gestiona cambios y envía recordatorios por WhatsApp a tus pacientes de fisioterapia."
+                canonicalUrl="/asistente-ia-fisioterapia"
+                structuredData={[organizationSchema, structuredData]}
+                socialProfiles={socialProfiles}
+            />
 
             {/* Hero Section - Dark & Professional but on-brand */}
             <section className="relative pt-32 pb-24 overflow-hidden bg-iaeva-bg-dark text-white">

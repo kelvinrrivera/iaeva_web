@@ -86,6 +86,36 @@ async function main() {
     }
   }
 
+  // 10–13 (2026-12-13): canonical único, og:image real, JSON-LD válido y logo real.
+  for (const f of files) {
+    const html = await readFile(f, 'utf-8');
+    const ruta = '/' + f.replace(DIST, '').replace(/index\.html$/, '');
+
+    const nCanon = (html.match(/rel="canonical"/g) ?? []).length;
+    if (nCanon > 1) problemas.push(`${ruta}: ${nCanon} canonical (debe haber 1)`);
+
+    // La og:image apuntaba a ficheros que nunca existieron y el servidor devolvía la
+    // SPA con 200: las vistas previas en WhatsApp o LinkedIn salían sin imagen.
+    for (const [, url] of html.matchAll(/(?:property="og:image"|name="twitter:image")\s+content="([^"]+)"/g)) {
+      const local = url.replace(/^https:\/\/iaeva\.com/, '');
+      if (local.startsWith('/') && !existsSync(join(DIST, local))) {
+        problemas.push(`${ruta}: la imagen social ${local} no existe en dist`);
+      }
+    }
+
+    for (const [, json] of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+      let data;
+      try { data = JSON.parse(json); } catch {
+        problemas.push(`${ruta}: JSON-LD que no se puede leer`);
+        continue;
+      }
+      const logo = data?.logo?.url;
+      if (logo && !existsSync(join(DIST, logo.replace(/^https:\/\/iaeva\.com/, '')))) {
+        problemas.push(`${ruta}: el logo del JSON-LD (${logo}) no existe en dist`);
+      }
+    }
+  }
+
   // 7. Títulos únicos entre sí.
   const repetidos = [...titles.entries()].reduce((acc, [ruta, t]) => {
     (acc[t] ??= []).push(ruta);

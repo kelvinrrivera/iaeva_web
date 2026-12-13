@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { SIGNUP_URL } from '@/config/app-urls';
+import { DEVELOPERS_URL } from '@/content/platform';
 import { Phone, Mail, MapPin, Facebook, Twitter, Linkedin, Instagram } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import logo from "/logo/logo.svg"; // Vite accede a /public directamente
@@ -121,6 +122,16 @@ const Footer = () => {
                 <Link to="/calculadora-roi" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
                   {t('footer.links.company.calculator')}
                 </Link>
+              </li>
+              <li>
+                <Link to="/cumplimiento-normativo" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  Cumplimiento normativo
+                </Link>
+              </li>
+              <li>
+                <a href={DEVELOPERS_URL} className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  API para desarrolladores
+                </a>
               </li>
               <li>
                 <a href={SIGNUP_URL} className="text-gray-300 hover:text-iaeva-light-blue transition-colors">

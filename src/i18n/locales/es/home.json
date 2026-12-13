@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "IAEVA - Asistentes de IA para clínicas dentales y centros médicos",
-    "description": "Automatiza citas, responde llamadas 24/7 y reduce el absentismo con asistentes de voz y WhatsApp inteligentes. Especializado para clínicas dentales, fisioterapia y centros médicos.",
+    "title": "IAEVA · Asistente de WhatsApp con IA para clínicas",
+    "description": "Asistente de WhatsApp con IA para clínicas: da citas 24/7, envía recordatorios, avisa de que es una IA y pasa la conversación a tu equipo cuando hace falta.",
     "siteName": "IAEVA",
-    "tagline": "Agenda, recordatorios y atención por WhatsApp, sin perder el trato humano.",
-    "benefits": "Menos ausencias, menos llamadas perdidas y una agenda que se llena sola.",
-    "keywords": "asistente virtual clínicas, agenda citas whatsapp, recordatorios pacientes, reducir ausencias clínica, chatbot clínica dental, automatizar citas médicas, recepcionista virtual salud"
+    "tagline": "Agenda, recordatorios y lista de espera por WhatsApp, con una persona siempre disponible.",
+    "benefits": "Disponible en España, México, Colombia, Argentina, Chile y República Dominicana.",
+    "keywords": "asistente whatsapp clínica, agenda citas whatsapp, recordatorios pacientes whatsapp, reducir ausencias clínica, chatbot clínica dental, recepcionista virtual, AI Act chatbot clínica"
   },
   "hero": {
     "badge": "Nueva Generación",
@@ -20,38 +20,24 @@
   "metrics_disclaimer": "Las métricas mostradas corresponden a resultados esperables según benchmarks del sector, pruebas internas y escenarios piloto. Los resultados reales pueden variar según el tipo de centro y su operativa.",
   "trust_badges": {
     "absences": {
-      "value": "Hasta -hasta un 60%",
-      "label": "Reducción de ausencias*"
+      "value": "6 países",
+      "label": "España y Latinoamérica"
     },
     "security": {
-      "value": "Privacidad",
-      "label": "RGPD y seguridad"
+      "value": "Datos en la UE",
+      "label": "RGPD y leyes locales"
     },
     "multilingual": {
-      "value": "Multilingüe",
-      "label": "+20 idiomas"
+      "value": "Aviso de IA",
+      "label": "Transparencia del AI Act"
     },
     "support": {
       "value": "24/7",
-      "label": "Atención continua"
+      "label": "Citas a cualquier hora"
     },
     "efficiency": {
-      "value": "Alta",
-      "label": "Eficiencia administrativa*"
-    }
-  },
-  "hub_stats": {
-    "satisfaction": {
-      "value": "Alta",
-      "label": "Satisfacción (estimada)"
-    },
-    "wait_time": {
-      "value": "-hasta un 60%",
-      "label": "Tiempos de espera*"
-    },
-    "availability": {
-      "value": "24/7",
-      "label": "Disponibilidad real"
+      "value": "Traspaso",
+      "label": "Una persona toma el control"
     }
   },
   "features": {
@@ -138,31 +124,31 @@
   "whatsapp_demo": {
     "badge": "IAEVA en WhatsApp",
     "heading": "Gestión de citas por chat",
-    "description": "Automatiza la comunicación por el canal preferido de tus pacientes. Confirmaciones, reagendamientos y dudas resueltas al instante.",
+    "description": "Tus pacientes reservan, cambian y cancelan por el canal que ya usan. El asistente responde al momento y avisa siempre de que es una IA.",
     "chat_simulation": {
       "online": "En línea",
       "today": "HOY",
-      "message_1": "¡Hola! 👋 Soy el asistente de Clínica IAEVA. He notado que no completó su reserva. ¿Le gustaría retomarla?",
-      "user_message_1": "Sí, por favor. ¿Qué horarios tienen para limpieza?",
-      "message_2": "Para limpieza dental, tengo estos huecos mañana:",
-      "option_1": "📅 10:00 AM",
-      "option_2": "📅 11:30 AM",
-      "option_3": "📅 04:00 PM",
-      "user_message_2": "A las 11:30 AM me viene bien.",
-      "message_3": "¡Listo! ✅ Cita agendada para mañana a las 11:30 AM. ¿Desea recibir un recordatorio una hora antes?",
-      "user_message_3": "Sí, gracias.",
-      "message_4": "Perfecto. Le enviaré un mensaje una hora antes. ¡Nos vemos pronto!",
+      "message_1": "Te atiende el asistente con IA de Clínica Sonrisa 🤖. Si prefieres hablar con una persona del equipo, dímelo. ¿En qué te ayudo?",
+      "user_message_1": "Quería una limpieza dental. ¿Qué horarios tenéis?",
+      "message_2": "Limpieza dental, 45 minutos. Mañana tengo libre:",
+      "option_1": "📅 10:00",
+      "option_2": "📅 11:30",
+      "option_3": "📅 16:00",
+      "user_message_2": "A las 11:30 me viene bien.",
+      "message_3": "Listo ✅ Te he reservado mañana a las 11:30. Te escribiré el día antes para confirmar.",
+      "user_message_3": "Gracias.",
+      "message_4": "A ti. Si necesitas cambiarla, escríbeme por aquí.",
       "input_placeholder": "Escribe un mensaje..."
     },
     "steps_title": "Flujo de WhatsApp",
-    "step1_title": "Inicio proactivo",
-    "step1_description": "Inicia conversación para recuperar citas o confirmar asistencia.",
-    "step2_title": "Gestión automática",
-    "step2_description": "Ofrece horarios, resuelve dudas de precios y servicios.",
-    "step3_title": "Agendamiento real",
-    "step3_description": "Reserva el hueco en el calendario y actualiza el CRM.",
-    "step4_title": "Seguimiento",
-    "step4_description": "Envía recordatorios y encuestas de satisfacción post-cita.",
+    "step1_title": "El paciente escribe",
+    "step1_description": "Recibe un aviso claro de que habla con una IA y la opción de hablar con una persona.",
+    "step2_title": "Resuelve dudas",
+    "step2_description": "Horarios, precios y servicios, con los datos que configura la clínica.",
+    "step3_title": "Reserva real",
+    "step3_description": "Guarda la cita en la agenda y, por API, en tu programa de gestión.",
+    "step4_title": "Recordatorio",
+    "step4_description": "Confirma la cita antes de la visita y, si se libera un hueco, avisa a la lista de espera.",
     "benefits_title": "Beneficios clave",
     "benefits": {
       "benefit1_title": "Respuesta inmediata",
@@ -171,12 +157,12 @@
       "benefit2_description": "Captura pacientes fuera de horario.",
       "benefit3_title": "Menos absentismo",
       "benefit3_description": "Recordatorios efectivos que reducen faltas.",
-      "benefit4_title": "Multilenguaje",
-      "benefit4_description": "Atiende en el idioma del paciente."
+      "benefit4_title": "Una persona cuando hace falta",
+      "benefit4_description": "Tu equipo toma la conversación desde la bandeja."
     },
-    "cta_title": "Potencia tu WhatsApp",
-    "cta_description": "Convierte tu WhatsApp en una máquina de gestión de citas.",
-    "cta_button": "Probar demo WhatsApp"
+    "cta_title": "Pruébalo con tu propio WhatsApp",
+    "cta_description": "7 días gratis, sin permanencia.",
+    "cta_button": "Empezar la prueba"
   },
   "whatsapp": {
     "user_message4": "No, gracias. Ya tengo toda la información.",
@@ -185,29 +171,22 @@
   },
   "how_it_works": {
     "badge": "Proceso simplificado",
-    "heading": "Implementación sin fricción",
-    "description": "Integramos IAEVA en tu flujo de trabajo en 3 pasos sencillos.",
+    "heading": "En marcha en una tarde",
+    "description": "Tres pasos, sin instalaciones ni consultoría.",
     "steps": {
       "step_1": {
-        "title": "Conexión",
-        "description": "Vinculamos IAEVA con tu sistema de gestión (CRM/EHR) y calendario."
+        "title": "Conecta tu WhatsApp",
+        "description": "Vinculas el número de la clínica desde el panel y, si quieres, tu Google Calendar o tu programa de gestión."
       },
       "step_2": {
-        "title": "Configuración",
-        "description": "Personalizamos los guiones de conversación y las reglas de negocio."
+        "title": "Configura servicios y horarios",
+        "description": "Indicas tratamientos, duración, precios, horarios y profesionales. El asistente solo responde con esos datos."
       },
       "step_3": {
-        "title": "Lanzamiento",
-        "description": "Activamos los canales y empezamos a gestionar tus citas automáticamente."
+        "title": "Empieza a recibir citas",
+        "description": "Los pacientes reservan, cambian o cancelan por WhatsApp. Tu equipo lo ve todo en la bandeja y entra cuando quiere."
       }
     }
-  },
-  "safety": {
-    "title": "Control, seguridad y límites",
-    "item1": "La IA no diagnostica ni da recomendaciones médicas",
-    "item2": "Todas las conversaciones pueden ser supervisadas",
-    "item3": "Escalado automático a humanos en casos sensibles",
-    "item4": "Cumplimiento RGPD desde el diseño"
   },
   "testimonials": {
     "badge": "Validación",
@@ -276,154 +255,27 @@
     "badge": "Preguntas frecuentes",
     "subtitle": "FAQ",
     "title": "Resolvemos sus dudas",
-    "description": "Encuentre respuestas a las preguntas más comunes sobre la implementación y uso de IAEVA en su clínica.",
+    "description": "Lo que más nos preguntan las clínicas antes de empezar.",
     "question1": "¿IAEVA sustituye a mi recepcionista?",
     "answer1": "No, IAEVA está diseñado para potenciar a su equipo, no para reemplazarlo. Al automatizar tareas repetitivas, su recepcionista puede centrarse en la atención presencial.",
-    "question2": "¿Es compatible con mi software actual?",
-    "answer2": "Sí, IAEVA se integra con los principales programas de gestión clínica (EHR/CRM) del mercado. Nuestro equipo técnico se encarga de todo.",
-    "question3": "¿Cuánto tiempo tarda la implementación?",
-    "answer3": "La mayoría de las clínicas están operativas rápidamente tras la configuración inicial.",
+    "question2": "¿Se conecta con mi programa de gestión?",
+    "answer2": "Sí. IAEVA tiene una API pública y webhooks: tu proveedor de software puede sincronizar citas en los dos sentidos o marcar solo los huecos ocupados. También funciona con Google Calendar y calendarios ICS.",
+    "question3": "¿Cuánto tarda en estar funcionando?",
+    "answer3": "Normalmente una tarde: conectas WhatsApp, cargas servicios y horarios y el asistente empieza a atender. Tienes 7 días de prueba gratis.",
     "question4": "¿Mis pacientes sabrán que hablan con una IA?",
-    "answer4": "IAEVA es muy natural, pero creemos en la transparencia. Siempre recomendamos informar que es un asistente virtual.",
+    "answer4": "Sí, siempre. El primer mensaje dice que es un asistente con IA y ofrece hablar con una persona, y si el paciente pregunta, lo confirma. Es lo que exige el artículo 50 del AI Act y la clínica no puede desactivarlo.",
     "question5": "¿Qué pasa si la IA no sabe responder?",
     "answer5": "Pasa la conversación a tu equipo al momento, con todo lo que se habló hasta ahí. Recepción la ve en la bandeja y responde desde el mismo WhatsApp.",
     "more_questions": "¿No encuentra su respuesta?",
-    "contact_button": "Probar 7 días gratis"
-  },
-  "implementation": {
-    "badge": "Implementación",
-    "title": "Proceso de activación",
-    "title_highlighted": "sin complicaciones",
-    "description": "Un enfoque estructurado para integrar IAEVA en su clínica.",
-    "step1_title": "Análisis inicial",
-    "step1_description": "Evaluamos sus flujos de trabajo actuales.",
-    "step2_title": "Configuración",
-    "step2_description": "Personalizamos guiones y reglas.",
-    "step3_title": "Integración",
-    "step3_description": "Conexión segura con sus bases de datos.",
-    "step4_title": "Pruebas piloto",
-    "step4_description": "Garantizamos que todo funcione perfecto.",
-    "step5_title": "Formación",
-    "step5_description": "Capacitamos a su personal.",
-    "step6_title": "Lanzamiento",
-    "step6_description": "Activación monitoreada.",
-    "estimated_time_label": "Tiempo estimado:",
-    "estimated_time_value": "30 días",
-    "final_note": "Diseñado para minimizar interrupciones."
-  },
-  "agent_chat": {
-    "title": "Panel de administración IAEVA",
-    "search_placeholder": "Buscar conversaciones...",
-    "message_placeholder": "Escriba un mensaje...",
-    "today": "Hoy",
-    "hub_badge": "Hub central de agentes",
-    "hub_heading": "💬 Centro de atención multicanal",
-    "hub_description": "Gestione todas las conversaciones desde un único lugar. Permite a su equipo hacer seguimiento y coordinar la atención por múltiples canales.",
-    "filters": {
-      "all": "Todas",
-      "active": "Activas",
-      "waiting": "En espera",
-      "urgent": "Urgentes"
-    },
-    "no_conversation": {
-      "title": "Seleccione una conversación",
-      "description": "Elija una conversación de la lista para ver los detalles y responder."
-    },
-    "patient_info": {
-      "title": "Información del paciente",
-      "basic_info": "Datos básicos",
-      "age": "Edad",
-      "years": "años",
-      "last_visit": "Última visita",
-      "doctor": "Doctor",
-      "medications": "Medicamentos",
-      "allergies": "Alergias",
-      "recent_tests": "Pruebas recientes"
-    },
-    "ai_panel": {
-      "title": "Asistente IA",
-      "suggested_responses": "Respuestas sugeridas",
-      "quick_actions": "Acciones rápidas",
-      "schedule_appointment": "Agendar cita",
-      "send_reminder": "Enviar recordatorio",
-      "ai_suggestion": "Sugerencia IA",
-      "suggestion_text": "Este paciente canceló su última cita. Considere ofrecerle una nueva fecha o teleconsulta.",
-      "response1": "Claro, puedo reagendar su cita para la próxima semana. ¿Qué día le viene mejor?",
-      "response2": "He revisado su expediente y los resultados ya están listos. ¿Prefiere que se los envíe por correo o los revisamos en consulta?",
-      "response3": "Entiendo su preocupación. Por favor, deme más detalles sobre los síntomas para ayudarle mejor."
-    },
-    "conversations": {
-      "patient1": {
-        "name": "María García",
-        "department": "Cardiología",
-        "last_message": "5 min",
-        "doctor": "Dr. Ramírez",
-        "medications": {
-          "med1": "Enalapril 10mg",
-          "med2": "Aspirina 100mg"
-        },
-        "allergies": {
-          "allergy1": "Penicilina"
-        },
-        "tests": {
-          "test1": "Electrocardiograma (25/02/2025)",
-          "test2": "Análisis de sangre (24/02/2025)"
-        },
-        "messages": {
-          "message1": "Hola María, soy IAEVA, el asistente virtual de Clínica San Rafael. ¿En qué puedo ayudarle hoy?",
-          "message2": "Hola, necesito una cita con el cardiólogo. He tenido dolor en el pecho últimamente.",
-          "message3": "Entiendo su preocupación, María. Para agendar en cardiología, necesito confirmar algunos datos. ¿Es usted paciente habitual?",
-          "message4": "Sí, vi al Dr. Ramírez hace 3 meses.",
-          "message5": "Perfecto. Veo su expediente. El Dr. Ramírez tiene hueco este jueves a las 9:00 o el viernes a las 15:30. ¿Cuál prefiere?",
-          "message6": "Jueves a las 9 me va bien.",
-          "message7": "Excelente. Cita reservada para el jueves a las 9:00 con el Dr. Ramírez. ¿Desea recordatorio por SMS?"
-        }
-      },
-      "patient2": {
-        "name": "Carlos Rodríguez",
-        "department": "Traumatología",
-        "last_message": "15 min",
-        "doctor": "Dra. Méndez",
-        "medications": {
-          "med1": "Ibuprofeno 600mg"
-        },
-        "tests": {
-          "test1": "Radiografía de rodilla (05/02/2025)"
-        },
-        "messages": {
-          "message1": "Hola Carlos, soy IAEVA. ¿Cómo puedo ayudarle?",
-          "message2": "Hola, tengo una radiografía mañana pero necesito cambiarla.",
-          "message3": "Claro Carlos. Veo que tiene cita mañana a las 11:00. ¿Para cuándo la quiere mover?",
-          "message4": "¿Tienen algo el viernes?",
-          "message5": "Déjeme ver... Sí, viernes a las 10:15 o 16:30. ¿Alguna le sirve?",
-          "message6": "10:15 está perfecto.",
-          "message7": "Hecho. Cita confirmada para el viernes a las 10:15. Recuerde traer el volante médico. ¿Algo más?"
-        }
-      },
-      "patient3": {
-        "name": "Javier Mendoza",
-        "department": "Laboratorio",
-        "last_message": "2 min",
-        "doctor": "Dr. Suárez",
-        "medications": {
-          "med1": "Levotiroxina 50mg"
-        },
-        "allergies": {
-          "allergy1": "Latex"
-        },
-        "tests": {
-          "test1": "Analítica completa (20/02/2025)"
-        },
-        "messages": {
-          "message1": "Hola Javier, soy IAEVA. ¿En qué le ayudo?",
-          "message2": "Hola, ¿están listos mis resultados?",
-          "message3": "Con gusto le ayudo. ¿Me da su número de identificación?",
-          "message4": "Es 45789632",
-          "message5": "Gracias. Veo que la extracción fue ayer. Los resultados suelen tardar 48 horas, aún se están procesando. ¿Quiere que le avise cuando estén?",
-          "message6": "Sí por favor, es que tengo consulta esta tarde y los necesito."
-        }
-      }
-    }
+    "contact_button": "Probar 7 días gratis",
+    "question6": "¿En qué países está disponible?",
+    "answer6": "En España, México, Colombia, Argentina, Chile y República Dominicana. En cada país se aplica su ley de protección de datos, y en España además el RGPD y el AI Act.",
+    "question7": "¿Cuánto cuesta?",
+    "answer7": "Hay tres planes: Consulta, 39 USD al mes; Clínica, 79 USD; y Centro, 149 USD. Sin permanencia, con 20 % de descuento en el pago anual. Los mensajes de WhatsApp los factura Meta aparte.",
+    "question8": "¿La IA da consejos médicos?",
+    "answer8": "No. Gestiona citas, horarios y precios. No diagnostica, no recomienda tratamientos ni valora la urgencia: ante cualquier consulta clínica pasa la conversación a tu equipo.",
+    "question9": "¿Dónde se guardan los datos de mis pacientes?",
+    "answer9": "En servidores de la Unión Europea, en Irlanda. IAEVA no guarda historia clínica y borra las notas de voz en 24 horas como máximo."
   },
   "customer_service": {
     "badge": "Servicio al cliente",

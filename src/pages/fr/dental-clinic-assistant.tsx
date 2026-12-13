@@ -44,7 +44,6 @@ const DentalClinicAssistantFR = () => {
         title={t('meta:dental_clinic.title')}
         description={t('meta:dental_clinic.description')}
         canonicalUrl="/fr/dental-clinic-assistant"
-        ogImage="/images/dental-clinic-assistant.jpg"
         keywords={t('meta:dental_clinic.keywords')}
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}

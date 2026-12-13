@@ -45,7 +45,6 @@ const HealthcareEfficiency = () => {
         title="⚡ Eficiencia operativa en salud | Optimización sanitaria con IA | IAEVA"
         description="🏥 Optimice la eficiencia operativa de su centro médico con inteligencia artificial. Automatice procesos administrativos, mejore la asignación de recursos y aumente la productividad hasta un 35%."
         canonicalUrl="/healthcare-efficiency"
-        ogImage="/images/healthcare-efficiency.jpg"
         keywords="eficiencia operativa sanitaria, optimización procesos sanitarios, automatización tareas administrativas salud, gestión eficiente hospital, productividad sanitaria, asignación recursos sanitarios, eficiencia clínica, optimización flujo pacientes"
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}

@@ -5,21 +5,22 @@ import Footer from '@/components/layout/Footer';
 import Hero from '@/components/home/Hero';
 import Features from '@/components/home/Features';
 import HowItWorks from '@/components/home/HowItWorks';
-import ImplementationPlan from '@/components/home/ImplementationPlan';
-import Testimonials from '@/components/home/Testimonials';
 import CTASection from '@/components/home/CTASection';
 import IAEVAWhatsApp from '@/components/home/IAEVAWhatsApp';
 import CustomerServiceHub from '@/components/home/CustomerServiceHub';
 import FAQ from '@/components/home/FAQ';
 import TrustBadges from '@/components/home/TrustBadges';
 import GuidePromotion from '@/components/home/GuidePromotion';
-import SafetySection from '@/components/home/SafetySection';
+import Integrations from '@/components/home/Integrations';
+import Pricing from '@/components/home/Pricing';
+import Compliance from '@/components/home/Compliance';
 import SEOHead from '@/components/shared/SEOHead';
-import { organizationSchema, sitelinksSearchBoxSchema, socialProfiles } from '@/lib/schema';
+import { organizationSchema, sitelinksSearchBoxSchema, socialProfiles, createFAQSchema } from '@/lib/schema';
+import { PLANS, MARKETS, FAQ_KEYS } from '@/content/platform';
 import PageLayout from '@/components/layout/PageLayout';
 
 const Index = () => {
-  const { t, i18n } = useTranslation(['home', 'common']);
+  const { t } = useTranslation(['home', 'common']);
 
   // Efecto para forzar el scroll al inicio cuando se carga la página
   useEffect(() => {
@@ -31,75 +32,51 @@ const Index = () => {
     }
   }, []);
 
-  const currentYear = new Date().getFullYear();
+  // FAQPage con las mismas preguntas que muestra el componente FAQ.
+  const faqData = createFAQSchema(
+    FAQ_KEYS.map((n) => ({ question: t(`faq.question${n}`), answer: t(`faq.answer${n}`) }))
+      .filter((f) => !f.question.startsWith('faq.'))
+  );
 
-  // FAQ data para rich snippets
-  const faqData = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": t('faq.question1'),
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": t('faq.answer1')
-        }
-      },
-      {
-        "@type": "Question",
-        "name": t('faq.question2'),
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": t('faq.answer2')
-        }
-      },
-      {
-        "@type": "Question",
-        "name": t('faq.question3'),
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": t('faq.answer3')
-        }
-      },
-      {
-        "@type": "Question",
-        "name": t('faq.question4'),
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": t('faq.answer4')
-        }
-      },
-      {
-        "@type": "Question",
-        "name": t('faq.question5'),
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": t('faq.answer5')
-        }
-      }
-    ]
-  };
-
-  // Schema.org for Rich Snippets
+  // SoftwareApplication: precios y países salen de `content/platform.ts`, la misma
+  // fuente que la sección de precios, para que el marcado no se desvíe del texto.
   const softwareAppSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "@id": "https://iaeva.com/#software",
     "name": "IAEVA",
-    "applicationCategory": "HealthApplication",
-    "operatingSystem": "Web, iOS, Android",
+    "url": "https://iaeva.com/",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Asistente de WhatsApp para clínicas",
+    "operatingSystem": "Web",
+    "inLanguage": "es",
     "description": t('meta.description'),
-    "offers": {
+    "areaServed": MARKETS.map((m) => ({ "@type": "Country", "name": m.name })),
+    "offers": PLANS.map((p) => ({
       "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "EUR"
-    },
-    "featureList": "Reducción de ausencias médicas hasta un 60%, Gestión inteligente de citas, Comunicación multicanal (WhatsApp, email, llamadas), Atención al paciente 24/7",
-    "keywords": "asistente virtual médico, reducción ausencias, gestión citas médicas, IA sanitaria",
-    "publisher": {
-      "@type": "Organization",
-      "@id": "https://iaeva.com/#organization"
-    }
+      "name": p.name,
+      "price": String(p.usd),
+      "priceCurrency": "USD",
+      "url": "https://iaeva.com/#precios",
+      "availability": "https://schema.org/InStock",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": String(p.usd),
+        "priceCurrency": "USD",
+        "billingDuration": "P1M",
+        "unitText": "MONTH"
+      }
+    })),
+    "featureList": [
+      "Citas por WhatsApp 24/7",
+      "Recordatorios y confirmación de citas",
+      "Lista de espera automática",
+      "Bandeja compartida con traspaso a una persona",
+      "Aviso de IA conforme al artículo 50 del AI Act",
+      "API pública y webhooks para programas de gestión",
+      "Sincronización con Google Calendar"
+    ],
+    "publisher": { "@id": "https://iaeva.com/#organization" }
   };
 
   return (
@@ -108,8 +85,8 @@ const Index = () => {
         // `meta.title` ya empieza por «IAEVA»: añadir el nombre otra vez daba
         // «IAEVA … | IAEVA». Y los ~60 caracteres que Google muestra son escasos,
         // así que repetir la marca quita sitio a lo que diferencia esta página.
-        title={`${t('meta.title')} 🩺`}
-        description={`🤖 ${t('meta.description')} ✅ ${t('meta.tagline')} 📈 ${t('meta.benefits')}`}
+        title={t('meta.title')}
+        description={t('meta.description')}
         keywords={t('meta.keywords')}
         structuredData={[
           organizationSchema,
@@ -118,12 +95,7 @@ const Index = () => {
           faqData
         ]}
         socialProfiles={socialProfiles}
-        canonicalUrl={i18n.language === 'es' ? '/' : '/fr'}
-        hreflang={[
-          { lang: 'es', url: '/' },
-          { lang: 'fr', url: '/fr' }
-        ]}
-        ogImage="/images/iaeva-homepage-preview.jpg"
+        canonicalUrl="/"
       />
 
       <main>
@@ -148,9 +120,9 @@ const Index = () => {
           entre en fase 2, con sus textos revisados.
         */}
         <CustomerServiceHub />
-        <SafetySection />
-        <ImplementationPlan />
-        {/* <Testimonials /> */}
+        <Integrations />
+        <Compliance />
+        <Pricing />
         <FAQ />
         <CTASection />
       </main>

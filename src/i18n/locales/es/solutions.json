@@ -3,7 +3,7 @@
     "title": "Asistente virtual para clínicas dentales",
     "description": "Optimiza la gestión de pacientes, reduce las ausencias y mejora la experiencia en tu clínica dental con nuestro asistente virtual especializado en odontología.",
     "stats": {
-      "reduction": "-hasta un 60%",
+      "reduction": "Menos ausencias",
       "reduction_text": "Reducción de ausencias en clínicas dentales que usan IAEVA",
       "satisfaction": "+hasta un 30%",
       "satisfaction_text": "Aumento en satisfacción de pacientes dentales",
@@ -18,7 +18,7 @@
       },
       "multichannel": {
         "title": "Comunicación multicanal",
-        "description": "Interacción con pacientes vía WhatsApp, email y SMS para confirmaciones, recordatorios e instrucciones pre y post-tratamiento, adaptándose a las preferencias de cada paciente."
+        "description": "Interacción con pacientes por WhatsApp para confirmaciones, recordatorios e instrucciones pre y post-tratamiento, adaptándose a las preferencias de cada paciente."
       },
       "absence_prevention": {
         "title": "Prevención de ausencias",
@@ -70,7 +70,7 @@
     },
     "faq": {
       "question1": "¿Cómo ayuda IAEVA a las clínicas dentales a reducir ausencias?",
-      "answer1": "IAEVA reduce las ausencias en clínicas dentales hasta en un hasta un 60% mediante recordatorios automatizados personalizados enviados por WhatsApp, SMS o email, confirmación simplificada de citas, y algoritmos predictivos que identifican pacientes con alto riesgo de ausencia para aplicar protocolos de recordatorio específicos.",
+      "answer1": "IAEVA reduce las ausencias en clínicas dentales de forma notable mediante recordatorios automatizados personalizados enviados por WhatsApp, confirmación simplificada de citas, y algoritmos predictivos que identifican pacientes con alto riesgo de ausencia para aplicar protocolos de recordatorio específicos.",
       "question2": "¿IAEVA puede integrarse con el software de gestión de mi clínica dental?",
       "answer2": "IAEVA puede funcionar de manera independiente con su propio sistema de gestión de citas o, si lo prefieres, podemos evaluar la posibilidad de integración con tu sistema existente. Cada caso se estudia individualmente, priorizando siempre la seguridad de datos y la integridad de tu infraestructura.",
       "question3": "¿Qué tipos de comunicaciones automatiza IAEVA en una clínica dental?",
@@ -108,7 +108,7 @@
       },
       "multichannel": {
         "title": "Comunicación multicanal",
-        "description": "Interacción con pacientes vía WhatsApp, email y SMS para confirmar citas, enviar instrucciones de ejercicios y resolver dudas sobre tratamientos."
+        "description": "Interacción con pacientes por WhatsApp para confirmar citas, enviar instrucciones de ejercicios y resolver dudas sobre tratamientos."
       },
       "analytics": {
         "title": "Analítica de resultados",
@@ -178,7 +178,7 @@
       },
       "multichannel": {
         "title": "Comunicación multicanal",
-        "description": "Interacción con pacientes vía WhatsApp, email y SMS para confirmar citas, enviar instrucciones pre y post-consulta, y resolver dudas frecuentes."
+        "description": "Interacción con pacientes por WhatsApp para confirmar citas, enviar instrucciones pre y post-consulta, y resolver dudas frecuentes."
       },
       "analytics": {
         "title": "Analítica clínica",
@@ -248,7 +248,7 @@
       },
       "multichannel": {
         "title": "Comunicación multicanal",
-        "description": "Interacción personalizada con pacientes vía WhatsApp, email y SMS para confirmaciones, instrucciones pre-consulta y resolución de dudas."
+        "description": "Interacción personalizada con pacientes por WhatsApp para confirmaciones, instrucciones pre-consulta y resolución de dudas."
       },
       "analytics": {
         "title": "Analítica operativa",
@@ -292,7 +292,7 @@
     "title": "Soluciones de gestión de pacientes",
     "description": "Transforma la comunicación con tus pacientes, optimiza la gestión de citas y mejora la eficiencia operativa de tu centro médico con nuestro asistente virtual inteligente.",
     "stats": {
-      "reduction": "-hasta un 60%",
+      "reduction": "Menos ausencias",
       "reduction_text": "Reducción de ausencias de pacientes",
       "efficiency": "+hasta un 35%",
       "efficiency_text": "Aumento en eficiencia administrativa",
@@ -303,7 +303,7 @@
     "features": {
       "virtual_assistant": {
         "title": "Asistente virtual multicanal",
-        "description": "Comunicación automatizada con pacientes vía WhatsApp, email, SMS y llamadas para gestión de citas, recordatorios y resolución de consultas frecuentes."
+        "description": "Comunicación automatizada con pacientes por WhatsApp para gestión de citas, recordatorios y resolución de consultas frecuentes."
       },
       "appointment_management": {
         "title": "Gestión inteligente de citas",

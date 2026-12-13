@@ -1,7 +1,7 @@
 {
   "dental_clinic": {
     "title": "🦷 Asistente virtual para clínicas dentales | Gestión de citas | IAEVA",
-    "description": "🤖 Optimiza la gestión de pacientes en tu clínica dental con IAEVA. Reduce ausencias hasta un 60%, automatiza recordatorios y ofrece atención 24/7 a tus pacientes.",
+    "description": "🤖 Optimiza la gestión de pacientes en tu clínica dental con IAEVA. Citas por WhatsApp 24/7, recordatorios automáticos y traspaso a tu equipo cuando hace falta.",
     "keywords": "asistente virtual clínica dental, gestión citas odontología, reducción ausencias dentistas, recordatorios pacientes dentales, software clínica dental, automatización comunicación pacientes, whatsapp clínica dental"
   },
   "physiotherapy": {
@@ -21,7 +21,7 @@
   },
   "patient_management": {
     "title": "🏥 Soluciones de gestión de pacientes | Reducción de ausencias | IAEVA",
-    "description": "🤖 Transforma la gestión de pacientes con el asistente virtual IAEVA. Reduce ausencias hasta un 60%, automatiza las comunicaciones y mejora la experiencia del paciente con WhatsApp integrado.",
+    "description": "🤖 Transforma la gestión de pacientes con el asistente virtual IAEVA. Citas, recordatorios y lista de espera por WhatsApp, con una persona disponible cuando hace falta.",
     "keywords": "gestión pacientes salud, reducción ausencias médicas, asistente virtual médico, automatización comunicaciones salud, optimización citas médicos, WhatsApp clínicas médicas"
   }
 } 

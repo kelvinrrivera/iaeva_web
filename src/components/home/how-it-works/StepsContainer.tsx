@@ -8,7 +8,7 @@ const StepsContainer = () => {
     {
       "number": "1",
       "title": t('customer_service.step1_title', "Interacción Inteligente"),
-      "description": t('customer_service.step1_description', "IAEVA atiende consultas en WhatsApp y el chat web, resolviendo dudas en segundos o derivando al equipo humano cuando es necesario."),
+      "description": t('customer_service.step1_description', "IAEVA atiende las consultas de WhatsApp, resolviendo dudas en segundos o derivando al equipo humano cuando es necesario."),
       "delay": "0.1s",
       "color": "from-iaeva-blue to-iaeva-teal"
     },

@@ -12,11 +12,12 @@ export const organizationSchema = {
   "url": "https://iaeva.com",
   "logo": {
     "@type": "ImageObject",
-    "url": "https://iaeva.com/logo/iaeva-logo.png",
-    "width": 600,
-    "height": 60
+    "url": "https://iaeva.com/logo/logo.png"
   },
-  "description": "Asistente virtual inteligente especializado en optimización sanitaria para clínicas y hospitales. Mejora la eficiencia operativa y reduce ausencias de pacientes hasta un 60%.",
+  "image": "https://iaeva.com/logo/og-image.png",
+  "description": "IAEVA es un asistente de WhatsApp con inteligencia artificial para clínicas y centros de salud: da citas, envía recordatorios, gestiona la lista de espera y pasa la conversación al equipo cuando hace falta.",
+  "areaServed": ["España", "México", "Colombia", "Argentina", "Chile", "República Dominicana"].map((name) => ({ "@type": "Country", name })),
+  "knowsAbout": ["Gestión de citas médicas", "WhatsApp Business", "Reglamento europeo de Inteligencia Artificial", "Protección de datos en salud"],
   "sameAs": [
     "https://www.linkedin.com/in/kelvinrrivera/"
   ],
@@ -29,7 +30,7 @@ export const organizationSchema = {
     "telephone": "+34-649-06-17-30",
     "contactType": "customer service",
     "email": "info@iaeva.com",
-    "availableLanguage": ["Spanish", "French"]
+    "availableLanguage": ["Spanish"]
   }
 };
 
@@ -39,7 +40,8 @@ export const sitelinksSearchBoxSchema = {
   "@type": "WebSite",
   "@id": "https://iaeva.com/#website",
   "url": "https://iaeva.com",
-  "name": "IAEVA - Asistente Virtual Inteligente para Salud",
+  "name": "IAEVA",
+  "inLanguage": "es",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
@@ -100,7 +102,7 @@ export const createMedicalAppSchema = (
     "name": "IAEVA",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://iaeva.com/logo/iaeva-logo.png"
+      "url": "https://iaeva.com/logo/logo.png"
     }
   }
 });

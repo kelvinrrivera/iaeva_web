@@ -56,7 +56,6 @@ const ResourcesPage = () => {
         title="Recursos y herramientas médicas | IAEVA"
         description="Acceda a nuestras calculadoras y herramientas médicas gratuitas para profesionales de la salud y pacientes. Incluye calculadora de IMC, peso ideal y convertidor de unidades médicas."
         canonicalUrl="/recursos"
-        ogImage="/images/resources-og-image.jpg"
         keywords="calculadora IMC, calculadora peso ideal, convertidor unidades médicas, herramientas médicas, recursos sanitarios"
         structuredData={[organizationSchema]}
         socialProfiles={socialProfiles}

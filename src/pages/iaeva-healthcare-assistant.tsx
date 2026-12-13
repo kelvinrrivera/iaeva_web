@@ -45,7 +45,6 @@ const IAEVAHealthcareAssistant = () => {
         title="🩺 Asistente virtual inteligente para el sector sanitario | IAEVA"
         description="🤖 IAEVA es el asistente virtual especializado en optimización sanitaria. Reduce ausencias de pacientes hasta un 60%, mejora la eficiencia operativa y automatiza comunicaciones con pacientes."
         canonicalUrl="/iaeva-healthcare-assistant"
-        ogImage="/images/iaeva-healthcare-assistant.jpg"
         keywords="asistente virtual sanitario, asistente AI para hospitales, optimización agenda médica, gestión citas médicas, reducción ausencias pacientes, automatización sanitaria, IA sector salud"
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}
@@ -100,7 +99,7 @@ const IAEVAHealthcareAssistant = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Asistente virtual multicanal</h3>
               <p className="text-gray-600">
-                Comunicación automatizada con pacientes a través de WhatsApp, email, SMS y llamadas 
+                Comunicación automatizada con pacientes por WhatsApp 
                 para gestión de citas, recordatorios y resolución de consultas frecuentes.
               </p>
             </motion.div>

@@ -28,7 +28,6 @@ const PhysiotherapyPracticeManagementFR = () => {
         title={t('meta:physiotherapy.title')}
         description={t('meta:physiotherapy.description')}
         canonicalUrl="/fr/physiotherapy-practice-management"
-        ogImage="/images/physiotherapy-practice-management.jpg"
         keywords={t('meta:physiotherapy.keywords')}
         structuredData={[organizationSchema]}
         socialProfiles={socialProfiles}

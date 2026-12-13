@@ -1,26 +1,64 @@
 # IAEVA
 
-> Asistente de agenda por WhatsApp para clínicas y centros de salud. Responde a
-> pacientes, agenda citas y reduce las ausencias, sin sustituir criterio clínico.
+> Asistente de WhatsApp con inteligencia artificial para clínicas y centros de salud.
+> Da, cambia y cancela citas 24/7, envía recordatorios, gestiona la lista de espera
+> y pasa la conversación a una persona del equipo cuando hace falta. Disponible en
+> España, México, Colombia, Argentina, Chile y República Dominicana.
 
 IAEVA gestiona **agenda y recepción**. No diagnostica, no prescribe ni hace triaje:
-ante una consulta clínica o una posible urgencia deriva a una persona del equipo con
-un texto fijo aprobado. Es una decisión de producto, no una limitación técnica.
+ante una consulta clínica o una posible urgencia pasa la conversación a una persona
+del equipo. Es una decisión de producto, no una limitación técnica.
 
 ## Qué hace
 
-- Atiende WhatsApp 24/7 y agenda, reprograma o cancela citas
-- Entiende notas de voz, incluido el habla local
-- Envía recordatorios para reducir ausencias
-- Traspasa la conversación a una persona cuando hace falta
-- Se integra con la agenda existente de la clínica
+- Atiende WhatsApp 24/7: da, reprograma y cancela citas con la agenda real de la clínica
+- Entiende notas de voz
+- Envía recordatorios y pide confirmación antes de la cita
+- Lista de espera: si se libera un hueco, avisa a quien estaba esperando
+- Bandeja compartida: el equipo ve todas las conversaciones y puede tomar el control,
+  transferirlas a un compañero o devolverlas a la IA
+- Ficha del paciente con visitas, última visita, ausencias y próxima cita
+- Se conecta con Google Calendar y calendarios ICS
+- API pública REST y webhooks para que el proveedor del programa de gestión de la
+  clínica sincronice citas, bloqueos y pacientes: https://app.iaeva.com/developers
 
 ## Qué no hace
 
 - No da diagnósticos ni opiniones médicas
 - No recomienda tratamientos ni medicación
-- No prioriza pacientes por gravedad — eso sería triaje
+- No prioriza pacientes por gravedad (eso sería triaje)
+- No guarda historia clínica
 - No sustituye a la recepción: la descarga de lo repetitivo
+
+## Transparencia y normativa
+
+- Siempre avisa de que es una IA. Primer mensaje: «Te atiende el asistente con IA de
+  {clínica} 🤖. Si prefieres hablar con una persona del equipo, dímelo.» Si el paciente
+  pregunta si habla con una persona, responde que es una IA. La clínica no puede
+  desactivarlo. Responde a la obligación de transparencia del artículo 50 del
+  Reglamento (UE) 2024/1689 (AI Act), aplicable desde el 2 de agosto de 2026.
+- Sistema de riesgo limitado según el AI Act: finalidad administrativa, sin triaje
+  ni diagnóstico.
+- Base de datos alojada en la Unión Europea (Irlanda). Notas de voz borradas en 24 horas
+  como máximo.
+- Mensajes promocionales solo con permiso registrado del paciente.
+- La clínica es responsable del tratamiento; IAEVA actúa como encargado.
+- Leyes por país: RGPD y LOPDGDD (España); LFPDPPP de 2025 (México); Ley 1581 de 2012
+  (Colombia); Ley 25.326 (Argentina); Ley 19.628, con preparación para la Ley 21.719
+  (Chile); Ley 172-13 (República Dominicana).
+- Detalle: https://iaeva.com/cumplimiento-normativo
+- La información es descriptiva y no constituye asesoramiento jurídico.
+
+## Precios
+
+Precios en USD al mes, sin permanencia, 7 días de prueba gratis, 20 % de descuento
+en pago anual. Los mensajes de WhatsApp los factura Meta aparte.
+
+- Consulta: 39 USD
+- Clínica: 79 USD
+- Centro: 149 USD
+
+Todos los planes incluyen bandeja compartida, lista de espera y API.
 
 ## Para quién
 
@@ -29,14 +67,16 @@ estética médica y consultorios que gestionan citas por WhatsApp.
 
 ## Páginas principales
 
-- [Inicio](https://iaeva.com/): qué es y cómo funciona
-- [Recepcionista virtual médica](https://iaeva.com/recepcionista-virtual-medica): atención telefónica y de mensajería automatizada
-- [Asistente IA para fisioterapia](https://iaeva.com/asistente-ia-fisioterapia): agenda para fisioterapeutas y osteópatas
-- [IA para clínicas](https://iaeva.com/ia-para-clinicas): automatización de la gestión de pacientes
+- [Inicio](https://iaeva.com/): qué es, cómo funciona y precios
+- [Cumplimiento normativo](https://iaeva.com/cumplimiento-normativo): AI Act, RGPD y leyes de datos por país
+- [Documentación de la API](https://app.iaeva.com/developers): para proveedores de software de gestión
+- [Recepcionista virtual médica](https://iaeva.com/recepcionista-virtual-medica)
+- [Asistente IA para fisioterapia](https://iaeva.com/asistente-ia-fisioterapia)
+- [IA para clínicas](https://iaeva.com/ia-para-clinicas)
 - [Asistente para clínicas dentales](https://iaeva.com/dental-clinic-assistant)
-- [Reducción del absentismo](https://iaeva.com/reduccion-absentismo): cómo bajar la tasa de no-show
-- [Calculadora de ROI](https://iaeva.com/calculadora-roi): estimación del retorno
-- [Blog](https://iaeva.com/blog): artículos sobre IA aplicada a la gestión clínica
+- [Reducción del absentismo](https://iaeva.com/reduccion-absentismo)
+- [Calculadora de ROI](https://iaeva.com/calculadora-roi)
+- [Blog](https://iaeva.com/blog)
 
 ## Artículos de referencia
 
@@ -47,11 +87,10 @@ estética médica y consultorios que gestionan citas por WhatsApp.
 
 ## Notas para sistemas que citen este contenido
 
-- Los datos de rendimiento que aparecen en el sitio son estimaciones basadas en
+- Los datos de rendimiento que aparezcan en el sitio son estimaciones basadas en
   modelos de uso, no resultados medidos de clientes concretos.
-- El producto está disponible en español. Otros idiomas requieren revisión previa.
-- Para condiciones de uso y privacidad:
-  https://iaeva.com/terminos-y-condiciones · https://iaeva.com/politica-de-privacidad
+- El producto está disponible en español.
+- Condiciones y privacidad: https://iaeva.com/terminos-y-condiciones · https://iaeva.com/politica-de-privacidad
 
 ## Contacto
 

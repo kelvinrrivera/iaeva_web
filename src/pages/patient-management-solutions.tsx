@@ -22,7 +22,7 @@ const PatientManagementSolutions = () => {
   const faqData = createFAQSchema([
     {
       question: "¿Qué es IAEVA y cómo mejora la gestión de pacientes?",
-      answer: "IAEVA es un asistente virtual inteligente especializado en el sector sanitario que automatiza la comunicación con pacientes a través de múltiples canales (WhatsApp, email, SMS), gestiona citas médicas, reduce ausencias hasta un 60%, y optimiza la operación de centros médicos, liberando al personal administrativo de tareas repetitivas."
+      answer: "IAEVA es un asistente virtual inteligente especializado en el sector sanitario que automatiza la comunicación con pacientes por WhatsApp, gestiona citas médicas, reduce ausencias hasta un 60%, y optimiza la operación de centros médicos, liberando al personal administrativo de tareas repetitivas."
     },
     {
       question: "¿Cómo ayuda IAEVA a reducir las ausencias de pacientes?",
@@ -46,7 +46,6 @@ const PatientManagementSolutions = () => {
         title="🏥 Soluciones de gestión de pacientes | IAEVA"
         description="🤖 Transforme la gestión de pacientes en su centro médico con IAEVA. Reducción de ausencias, optimización de agendas y comunicación multicanal automatizada."
         canonicalUrl="/patient-management-solutions"
-        ogImage="/images/patient-management-solutions.jpg"
         keywords="gestión pacientes, reducción ausencias médicas, optimización agenda clínica, comunicación automatizada pacientes, asistente virtual sanitario, eficiencia operativa sanidad"
         structuredData={[organizationSchema]}
         socialProfiles={socialProfiles}
@@ -147,7 +146,7 @@ const PatientManagementSolutions = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Asistente virtual multicanal</h3>
               <p className="text-gray-600">
-                Comunicación automatizada con pacientes a través de WhatsApp, email, SMS y llamadas 
+                Comunicación automatizada con pacientes por WhatsApp 
                 para gestión de citas, recordatorios y resolución de consultas frecuentes.
               </p>
             </motion.div>

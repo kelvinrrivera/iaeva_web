@@ -21,7 +21,7 @@ const DentalClinicAssistant = () => {
   const faqData = createFAQSchema([
     {
       question: "¿Cómo ayuda IAEVA a las clínicas dentales a reducir ausencias?",
-      answer: "IAEVA reduce las ausencias en clínicas dentales hasta un 60% mediante recordatorios automatizados personalizados enviados por WhatsApp, SMS o email, confirmación simplificada de citas, y algoritmos predictivos que identifican pacientes con alto riesgo de ausencia para aplicar protocolos específicos de recordatorio."
+      answer: "IAEVA reduce las ausencias en clínicas dentales hasta un 60% mediante recordatorios automatizados personalizados enviados por WhatsApp, confirmación simplificada de citas, y algoritmos predictivos que identifican pacientes con alto riesgo de ausencia para aplicar protocolos específicos de recordatorio."
     },
     {
       question: "¿Puede IAEVA integrarse con el software de gestión de mi clínica dental?",
@@ -45,7 +45,6 @@ const DentalClinicAssistant = () => {
         title="Asistente virtual para clínicas dentales | Gestión de citas | IAEVA"
         description="Optimice la gestión de pacientes en su clínica dental con IAEVA. Reduzca el absentismo y confirme citas automáticamente por WhatsApp."
         canonicalUrl="/dental-clinic-assistant"
-        ogImage="/images/dental-clinic-assistant.jpg"
         keywords="asistente virtual clínica dental, gestión citas odontología, reducción ausencias dentistas, recordatorios pacientes dentales, software clínica dental, automatización comunicación pacientes, whatsapp clínica dental"
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}
@@ -160,7 +159,7 @@ const DentalClinicAssistant = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Comunicación multicanal</h3>
               <p className="text-gray-600">
-                Interacción con pacientes a través de WhatsApp, email y SMS para confirmaciones,
+                Interacción con pacientes por WhatsApp para confirmaciones,
                 recordatorios e instrucciones pre y post tratamiento, adaptándose a las preferencias
                 de cada paciente.
               </p>

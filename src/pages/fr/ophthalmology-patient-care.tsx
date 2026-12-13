@@ -28,7 +28,6 @@ const OphthalmologyPatientCareFR = () => {
         title={t('meta:ophthalmology.title')}
         description={t('meta:ophthalmology.description')}
         canonicalUrl="/fr/ophthalmology-patient-care"
-        ogImage="/images/ophthalmology-patient-care.jpg"
         keywords={t('meta:ophthalmology.keywords')}
         structuredData={[organizationSchema]}
         socialProfiles={socialProfiles}

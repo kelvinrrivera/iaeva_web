@@ -21,7 +21,7 @@ const BlogCTA = ({ category }: BlogCTAProps) => {
             case 'Casos prácticos':
                 return {
                     title: '¿Cuántas citas pierde tu centro al mes?',
-                    description: 'Calcula exactamente cuánto dinero estás perdiendo por ausencias y llamadas no atendidas con nuestra calculadora ROI.',
+                    description: 'Calcula exactamente cuánto dinero estás perdiendo por ausencias y mensajes sin responder con nuestra calculadora ROI.',
                     link: '/calculadora-roi',
                     label: 'Calcular Pérdidas Ahora',
                     icon: <Calculator className="w-6 h-6" />
@@ -45,7 +45,7 @@ const BlogCTA = ({ category }: BlogCTAProps) => {
             default:
                 return {
                     title: 'Moderniza la Atención al Paciente',
-                    description: 'Implementa una recepcionista virtual inteligente que atiende llamadas, WhatsApp y agenda citas 24/7.',
+                    description: 'Implementa una recepcionista virtual inteligente que atiende tu WhatsApp y agenda citas 24/7.',
                     link: '/recepcionista-virtual-medica',
                     label: 'Conocer a la Recepcionista Virtual',
                     icon: <MessageSquare className="w-6 h-6" />

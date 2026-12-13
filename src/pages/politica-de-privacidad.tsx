@@ -24,7 +24,6 @@ const PrivacyPolicy = () => {
         title="Política de privacidad | IAEVA"
         description="Política de privacidad de IAEVA. Conozca cómo recopilamos, utilizamos y protegemos sus datos personales cuando utiliza nuestros servicios y herramientas."
         canonicalUrl="/politica-de-privacidad"
-        ogImage="/images/legal-og-image.jpg"
         keywords="privacidad IAEVA, protección datos, política privacidad asistente virtual, RGPD IAEVA, datos personales"
         structuredData={[organizationSchema]}
         socialProfiles={socialProfiles}

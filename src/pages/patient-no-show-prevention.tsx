@@ -45,7 +45,6 @@ const PatientNoShowPrevention = () => {
         title="📅 Prevención de ausencias de pacientes | Reducción de no-shows hasta 60% | IAEVA"
         description="🤖 Sistema inteligente para reducir ausencias de pacientes hasta un 60%. Optimice su agenda médica, mejore la rentabilidad y ofrezca mejor experiencia al paciente con IAEVA."
         canonicalUrl="/patient-no-show-prevention"
-        ogImage="/images/patient-no-show-prevention.jpg"
         keywords="prevención ausencias pacientes, reducción no-shows médicos, optimización agenda médica, recordatorios citas médicas, sistema reducción ausencias, algoritmo predicción cancelaciones, confirmación citas automática"
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}
@@ -157,7 +156,7 @@ const PatientNoShowPrevention = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Recordatorios personalizados</h3>
               <p className="text-gray-600">
-                Sistema multicanal (WhatsApp, email, SMS, llamadas) con mensajes personalizados 
+                Recordatorios por WhatsApp con mensajes personalizados 
                 según el perfil del paciente y tipo de cita médica.
               </p>
             </motion.div>

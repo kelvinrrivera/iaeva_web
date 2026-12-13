@@ -45,7 +45,6 @@ const MedicalCenterEfficiency = () => {
         title="🏥 Eficiencia en centros médicos | IAEVA"
         description="🤖 Optimice la operación de su centro médico con nuestro asistente virtual. Reduzca ausencias, coordine especialistas y mejore la experiencia del paciente."
         canonicalUrl="/medical-center-efficiency"
-        ogImage="/images/medical-center-efficiency.jpg"
         keywords="eficiencia centros médicos, asistente virtual sanidad, gestión citas médicas, coordinación especialistas, reducción ausencias pacientes, automatización agenda médica, optimización clínicas"
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}
@@ -214,7 +213,7 @@ const MedicalCenterEfficiency = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Comunicación multicanal</h3>
               <p className="text-gray-600">
-                Interacción personalizada con pacientes a través de WhatsApp, email y SMS 
+                Interacción personalizada con pacientes por WhatsApp 
                 para confirmaciones, instrucciones pre-consulta y resolución de dudas.
               </p>
             </motion.div>

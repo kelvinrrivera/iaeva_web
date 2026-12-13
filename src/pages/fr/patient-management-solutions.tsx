@@ -29,7 +29,6 @@ const PatientManagementSolutionsFR = () => {
         title={t('meta:patient_management.title')}
         description={t('meta:patient_management.description')}
         canonicalUrl="/fr/patient-management-solutions"
-        ogImage="/images/patient-management-solutions.jpg"
         keywords={t('meta:patient_management.keywords')}
         structuredData={[organizationSchema]}
         socialProfiles={socialProfiles}

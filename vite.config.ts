@@ -54,7 +54,9 @@ export default defineConfig(({ mode }) => ({
   },
   build: {
     outDir: "dist",
-    target: 'esnext',
+    // Navegadores de los últimos ~4 años (Safari 14 incluido: iPhone sin actualizar).
+    // Con 'esnext' salía sintaxis que Safari antiguo no entiende y la página quedaba en blanco.
+    target: ['es2020', 'chrome87', 'edge88', 'firefox78', 'safari14'],
     minify: 'terser',
     cssMinify: true,
     cssCodeSplit: true,

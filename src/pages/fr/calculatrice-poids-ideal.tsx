@@ -134,7 +134,6 @@ const IdealWeightPageFR = () => {
         title={`⚖️ ${t('ideal_weight.title')} | ${t('page_title')} | IAEVA`}
         description={`📊 ${t('ideal_weight.description')} 🔍 Inclut différentes formules médicales selon le genre et la corpulence.`}
         canonicalUrl="/fr/calculatrice-poids-ideal"
-        ogImage="/images/tools/ideal-weight-calculator-preview.jpg"
         keywords={keywordsArray.join(", ")}
         structuredData={[appSchema, faqSchema, howToSchema]}
         socialProfiles={socialProfiles}

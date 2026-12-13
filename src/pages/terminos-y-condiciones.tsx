@@ -24,7 +24,6 @@ const TermsAndConditions = () => {
         title="Términos y condiciones | IAEVA"
         description="Términos y condiciones de uso de IAEVA, el asistente virtual para el sector sanitario. Conozca las normas que rigen el uso de nuestros servicios y herramientas."
         canonicalUrl="/terminos-y-condiciones"
-        ogImage="/images/legal-og-image.jpg"
         keywords="términos uso IAEVA, condiciones servicio, términos legales, políticas uso asistente virtual, acuerdo usuario IAEVA"
         structuredData={[organizationSchema]}
         socialProfiles={socialProfiles}

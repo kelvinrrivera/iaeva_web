@@ -1,3 +1,4 @@
+import { SIGNUP_URL } from '@/config/app-urls';
 import { Check, Clock, Phone, MessageSquare, Brain, Camera, ChevronRight, ArrowRight, /*MicrophoneIcon,*/ Paperclip, Smile, SendHorizontal } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -463,13 +464,13 @@ const IAEVAWhatsApp = () => {
               <p className="text-gray-600 max-w-2xl mx-auto mb-8">
                 {t('whatsapp_demo.cta_description')}
               </p>
-              <Link
-                to="/contacto"
+              <a
+                href={SIGNUP_URL}
                 className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-green-500 to-emerald-600 text-white font-medium rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 text-lg"
               >
                 <span>{t('whatsapp_demo.cta_button')}</span>
                 <ArrowRight className="ml-2 h-5 w-5" />
-              </Link>
+              </a>
             </div>
           </div>
         </div>

@@ -3,6 +3,8 @@ import { SIGNUP_URL } from '@/config/app-urls';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
+import { FAQ_KEYS } from "@/content/platform";
+
 interface FAQItem {
   question: string;
   answer: string;
@@ -16,39 +18,20 @@ const FAQ = () => {
     setOpenIndex(openIndex === index ? null : index);
   };
 
-  const faqItems: FAQItem[] = [
-    {
-      question: t('faq.question1'),
-      answer: t('faq.answer1')
-    },
-    {
-      question: t('faq.question2'),
-      answer: t('faq.answer2')
-    },
-    {
-      question: t('faq.question3'),
-      answer: t('faq.answer3')
-    },
-    {
-      question: t('faq.question4'),
-      answer: t('faq.answer4')
-    },
-    {
-      question: t('faq.question5'),
-      answer: t('faq.answer5')
-    }
-  ];
+  // Las preguntas viven en el locale (faq.question1..N). Si un idioma tiene menos,
+  // i18n devuelve la clave tal cual y la pregunta se omite.
+  const faqItems: FAQItem[] = FAQ_KEYS.map((n) => ({
+    question: t(`faq.question${n}`),
+    answer: t(`faq.answer${n}`),
+  })).filter((f) => !f.question.startsWith('faq.'));
 
   return (
-    <section className="py-16 bg-gray-50 dark:bg-gray-900">
+    <section id="preguntas" aria-labelledby="faq-title" className="py-16 bg-gray-50 dark:bg-gray-900">
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <h2 className="text-sm font-semibold text-iaeva-blue-dark dark:text-iaeva-teal uppercase tracking-wider mb-2">
-            {t('faq.subtitle')}
-          </h2>
-          <h3 className="text-3xl font-bold mb-6 text-gray-900 dark:text-white">
+          <h2 id="faq-title" className="text-3xl font-bold mb-6 text-gray-900 dark:text-white">
             {t('faq.title')}
-          </h3>
+          </h2>
           <p className="text-gray-600 dark:text-gray-300">
             {t('faq.description')}
           </p>

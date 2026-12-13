@@ -11,31 +11,15 @@
       dos `meta description`: Google lee la primera, que era la genérica de la home. Por
       eso las 27 páginas mostraban la misma descripción aunque cada una definiera la suya.
     -->
-    <title data-rh="true">IAEVA | Asistente Virtual para Empresas de Salud | KelvinScale</title>
-    <meta data-rh="true" name="description" content="IAEVA - Asistente virtual inteligente para empresas de salud. Mejora la atención al paciente y optimiza la gestión de citas las 24 horas." />
+    <title data-rh="true">IAEVA · Asistente de WhatsApp con IA para clínicas</title>
+    <meta data-rh="true" name="description" content="Asistente de WhatsApp con IA para clínicas: da citas 24/7, envía recordatorios, avisa de que es una IA y pasa la conversación a tu equipo cuando hace falta." />
     <meta name="author" content="KelvinScale" />
-    <meta name="robots" content="index, follow" />
-    <meta name="keywords" content="asistente virtual, inteligencia artificial, salud, atención al paciente, IA conversacional, citas médicas" />
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://iaeva.com/" />
-    <meta data-rh="true" property="og:title" content="IAEVA | Asistente Virtual Inteligente para Salud" />
-    <meta data-rh="true" property="og:description" content="Automatiza la atención al paciente y la gestión de citas con IAEVA, el asistente virtual IA para empresas de salud. Disponible 24/7." />
-    <meta property="og:image" content="/images/iaeva-og-image.jpg" />
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://iaeva.com/" />
-    <meta property="twitter:title" content="IAEVA | Asistente Virtual Inteligente para Salud" />
-    <meta property="twitter:description" content="Automatiza la atención al paciente y la gestión de citas con IAEVA, el asistente virtual IA para empresas de salud. Disponible 24/7." />
-    <meta property="twitter:image" content="/images/iaeva-og-image.jpg" />
-    
-    <!-- Languages alternates -->
-    <link rel="alternate" hreflang="es" href="https://iaeva.com/" />
-    <link rel="alternate" hreflang="fr" href="https://iaeva.com/fr/" />
-    <link rel="canonical" href="https://iaeva.com/" />
-    
+    <!--
+      robots, keywords, Open Graph, Twitter, canonical y hreflang los pone SEOHead en
+      cada página. Aquí no se repiten: Helmet no reemplaza etiquetas sin `data-rh` y el
+      HTML acababa con dos canonical (el de la home y el de la página) y una og:image
+      que no existe.
+    -->
     <!-- Precargar fuentes webfonts optimizado -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -103,29 +87,8 @@
     </script>
     
     <!-- Structured Data / Schema.org -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "IAEVA",
-        "applicationCategory": "HealthApplication",
-        "operatingSystem": "Web",
-        "description": "Asistente virtual inteligente para empresas de salud. Mejora la atención al paciente y optimiza la gestión de citas las 24 horas.",
-        "offers": {
-          "@type": "Offer",
-          "price": "Contactar para precios",
-          "priceCurrency": "EUR"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "KelvinScale",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://kelvinscale.net/wp-content/uploads/2024/09/ks_new_logo.png"
-          }
-        }
-      }
-    </script>
+    <!-- Los datos estructurados los pone cada página (SEOHead). Aquí había un
+         SoftwareApplication con precio inválido que se repetía en las 28 páginas. -->
     
     <!-- Cargar CSS crítico inline para renderizado inicial -->
     <style>

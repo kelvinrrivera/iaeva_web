@@ -45,7 +45,6 @@ const MedicalTools = () => {
         title="🧰 Herramientas médicas gratuitas | Calculadoras y conversores | IAEVA"
         description="📊 Utilice nuestras herramientas médicas gratuitas: calculadora IMC avanzada, conversor unidades médicas, calculadora dosis, códigos CIE-10/11 y más recursos para profesionales sanitarios."
         canonicalUrl="/medical-tools"
-        ogImage="/images/medical-tools.jpg"
         keywords="herramientas médicas online, calculadora IMC, conversor unidades médicas, calculadora dosis medicamentos, recursos sanitarios gratuitos, instrumentos clínicos digitales, herramientas salud profesionales, convertidor códigos CIE"
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}

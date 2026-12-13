@@ -25,7 +25,7 @@ const ReduccionAbsentismo = () => {
         <PageLayout>
             <SEOHead
                 title="Cómo reducir absentismo de pacientes en clínicas | IAEVA"
-                description="Reduce las citas perdidas hasta un 60% con recordatorios automáticos por WhatsApp. La solución de IA para clínicas médicas y dentales."
+                description="Reduce las citas perdidas con recordatorios y confirmación por WhatsApp y una lista de espera que rellena los huecos. IA para clínicas médicas y dentales."
                 canonicalUrl="/reduccion-absentismo"
                 keywords="reducir absentismo pacientes, recordatorios citas whatsapp, no-show clinica, confirmar citas automaticamente, gestion citas medicas ia"
                 structuredData={[organizationSchema]}

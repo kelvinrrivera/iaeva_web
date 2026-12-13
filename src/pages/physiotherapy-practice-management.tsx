@@ -21,7 +21,7 @@ const PhysiotherapyPracticeManagement = () => {
   const faqData = createFAQSchema([
     {
       question: "¿Cómo ayuda IAEVA a las clínicas de fisioterapia a gestionar pacientes?",
-      answer: "IAEVA optimiza la gestión de pacientes en fisioterapia automatizando recordatorios de citas, enviando instrucciones de ejercicios personalizados, gestionando el seguimiento de tratamientos prolongados, y reduciendo las ausencias hasta un 60% mediante comunicaciones multicanal (WhatsApp, email, SMS)."
+      answer: "IAEVA optimiza la gestión de pacientes en fisioterapia automatizando recordatorios de citas, enviando instrucciones de ejercicios personalizados, gestionando el seguimiento de tratamientos prolongados, y reduciendo las ausencias hasta un 60% mediante recordatorios por WhatsApp."
     },
     {
       question: "¿Puede IAEVA gestionar planes de tratamiento fisioterapéuticos?",
@@ -45,7 +45,6 @@ const PhysiotherapyPracticeManagement = () => {
         title="🏥 Gestión de prácticas de fisioterapia | IAEVA"
         description="🤖 Optimice su clínica de fisioterapia con nuestro asistente virtual. Reduzca ausencias, automatice seguimientos de tratamientos y mejore la experiencia del paciente."
         canonicalUrl="/physiotherapy-practice-management"
-        ogImage="/images/physiotherapy-management.jpg"
         keywords="gestión fisioterapia, software clínica fisioterapia, agenda fisioterapeutas, reducción ausencias pacientes, recordatorios ejercicios, seguimiento tratamientos, asistente virtual fisioterapia"
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}
@@ -210,7 +209,7 @@ const PhysiotherapyPracticeManagement = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Comunicación multicanal</h3>
               <p className="text-gray-600">
-                Interacción con pacientes a través de WhatsApp, email y SMS para confirmar citas,
+                Interacción con pacientes por WhatsApp para confirmar citas,
                 enviar instrucciones de ejercicios y resolver dudas sobre tratamientos.
               </p>
             </motion.div>

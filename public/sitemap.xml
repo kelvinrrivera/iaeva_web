@@ -4,8 +4,11 @@
     <loc>https://iaeva.com/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iaeva.com/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://iaeva.com/fr" />
+  </url>
+  <url>
+    <loc>https://iaeva.com/cumplimiento-normativo</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://iaeva.com/casos-de-uso</loc>

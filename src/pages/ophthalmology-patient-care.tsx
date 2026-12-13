@@ -45,7 +45,6 @@ const OphthalmologyPatientCare = () => {
         title="👁️ Atención oftalmológica al paciente | IAEVA"
         description="🤖 Optimice su clínica oftalmológica con nuestro asistente virtual. Reduzca ausencias, automatice seguimientos post-cirugía y mejore la experiencia del paciente."
         canonicalUrl="/ophthalmology-patient-care"
-        ogImage="/images/ophthalmology-care.jpg"
         keywords="gestión clínica oftalmológica, software oftalmología, asistente virtual oftalmología, reducción ausencias pacientes, seguimiento post-cirugía ocular, recordatorios colirios, gestión citas oftalmólogo"
         structuredData={[organizationSchema, faqData]}
         socialProfiles={socialProfiles}
@@ -212,7 +211,7 @@ const OphthalmologyPatientCare = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Comunicación multicanal</h3>
               <p className="text-gray-600">
-                Interacción con pacientes a través de WhatsApp, email y SMS para confirmar citas,
+                Interacción con pacientes por WhatsApp para confirmar citas,
                 enviar instrucciones pre y post-consulta, y resolver dudas frecuentes.
               </p>
             </motion.div>

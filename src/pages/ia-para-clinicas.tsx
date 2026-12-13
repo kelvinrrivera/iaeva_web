@@ -4,7 +4,9 @@ import PageLayout from "@/components/layout/PageLayout";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Check, Zap, Users, BarChart3, MessageSquare } from "lucide-react";
 import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
+import SEOHead from "@/components/shared/SEOHead";
+import { organizationSchema, socialProfiles } from "@/lib/schema";
+import { PLANS } from "@/content/platform";
 import { motion } from "framer-motion";
 import FAQSection from "@/components/shared/FAQSection";
 
@@ -12,23 +14,23 @@ const IAParaClinicas = () => {
     const faqData = [
         {
             question: "¿Cómo ayuda IAEVA a reducir el absentismo de pacientes?",
-            answer: "Nuestro sistema envía recordatorios inteligentes por WhatsApp y SMS que requieren confirmación. Si un paciente cancela, IAEVA contacta automáticamente a los pacientes en lista de espera para cubrir ese hueco inmediatamente, recuperando hasta un 40% de ingresos perdidos."
+            answer: "Nuestro sistema envía recordatorios inteligentes por WhatsApp que piden confirmación. Si un paciente cancela, IAEVA contacta automáticamente a los pacientes en lista de espera para cubrir ese hueco inmediatamente, recuperando hasta un 40% de ingresos perdidos."
         },
         {
             question: "¿Es difícil de usar para mi personal administrativo?",
-            answer: "Para nada. IAEVA funciona en piloto automático. Tu equipo solo recibe notificaciones cuando hay una acción compleja que requiere intervención humana. Además, incluimos formación inicial gratuita."
+            answer: "Para nada. IAEVA funciona en piloto automático. Tu equipo solo recibe notificaciones cuando hay una acción compleja que requiere intervención humana. "
         },
         {
             question: "¿Cuánto tiempo se tarda en implementar en mi clínica?",
-            answer: "La configuración básica está lista en 48 horas. La integración profunda con tu CRM depende del proveedor, pero generalmente entre 5 y 10 días laborables."
+            answer: "La configuración básica se hace en una tarde. La conexión con tu programa de gestión depende de tu proveedor, que la hace con nuestra API pública."
         },
         {
             question: "¿Qué pasa con la gestión de pagos?",
-            answer: "Podemos configurar el sistema para solicitar pagos por adelantado o fianzas en ciertos tipos de citas para asegurar la asistencia, todo integrado en la conversación de chat."
+            answer: "IAEVA pide confirmación antes de cada cita y, si el paciente cancela, ofrece el hueco a la lista de espera. Así se reduce el impacto de las ausencias sin cobrar por adelantado."
         },
         {
             question: "¿Sirve para clínicas pequeñas o solo grandes centros?",
-            answer: "IAEVA es modular. Tenemos planes específicos para consultorios unipersonales que solo necesitan gestión de citas y planes Enterprise para redes de clínicas con múltiples sedes."
+            answer: "Hay tres planes: Consulta (39 USD/mes) para un profesional, Clínica (79 USD/mes) para equipos y Centro (149 USD/mes) para varias sedes."
         }
     ];
 
@@ -39,12 +41,8 @@ const IAParaClinicas = () => {
                 "@type": "SoftwareApplication",
                 "name": "IAEVA Sistema Operativo Clínico",
                 "applicationCategory": "BusinessApplication",
-                "operatingSystem": "Cloud",
-                "offers": {
-                    "@type": "Offer",
-                    "price": "149.00",
-                    "priceCurrency": "EUR"
-                },
+                "operatingSystem": "Web",
+                "offers": PLANS.map((p) => ({ "@type": "Offer", "name": p.name, "price": String(p.usd), "priceCurrency": "USD" })),
                 "description": "Plataforma integral de Inteligencia Artificial para gestión de clínicas. Unifica agenda, WhatsApp, marketing y pagos en un solo sistema."
             },
             {
@@ -63,17 +61,13 @@ const IAParaClinicas = () => {
 
     return (
         <PageLayout>
-            <Helmet>
-                <title>IA para Clínicas y Centros Médicos | Automatización Total</title>
-                <meta
-                    name="description"
-                    content="Centraliza la gestión de tu clínica con Inteligencia Artificial. WhatsApp, Citas, Recordatorios y Pagos en una sola plataforma."
-                />
-                <meta name="keywords" content="ia para clinicas, software gestion clinica, automatizacion whatsapp clinica, crm medico ia" />
-                <script type="application/ld+json">
-                    {JSON.stringify(structuredData)}
-                </script>
-            </Helmet>
+            <SEOHead
+                title="IA para clínicas: citas, recordatorios y lista de espera por WhatsApp | IAEVA"
+                description="Asistente de WhatsApp con IA para clínicas y centros médicos: citas 24/7, recordatorios, lista de espera, bandeja compartida y API para tu programa de gestión."
+                canonicalUrl="/ia-para-clinicas"
+                structuredData={[organizationSchema, structuredData]}
+                socialProfiles={socialProfiles}
+            />
 
             {/* Hero Section */}
             <section className="relative pt-32 pb-24 overflow-hidden bg-gradient-to-br from-iaeva-bg-light to-white">
@@ -120,7 +114,7 @@ const IAParaClinicas = () => {
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900">Automatización donde más importa</h2>
-                        <p className="text-xl text-gray-600">Elimina el 80% del trabajo administrativo repetitivo con nuestra tecnología.</p>
+                        <p className="text-xl text-gray-600">Quita a recepción el trabajo repetitivo de dar y mover citas.</p>
                     </div>
 
                     <div className="grid md:grid-cols-3 gap-8">
