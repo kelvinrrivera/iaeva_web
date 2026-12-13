@@ -98,7 +98,7 @@ const Index = () => {
         canonicalUrl="/"
       />
 
-      <main>
+      <div>
         <Hero />
         <TrustBadges />
         <Features />
@@ -125,7 +125,7 @@ const Index = () => {
         <Pricing />
         <FAQ />
         <CTASection />
-      </main>
+      </div>
     </PageLayout>
   );
 };

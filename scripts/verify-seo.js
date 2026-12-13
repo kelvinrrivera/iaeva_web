@@ -116,6 +116,19 @@ async function main() {
     }
   }
 
+  // 14. Página 404 real y sin fallback de la SPA (si no, las URL inventadas dan 200).
+  const p404 = join(DIST, '404.html');
+  if (!existsSync(p404)) problemas.push('falta 404.html');
+  else {
+    const h404 = await readFile(p404, 'utf-8');
+    if (!/name="robots" content="noindex/.test(h404)) problemas.push('404.html sin noindex');
+    if (/<title[^>]*>\s*404\./.test(h404)) problemas.push('404.html con el título sin traducir');
+  }
+  const redirects = existsSync(join(DIST, '_redirects')) ? await readFile(join(DIST, '_redirects'), 'utf-8') : '';
+  if (/^\/\*\s+\/index\.html\s+200/m.test(redirects)) {
+    problemas.push('_redirects mantiene el fallback /* → /index.html 200 (soft 404)');
+  }
+
   // 7. Títulos únicos entre sí.
   const repetidos = [...titles.entries()].reduce((acc, [ruta, t]) => {
     (acc[t] ??= []).push(ruta);

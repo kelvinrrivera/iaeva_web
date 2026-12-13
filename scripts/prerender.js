@@ -123,6 +123,30 @@ async function main() {
     }
   }
 
+  // ── Página 404 ──────────────────────────────────────────────────────────────
+  //
+  // Con `dist/404.html`, Cloudflare Pages responde con un **404 de verdad** a cualquier
+  // ruta sin fichero. Antes `_redirects` acababa en `/* /index.html 200`: una URL
+  // inventada devolvía la home con 200 y Google la trataba como página válida (soft 404).
+  // Se renderiza una ruta que no existe, que el enrutador resuelve con <NotFound />.
+  {
+    const page = await browser.newPage();
+    try {
+      await page.goto(`http://localhost:${PORT}/__ruta-que-no-existe__`, { waitUntil: 'networkidle0', timeout: 30000 });
+      await page.waitForFunction(
+        () => document.querySelector('meta[name="robots"]')?.content?.includes('noindex'),
+        { timeout: 10000 },
+      );
+      await writeFile(join(DIST, '404.html'), await page.content());
+      console.log(`  ✓ ${'404.html'.padEnd(48)} ${(await page.title()).slice(0, 55)}`);
+    } catch (e) {
+      fallos++;
+      console.error(`  ✗ 404.html — ${e.message}`);
+    } finally {
+      await page.close();
+    }
+  }
+
   await browser.close();
   server.close();
 

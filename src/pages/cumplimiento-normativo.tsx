@@ -60,7 +60,7 @@ const CumplimientoNormativo = () => {
         breadcrumbs={breadcrumbs}
       />
 
-      <main>
+      <div>
         <section className="pt-28 pb-14 bg-iaeva-bg-light">
           <div className="container mx-auto px-4 md:px-6 max-w-4xl">
             <nav aria-label="Ruta" className="text-sm text-gray-500">
@@ -165,7 +165,7 @@ const CumplimientoNormativo = () => {
             </a>
           </div>
         </section>
-      </main>
+      </div>
     </PageLayout>
   );
 };

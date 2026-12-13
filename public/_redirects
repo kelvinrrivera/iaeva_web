@@ -36,9 +36,24 @@
 # rota desde antes de este despliegue. Se traslada a la guía que sí existe.
 /guia-definitiva-ia-salud          /recursos/guia-eficiencia-clinica 301
 
-# ── Fallback de la SPA ────────────────────────────────────────────────────────
+# ── Rutas antiguas que solo redirigía React ───────────────────────────────────
 #
-# Va al final: cualquier ruta no prerenderizada la resuelve el enrutador en el navegador.
-# El 200 es deliberado —no es una redirección, es la misma aplicación— y las páginas
-# reales ya están prerenderizadas, así que esto solo cubre rutas dinámicas.
-/*                                 /index.html                     200
+# Hasta 2026-12-13 las resolvía el enrutador en el navegador, porque todo caía en el
+# fallback de la SPA. Sin ese fallback tienen que redirigirse aquí, en el servidor (y un
+# 301 de servidor es además lo que Google entiende mejor).
+/iaeva-healthcare-assistant        /patient-management-solutions   301
+/patient-no-show-prevention        /patient-management-solutions   301
+/healthcare-efficiency             /medical-center-efficiency      301
+/ai-healthcare-trends              /                               301
+/terminos-servicio                 /terminos-y-condiciones         301
+/politica-privacidad               /politica-de-privacidad         301
+/politique-de-confidentialite      /politica-de-privacidad         301
+/conditions-utilisation            /terminos-y-condiciones         301
+/politique-des-cookies             /politica-de-cookies            301
+
+# ── Sin fallback de la SPA ────────────────────────────────────────────────────
+#
+# Ya no hay `/* /index.html 200`. Todas las páginas reales están prerenderizadas como
+# `<ruta>.html`, y cualquier otra URL recibe `404.html` con estado 404 (ver
+# scripts/prerender.js). Si se añade una ruta a la app, tiene que estar en el sitemap
+# para que se prerenderice; si no, responderá 404.
