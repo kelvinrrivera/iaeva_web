@@ -16,7 +16,7 @@
  * ## Qué hace
  *
  * Levanta un servidor sobre `dist/`, visita cada ruta con un navegador real, espera a que
- * React haya escrito el `<head>`, y guarda el HTML completo en `dist/<ruta>/index.html`.
+ * React haya escrito el `<head>`, y guarda el HTML completo en `dist/<ruta>.html`.
  * Cloudflare Pages sirve esos ficheros directamente.
  *
  * Google ejecuta JavaScript, así que esto no cambia *si* indexa — cambia *qué* indexa en
@@ -102,9 +102,13 @@ async function main() {
       const html = await page.content();
       const title = await page.title();
 
+      // `dist/<ruta>.html`, no `dist/<ruta>/index.html`: con una carpeta, Cloudflare
+      // Pages responde a `/ruta` con un 308 hacia `/ruta/`, y el canonical y el sitemap
+      // (sin barra final) apuntaban a una URL que redirige. Con `<ruta>.html` la sirve
+      // directamente en `/ruta`.
       const dest = route === '/'
         ? join(DIST, 'index.html')
-        : join(DIST, route, 'index.html');
+        : join(DIST, `${route.replace(/\/$/, '')}.html`);
 
       await mkdir(dirname(dest), { recursive: true });
       await writeFile(dest, html);

@@ -21,7 +21,7 @@ async function htmlFiles(dir = DIST, out = []) {
     if (e.name === 'assets' || e.name === 'images') continue;
     const full = join(dir, e.name);
     if (e.isDirectory()) await htmlFiles(full, out);
-    else if (e.name === 'index.html') out.push(full);
+    else if (e.name.endsWith('.html') && e.name !== '404.html') out.push(full);
   }
   return out;
 }
@@ -35,7 +35,7 @@ async function main() {
 
   for (const f of files) {
     const html = await readFile(f, 'utf-8');
-    const ruta = '/' + f.replace(DIST, '').replace(/index\.html$/, '');
+    const ruta = '/' + f.replace(DIST, '').replace(/(index)?\.html$/, '');
 
     const title = extract(html, /<title[^>]*>(.*?)<\/title>/s);
     const desc = extract(html, /name="description"\s+content="(.*?)"/s);
@@ -89,7 +89,7 @@ async function main() {
   // 10–13 (2026-12-13): canonical único, og:image real, JSON-LD válido y logo real.
   for (const f of files) {
     const html = await readFile(f, 'utf-8');
-    const ruta = '/' + f.replace(DIST, '').replace(/index\.html$/, '');
+    const ruta = '/' + f.replace(DIST, '').replace(/(index)?\.html$/, '');
 
     const nCanon = (html.match(/rel="canonical"/g) ?? []).length;
     if (nCanon > 1) problemas.push(`${ruta}: ${nCanon} canonical (debe haber 1)`);
