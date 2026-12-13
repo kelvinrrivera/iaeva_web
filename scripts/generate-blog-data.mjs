@@ -8,7 +8,7 @@
  *   - public/llms.txt            → la sección «Artículos» entre marcadores
  */
 import { build } from 'esbuild';
-import { readFile, writeFile, mkdtemp, rm } from 'node:fs/promises';
+import { readFile, writeFile, mkdtemp, rm, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -37,6 +37,11 @@ for (const p of POSTS) {
   if (p.title.length > 110) errores.push(`${p.slug}: título de ${p.title.length} caracteres`);
   if (!p.summary.length) errores.push(`${p.slug}: sin resumen`);
   if (/<h2(?![^>]*\bid=)/.test(p.html)) errores.push(`${p.slug}: hay <h2> sin id (no sale en el índice)`);
+  // Portada e imágenes del cuerpo: el fichero tiene que existir y no estar vacío
+  for (const src of [p.coverImage, ...[...p.html.matchAll(/<img[^>]+src="(\/[^"]+)"/g)].map((m) => m[1])]) {
+    const size = await stat(join(ROOT, 'public', decodeURI(src))).then((st) => st.size, () => -1);
+    if (size <= 0) errores.push(`${p.slug}: imagen ${src} ${size < 0 ? 'no existe' : 'está vacía (0 bytes)'}`);
+  }
   for (const [, href] of p.html.matchAll(/href="\/blog\/([^"#]+)"/g)) {
     if (!POSTS.some((q) => q.slug === href)) errores.push(`${p.slug}: enlace a /blog/${href}, que no existe`);
   }

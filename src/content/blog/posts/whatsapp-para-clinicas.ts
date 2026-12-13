@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Guías',
   tags: ['WhatsApp para clínicas', 'citas por WhatsApp', 'recordatorios', 'chatbot clínica', 'WhatsApp Business API'],
-  coverImage: '/images/blog/automatizacion-citas-medicas.jpg',
+  coverImage: '/images/blog/post-2/asistente_virtual_multicanal.webp',
   readingTime: '14 min de lectura',
   summary: [
     'WhatsApp es el canal por el que la mayoría de pacientes de España y Latinoamérica prefiere pedir, cambiar y confirmar citas.',
