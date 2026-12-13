@@ -11,12 +11,19 @@ import SEOHead from '@/components/shared/SEOHead';
 import { BookOpen } from 'lucide-react';
 
 // Categorías del blog: las que usan los artículos, de la más a la menos frecuente
-const ALL_POSTS = getAllPostsMetadata('es');
+// Lo más reciente primero, contando las actualizaciones: un artículo rehecho es tan actual como uno nuevo
+const ALL_POSTS = [...getAllPostsMetadata('es')].sort(
+  (a, b) => (b.updated || b.date).localeCompare(a.updated || a.date) || b.date.localeCompare(a.date),
+);
 const blogCategories = Object.entries(
   ALL_POSTS.reduce<Record<string, number>>((acc, p) => ({ ...acc, [p.category]: (acc[p.category] ?? 0) + 1 }), {}),
 )
   .sort((a, b) => b[1] - a[1])
   .map(([c]) => c);
+
+// Fecha fija en español (no la del navegador) y a mediodía, para que la zona horaria no la mueva de día
+const fmtDate = (d: string) =>
+  new Date(`${d}T12:00:00`).toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' });
 
 // Componente para la tarjeta del artículo
 const BlogPostCard = ({ post }: { post: PostMeta }) => {
@@ -43,7 +50,13 @@ const BlogPostCard = ({ post }: { post: PostMeta }) => {
           {post.description}
         </p>
         <div className="flex justify-between items-center text-xs text-gray-500 dark:text-gray-400">
-          <span>{new Date(post.date).toLocaleDateString()}</span>
+          {post.updated && post.updated > post.date ? (
+            <span>
+              Actualizado el <time dateTime={post.updated}>{fmtDate(post.updated)}</time>
+            </span>
+          ) : (
+            <time dateTime={post.date}>{fmtDate(post.date)}</time>
+          )}
           <span>{post.readingTime}</span>
         </div>
       </div>

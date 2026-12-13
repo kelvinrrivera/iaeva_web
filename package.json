@@ -10,10 +10,11 @@
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
-    "deploy": "npm run build && wrangler pages deploy dist",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name iaeva-landing --branch main --commit-hash $(git rev-parse --short HEAD) --commit-dirty=false && node scripts/indexnow.mjs",
     "preview:cf": "wrangler preview --watch",
     "clean": "rm -rf node_modules/.vite node_modules/.cache && npm ci && npm run dev",
-    "verify:seo": "node scripts/verify-seo.js"
+    "verify:seo": "node scripts/verify-seo.js",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@calcom/atoms": "^1.0.101-booker",
