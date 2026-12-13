@@ -36,7 +36,7 @@ export const post: Post = {
     <tr><td>Para quién</td><td>Una consulta con pocos mensajes al día</td><td>Clínicas que quieren automatizar o tienen varios profesionales</td></tr>
   </tbody>
 </table>
-<p>Lo explicamos en detalle en <a href="/blog/whatsapp-business-app-o-api-clinica">WhatsApp Business app o API: cuál elegir para tu clínica</a>.</p>
+<p>Lo explicamos en detalle en <a href="/blog/whatsapp-business-app-o-api-clinica">WhatsApp Business app o API: cuál elegir para tu clínica</a>, y qué es la API y cómo se activa, en la <a href="/blog/whatsapp-business-api">guía de la API de WhatsApp Business</a>.</p>
 
 <h2 id="que-automatizar">Qué se puede automatizar (y qué no conviene)</h2>
 <p>Lo que funciona bien por WhatsApp es todo lo administrativo y repetitivo:</p>

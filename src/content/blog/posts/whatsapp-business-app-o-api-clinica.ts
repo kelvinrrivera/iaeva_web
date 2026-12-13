@@ -19,6 +19,7 @@ export const post: Post = {
     'La señal para cambiar: mensajes sin contestar fuera de horario, recordatorios enviados a mano o varias personas compartiendo un móvil.',
   ],
   html: `
+<p>Qué es exactamente la API, qué hace falta para activarla y qué límites tiene: <a href="/blog/whatsapp-business-api">guía de la API de WhatsApp Business</a>.</p>
 <h2 id="dos-productos">Dos productos con el mismo nombre</h2>
 <p>«WhatsApp Business» se usa para dos cosas distintas. La <strong>app</strong> es la aplicación gratuita que se instala en un móvil, parecida a WhatsApp normal pero con perfil de empresa, catálogo y respuestas rápidas. La <strong>API</strong>, que Meta llama WhatsApp Business Platform, no tiene aplicación propia: se usa a través de un software (un asistente, un CRM, una bandeja compartida) que envía y recibe los mensajes.</p>
 

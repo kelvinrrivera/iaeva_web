@@ -2,14 +2,14 @@ import type { Post } from '../types';
 
 export const post: Post = {
   slug: 'plantillas-whatsapp-recordatorio-citas',
-  title: '15 plantillas de WhatsApp para recordar y confirmar citas en tu clínica',
+  title: '15 plantillas de WhatsApp para recordar y confirmar citas y turnos en tu clínica',
   description:
-    'Plantillas de WhatsApp listas para copiar: recordatorio de cita, confirmación, cambio, lista de espera, primera visita y reactivación, con la categoría de Meta de cada una.',
+    'Plantillas de WhatsApp para copiar: recordatorio de cita o turno, confirmación, cambio, lista de espera y reactivación, con la categoría de Meta de cada una.',
   date: '2026-12-13',
   updated: '2026-12-13',
   authorId: 'kelvin',
   category: 'Guías',
-  tags: ['plantillas WhatsApp', 'recordatorio de cita', 'mensajes clínica', 'confirmación de citas'],
+  tags: ['plantillas WhatsApp', 'recordatorio de cita', 'recordatorio de turnos', 'mensajes clínica', 'confirmación de citas'],
   coverImage: '/images/blog/covers/plantillas-whatsapp-recordatorio-citas.webp',
   readingTime: '9 min de lectura',
   summary: [
@@ -27,6 +27,18 @@ export const post: Post = {
   <li><strong>Identifícate.</strong> Si responde un asistente con IA, el primer mensaje de la conversación debe decirlo (AI Act, artículo 50).</li>
 </ul>
 <p>En las plantillas, {{1}}, {{2}}… son variables que rellena el sistema para cada paciente.</p>
+
+<h2 id="cita-turno-hora">Cita, turno u hora: usa la palabra de tu país</h2>
+<p>El paciente confirma más rápido un mensaje que suena a su clínica. Las plantillas de abajo dicen «cita», como en España, México, Colombia y República Dominicana. Cambia esa palabra según el país:</p>
+<table>
+  <thead><tr><th>País</th><th>Se dice</th><th>Ejemplo de recordatorio</th></tr></thead>
+  <tbody>
+    <tr><td>Argentina</td><td>turno</td><td>«Hola {{1}}, te recordamos tu turno con {{2}} el {{3}} a las {{4}}. ¿Confirmás? Respondé SÍ o CAMBIAR.»</td></tr>
+    <tr><td>Chile</td><td>hora</td><td>«Hola {{1}}, te recordamos tu hora con {{2}} el {{3}} a las {{4}}. ¿Confirmas? Responde SÍ o CAMBIAR.»</td></tr>
+    <tr><td>España, México, Colombia, RD</td><td>cita</td><td>«Hola {{1}}, te recordamos tu cita con {{2}} el {{3}} a las {{4}}. ¿Confirmas? Responde SÍ o CAMBIAR.»</td></tr>
+  </tbody>
+</table>
+<p>En Argentina, además, el voseo («confirmás», «respondé») suena natural; en el resto, el tuteo. Si atiendes pacientes de varios países, crea una versión de la plantilla por país: Meta las aprueba por separado.</p>
 
 <h2 id="recordatorio">Recordatorio de cita (utilidad)</h2>
 <p><strong>1. Recordatorio estándar</strong></p>
@@ -75,6 +87,10 @@ export const post: Post = {
 <p>Con IAEVA no tienes que escribirlas ni programarlas: el asistente envía los recordatorios y gestiona las respuestas, y si alguien cancela avisa a la lista de espera.</p>
 `,
   faqs: [
+    {
+      q: '¿Cómo se escribe un recordatorio de turno por WhatsApp?',
+      a: 'Igual que un recordatorio de cita, con la palabra «turno» y, en Argentina, con voseo: «Hola {{1}}, te recordamos tu turno con {{2}} el {{3}} a las {{4}}. ¿Confirmás? Respondé SÍ o CAMBIAR.» Es una plantilla de utilidad.',
+    },
     {
       q: '¿Cuánto tiempo antes de la cita conviene enviar el recordatorio?',
       a: 'La revisión sistemática de Hasvold y Wootton (2011) no encontró diferencias entre recordar el día antes o la semana antes. Lo práctico es enviarlo con tiempo para que, si el paciente cancela, el hueco pueda ofrecerse a otra persona.',

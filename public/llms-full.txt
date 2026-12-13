@@ -182,6 +182,8 @@ Publicado: 2026-12-13 · Actualizado: 2026-12-13
 
 ## Cómo cobra Meta
 
+Si aún no sabes qué es la API ni cómo se activa, empieza por la guía de la API de WhatsApp Business (https://iaeva.com/blog/whatsapp-business-api).
+
 Desde el 1 de julio de 2025, Meta cobra la API de WhatsApp por mensaje de plantilla entregado. Tres reglas lo explican casi todo:
 
   - Manda el país del paciente. La tarifa la fija el prefijo del número que recibe el mensaje.
@@ -443,6 +445,8 @@ Publicado: 2026-12-13 · Actualizado: 2026-12-13
 - En sanidad hay tres criterios que no se negocian: aviso de que es una IA, no hacer triaje y dónde se alojan los datos.
 - Pide una prueba con tu propio número y tus servicios: una demo con datos de ejemplo no dice cómo responde a tus pacientes.
 
+¿Comparas también software de gestión o directorios? Tienes los precios oficiales de AgendaPro, Doctoralia, Dentalink y Kommo en esta comparativa (https://iaeva.com/blog/precios-agendapro-doctoralia-dentalink-kommo).
+
 Transparencia: este artículo lo escribe el equipo de IAEVA, que es una de las opciones. Hemos intentado describir las alternativas con lo que publican sus propios fabricantes.
 
 ## Los cuatro tipos de herramientas
@@ -535,7 +539,7 @@ Sí. Las herramientas que automatizan la app normal de WhatsApp en lugar de usar
 
 ---
 
-# 15 plantillas de WhatsApp para recordar y confirmar citas en tu clínica
+# 15 plantillas de WhatsApp para recordar y confirmar citas y turnos en tu clínica
 
 URL: https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas
 Autor: Kelvin Rivera, Fundador de IAEVA
@@ -559,6 +563,23 @@ Publicado: 2026-12-13 · Actualizado: 2026-12-13
   - Identifícate. Si responde un asistente con IA, el primer mensaje de la conversación debe decirlo (AI Act, artículo 50).
 
 En las plantillas, {{1}}, {{2}}… son variables que rellena el sistema para cada paciente.
+
+## Cita, turno u hora: usa la palabra de tu país
+
+El paciente confirma más rápido un mensaje que suena a su clínica. Las plantillas de abajo dicen «cita», como en España, México, Colombia y República Dominicana. Cambia esa palabra según el país:
+
+  País | Se dice | Ejemplo de recordatorio | 
+
+  
+    Argentina | turno | «Hola {{1}}, te recordamos tu turno con {{2}} el {{3}} a las {{4}}. ¿Confirmás? Respondé SÍ o CAMBIAR.» | 
+
+    Chile | hora | «Hola {{1}}, te recordamos tu hora con {{2}} el {{3}} a las {{4}}. ¿Confirmas? Responde SÍ o CAMBIAR.» | 
+
+    España, México, Colombia, RD | cita | «Hola {{1}}, te recordamos tu cita con {{2}} el {{3}} a las {{4}}. ¿Confirmas? Responde SÍ o CAMBIAR.» | 
+
+  
+
+En Argentina, además, el voseo («confirmás», «respondé») suena natural; en el resto, el tuteo. Si atiendes pacientes de varios países, crea una versión de la plantilla por país: Meta las aprueba por separado.
 
 ## Recordatorio de cita (utilidad)
 
@@ -641,6 +662,9 @@ Las plantillas se envían a Meta desde tu herramienta y suelen aprobarse en minu
 Con IAEVA no tienes que escribirlas ni programarlas: el asistente envía los recordatorios y gestiona las respuestas, y si alguien cancela avisa a la lista de espera.
 
 ## Preguntas frecuentes
+
+**¿Cómo se escribe un recordatorio de turno por WhatsApp?**
+Igual que un recordatorio de cita, con la palabra «turno» y, en Argentina, con voseo: «Hola {{1}}, te recordamos tu turno con {{2}} el {{3}} a las {{4}}. ¿Confirmás? Respondé SÍ o CAMBIAR.» Es una plantilla de utilidad.
 
 **¿Cuánto tiempo antes de la cita conviene enviar el recordatorio?**
 La revisión sistemática de Hasvold y Wootton (2011) no encontró diferencias entre recordar el día antes o la semana antes. Lo práctico es enviarlo con tiempo para que, si el paciente cancela, el hueco pueda ofrecerse a otra persona.
@@ -759,6 +783,8 @@ Publicado: 2026-12-13 · Actualizado: 2026-12-13
 - La API (WhatsApp Business Platform) es la que permite un asistente automático, recordatorios programados, conexión con la agenda y una bandeja para todo el equipo.
 - En la API los mensajes de plantilla se pagan por mensaje según el país del paciente; la app no cobra mensajes.
 - La señal para cambiar: mensajes sin contestar fuera de horario, recordatorios enviados a mano o varias personas compartiendo un móvil.
+
+Qué es exactamente la API, qué hace falta para activarla y qué límites tiene: guía de la API de WhatsApp Business (https://iaeva.com/blog/whatsapp-business-api).
 
 ## Dos productos con el mismo nombre
 
@@ -979,7 +1005,7 @@ Meta ofrece dos productos para empresas, y la diferencia importa:
 
   
 
-Lo explicamos en detalle en WhatsApp Business app o API: cuál elegir para tu clínica (https://iaeva.com/blog/whatsapp-business-app-o-api-clinica).
+Lo explicamos en detalle en WhatsApp Business app o API: cuál elegir para tu clínica (https://iaeva.com/blog/whatsapp-business-app-o-api-clinica), y qué es la API y cómo se activa, en la guía de la API de WhatsApp Business (https://iaeva.com/blog/whatsapp-business-api).
 
 ## Qué se puede automatizar (y qué no conviene)
 
@@ -1066,6 +1092,301 @@ Un asistente bien configurado no valora la urgencia: recuerda el número de emer
 - Meta: precios de WhatsApp Business Platform: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/
 - Reglamento (UE) 2024/1689 de Inteligencia Artificial, artículo 50: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
 - AESIA: derechos de la ciudadanía y artículo 50: https://aesia.digital.gob.es/storage/media/derechosciudadania-art50.pdf
+
+
+---
+
+# WhatsApp Business API: qué es, cuánto cuesta y cómo conseguirla (2026)
+
+URL: https://iaeva.com/blog/whatsapp-business-api
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- La API de WhatsApp Business (WhatsApp Business Platform) es la versión de WhatsApp para conectar un número a un software: permite automatizar, integrar con otros sistemas y atender desde varios puestos a la vez.
+- Para activarla hace falta una cuenta de Meta Business, un número de teléfono, un nombre visible aprobado y un método de pago; verificar la empresa sube los límites de envío.
+- Meta no cobra por los mensajes que te envían los clientes. Cobra por cada plantilla entregada, según su categoría y el país del destinatario, y desde el 1 de octubre de 2026 da 1.000 mensajes de servicio gratis al mes por número.
+- Una cuenta nueva puede escribir primero a 250 personas distintas cada 24 horas; con la verificación de la empresa pasa a 2.000 y después sube sola según el uso y la calidad.
+
+## Qué es la API de WhatsApp Business
+
+WhatsApp tiene tres productos con nombres parecidos:
+
+  - WhatsApp: la app personal.
+
+  - WhatsApp Business: la app gratuita para negocios, con perfil de empresa, respuestas rápidas y etiquetas. Se usa a mano desde un móvil.
+
+  - WhatsApp Business Platform, conocida como API de WhatsApp Business: no es una app, sino una interfaz para que un software envíe y reciba mensajes por un número de empresa. Meta la aloja en su nube (Cloud API).
+
+La API es lo que usan los chatbots, los CRM, los sistemas de recordatorios y cualquier herramienta que necesite escribir por WhatsApp sin que una persona pulse «enviar». Si dudas entre la app y la API, la comparación completa está en WhatsApp Business app o API (https://iaeva.com/blog/whatsapp-business-app-o-api-clinica).
+
+## Qué permite que la app no
+
+   | App WhatsApp Business | API (Business Platform) | 
+
+  
+    Quién envía | Una persona desde el móvil | Un software, de forma automática | 
+
+    Varios usuarios a la vez | Limitado a los dispositivos vinculados | Sí, desde la herramienta que la use | 
+
+    Integración con agenda, CRM o web | No | Sí | 
+
+    Mensajes fuera de las 24 horas | Libres | Solo plantillas aprobadas por Meta | 
+
+    Coste de los mensajes | Gratis | Plantillas de pago por mensaje entregado | 
+
+  
+
+## Qué necesitas para activarla
+
+  - Una cuenta de Meta Business (portafolio comercial) a nombre de la empresa.
+
+  - Un número de teléfono que pueda recibir un código por SMS o llamada. Si ya lo usas en la app, el proveedor te dirá si puedes migrarlo o mantener los dos usos.
+
+  - Un nombre visible que cumpla las normas de Meta: tiene que corresponder a la empresa.
+
+  - Un método de pago en la cuenta de mensajería para las plantillas. Sin él, Meta solo entrega los mensajes de servicio incluidos en el tramo gratuito.
+
+  - La verificación de la empresa (opcional, muy recomendable): es la vía directa para pasar del límite inicial de envío al siguiente.
+
+## Dos formas de conseguirla
+
+Directamente con Meta (Cloud API). Creas la app en Meta for Developers, registras el número y conectas tu propio desarrollo. Es gratis de configurar, pero necesitas a alguien técnico para programar la recepción de mensajes, las plantillas, los reintentos y la seguridad.
+
+A través de una herramienta que ya la usa. Un proveedor de mensajería, un CRM conversacional o un software sectorial conecta tu número por ti, normalmente en pocos minutos con el registro integrado de Meta. Pagas la cuota de la herramienta y, aparte, los mensajes de Meta (algunos proveedores los revenden con recargo; pregúntalo).
+
+Para un negocio sin equipo técnico, el segundo camino es el habitual. La pregunta importante no es «¿me da acceso a la API?», sino «¿qué hace con ella?»: responder con IA, dar citas, integrarse con tu agenda, avisar a una persona cuando hace falta.
+
+## Cuánto cuesta: cómo cobra Meta
+
+  - Los mensajes que te envían los clientes no se cobran.
+
+  - Las plantillas se cobran por mensaje entregado, según su categoría (marketing, utilidad, autenticación) y el país del número que lo recibe.
+
+  - Las respuestas libres dentro de la ventana de 24 horas desde el último mensaje del cliente son mensajes de servicio. Desde el 1 de octubre de 2026, cada número tiene 1.000 mensajes de servicio gratis al mes; los que no se usan no se acumulan.
+
+  - Si el cliente llega desde un anuncio que abre WhatsApp, Meta no cobra los mensajes de esa ventana de entrada gratuita.
+
+## Tarifas por país (USD por mensaje entregado)
+
+Referencia de la tabla de Meta vigente desde octubre de 2026. Meta revisa las tarifas periódicamente: comprueba la cifra actual en su página de precios antes de presupuestar.
+
+  País del destinatario | Utilidad | Marketing | 
+
+  
+    España | 0,0200 | 0,0707 | 
+
+    México | 0,0085 | 0,0397 | 
+
+    Colombia | 0,0008 | 0,0125 | 
+
+    Argentina | 0,0260 | 0,0618 | 
+
+    Chile | 0,0200 | 0,0889 | 
+
+    República Dominicana (tarifa «Resto de Latinoamérica») | 0,0113 | 0,0740 | 
+
+  
+
+Ejemplo: 1.000 recordatorios al mes (utilidad) cuestan unos 20 USD si van a números españoles, 8,50 USD a números mexicanos y menos de 1 USD a números colombianos. El cálculo detallado para una clínica está en cuánto cuesta WhatsApp para una clínica (https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica).
+
+## Límites de envío de una cuenta nueva
+
+Meta limita a cuántas personas distintas puede escribir primero una empresa (fuera de la ventana de 24 horas) en un periodo móvil de 24 horas. Las respuestas a quien te ha escrito no cuentan.
+
+  - El límite se aplica al portafolio comercial, no a cada número: todos los números de la empresa comparten el mismo cupo.
+
+  - Una cuenta nueva empieza en 250. Pasa a 2.000 si verificas la empresa (o la verifica tu proveedor), o si entregas 2.000 mensajes a personas distintas en 30 días con plantillas de calidad alta.
+
+  - Desde ahí sube sola a 10.000, 100.000 e ilimitado cuando la calidad es alta y en los últimos 7 días has usado al menos la mitad del límite actual.
+
+Para un negocio que solo envía recordatorios a sus propios clientes, 250 al día suele bastar al principio; para campañas, verifica la empresa antes de empezar.
+
+## Plantillas: lo que más se rechaza
+
+Todo mensaje que inicias tú fuera de las 24 horas tiene que ser una plantilla aprobada por Meta. Los rechazos más comunes:
+
+  - Categoría equivocada: un «recordatorio» con una promoción dentro es marketing, no utilidad.
+
+  - Variables sin contexto: una plantilla que es casi solo {{1}} no se aprueba.
+
+  - Contenido prohibido por las políticas de comercio de WhatsApp.
+
+Tienes 15 ejemplos listos para clínicas en plantillas de recordatorio de citas (https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas).
+
+## Si tienes una clínica
+
+En salud hay dos capas más: la protección de datos de salud (qué puede ir en un mensaje) y, en la UE, la obligación del AI Act de avisar de que responde una IA. Las tienes en WhatsApp con pacientes y protección de datos (https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos) y en cumplimiento normativo (https://iaeva.com/cumplimiento-normativo).
+
+IAEVA conecta el número de la clínica a la API de WhatsApp con el registro integrado de Meta y pone encima un asistente con IA que da citas, envía recordatorios y pasa a una persona lo que lo necesita. Los planes cuestan 39, 79 y 149 USD al mes, más los mensajes de Meta, con 7 días de prueba. La guía general está en WhatsApp para clínicas (https://iaeva.com/blog/whatsapp-para-clinicas).
+
+## Preguntas frecuentes
+
+**¿Qué es la API de WhatsApp Business?**
+Es la WhatsApp Business Platform de Meta: una interfaz para que un software envíe y reciba mensajes desde un número de empresa. Permite automatizar respuestas, integrar WhatsApp con una agenda o un CRM y atender desde varios puestos.
+
+**¿La API de WhatsApp Business es gratis?**
+Activarla no cuesta nada en Meta, pero los mensajes de plantilla se cobran por mensaje entregado, según la categoría y el país del destinatario. Los mensajes que envían los clientes son gratis, y desde octubre de 2026 cada número tiene 1.000 mensajes de servicio gratis al mes. Si usas una herramienta, su cuota va aparte.
+
+**¿Cuánto cuesta un mensaje de la API de WhatsApp?**
+Según la tabla de Meta de octubre de 2026, una plantilla de utilidad cuesta unos 0,02 USD en España y Chile, 0,0085 USD en México, 0,026 USD en Argentina y menos de 0,001 USD en Colombia. Las de marketing cuestan entre 3 y 15 veces más.
+
+**¿Puedo usar mi número actual de WhatsApp Business con la API?**
+Normalmente sí, migrándolo o, según el proveedor, manteniendo también la app en el mismo número. Pregunta antes cómo se conservan los chats y qué pasa con el móvil donde lo usas ahora.
+
+**¿Cuántos mensajes puedo enviar con la API?**
+No hay límite de mensajes, sino de personas distintas a las que puedes escribir primero cada 24 horas: 250 en una cuenta nueva, 2.000 tras verificar la empresa, y después 10.000, 100.000 o ilimitado según el uso y la calidad. Responder a quien te escribe no cuenta.
+
+## Fuentes
+
+- Meta: precios de WhatsApp Business Platform: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/
+- Meta: límites de mensajería: https://developers.facebook.com/docs/whatsapp/messaging-limits
+- Meta: WhatsApp Cloud API: https://developers.facebook.com/docs/whatsapp/cloud-api
+
+
+---
+
+# Precios de AgendaPro, Doctoralia, Dentalink y Kommo en 2026 (y qué incluyen de WhatsApp)
+
+URL: https://iaeva.com/blog/precios-agendapro-doctoralia-dentalink-kommo
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Las cuatro herramientas resuelven cosas distintas: AgendaPro es agenda y gestión para negocios de servicios, Doctoralia es un directorio de médicos con agenda, Dentalink es software de gestión dental y Kommo es un CRM conversacional general.
+- AgendaPro publica precios por país (en México, de 299 a 4.500 MXN + IVA al mes; en Chile, de 15.900 a 249.900 CLP + IVA) e incluye un cupo de mensajes de WhatsApp que se amplía con un módulo de pago.
+- Doctoralia publica en España planes de 89, 109 y 129 € + IVA al mes con facturación anual; los recordatorios por WhatsApp entran en los planes Plus y VIP.
+- Dentalink no publica el precio de sus planes; su asistente de WhatsApp y llamadas con IA es un módulo aparte, anunciado en México a 1.000 MXN al mes para consultorios de un profesional. Kommo cobra 20, 30 o 45 USD por usuario al mes, con pago mínimo de seis meses.
+
+Nota de transparencia: este artículo lo publica IAEVA, que también vende un asistente de WhatsApp para clínicas. Los precios están copiados de la página oficial de cada empresa, consultada el 13 de diciembre de 2026; no incluyen promociones temporales. Pueden cambiar: confírmalos en el enlace de cada una antes de decidir.
+
+## Qué es cada herramienta
+
+Compararlas solo por precio confunde, porque no hacen lo mismo:
+
+  Herramienta | Qué es | Para quién | 
+
+  
+    AgendaPro | Agenda online, ficha de clientes, cobros y punto de venta | Centros de salud, estética y bienestar, sobre todo en Latinoamérica | 
+
+    Doctoralia | Directorio donde los pacientes buscan y reservan, más agenda y herramientas para el profesional | Médicos y centros que quieren captar pacientes nuevos | 
+
+    Dentalink | Software de gestión de la clínica dental: agenda, ficha clínica, odontograma, presupuestos | Clínicas dentales | 
+
+    Kommo | CRM de ventas centrado en mensajería (WhatsApp, Instagram, etc.) | Cualquier negocio que venda por chat | 
+
+  
+
+## AgendaPro: precios
+
+Precios mensuales + IVA según su página de planes. El plan Individual es para un profesional; Básico, Premium y Pro, para equipos de 2 a 20. Con pago anual, la página ofrece dos meses gratis.
+
+  Plan | México (MXN) | Chile (CLP) | 
+
+  
+    Individual | 299 | 15.900 | 
+
+    Básico | 550 | 29.900 | 
+
+    Premium | 1.500 | 49.900 | 
+
+    Pro | 4.500 | 249.900 | 
+
+  
+
+WhatsApp: en Chile, los planes incluyen entre 50 y 200 confirmaciones por WhatsApp al mes según el plan; en México, entre 1 y 4 paquetes de WhatsApp de regalo. Para más, hay un módulo de WhatsApp desde 5.000 CLP o 100 MXN al mes + IVA por cada 50 mensajes. Los productos adicionales se suman al precio del plan.
+
+## Doctoralia: precios
+
+Precios al mes + IVA, con facturación anual, para especialistas.
+
+  Plan | España (EUR) | México (pesos, según su web) | Recordatorios | 
+
+  
+    Starter | 89 | 1.740 | Email y app | 
+
+    Plus | 109 | 2.340 | Email, app, SMS y WhatsApp | 
+
+    VIP | 129 | 2.970 | Email, app, SMS y WhatsApp | 
+
+  
+
+En México, la página indica un periodo mínimo de suscripción de 12 meses y ofrece aparte Doctoralia Practice, un software de gestión, a 720 MXN + IVA al mes como promoción de lanzamiento. El asistente de notas Noa Notes se cobra aparte (30 € + IVA al mes en España).
+
+## Dentalink: precios
+
+Dentalink no publica el precio de sus planes (Esencial, Pro y Titanium): hay que pedir presupuesto, y la página indica que se puede pagar mensual, semestral o anualmente.
+
+WhatsApp: el Contact Center IA (atención por WhatsApp y llamadas con IA) es un módulo adicional disponible en cualquier plan; en México lo anuncia a 1.000 MXN al mes, IVA incluido, con hasta 80 conversaciones al mes para consultorios de un solo profesional.
+
+## Kommo: precios
+
+En dólares, por usuario y mes, con pago mínimo de seis meses por adelantado (la página indica que el pago mensual no está disponible):
+
+  Plan | USD por usuario al mes | Pago cada 6 meses | Números de WhatsApp | 
+
+  
+    Básico | 20 | 120 | 1 incluido, +1 por usuario adicional | 
+
+    Avanzado | 30 | 180 | 3 incluidos, +1 por usuario adicional | 
+
+    Pro | 45 | 270 | Ilimitados | 
+
+    Empresarial | A medida | — | Ilimitados | 
+
+  
+
+Kommo no es un software sanitario: no tiene agenda clínica ni ficha de paciente. Los mensajes de plantilla de Meta se pagan aparte, como con cualquier herramienta que use la API de WhatsApp Business (https://iaeva.com/blog/whatsapp-business-api).
+
+## Lo que suele quedar fuera del precio
+
+  - Los mensajes de Meta. Toda herramienta conectada a la API de WhatsApp paga a Meta las plantillas que envía. Unas lo incluyen en un cupo, otras lo cobran por paquetes y otras lo pasan aparte. Las tarifas por país están en cuánto cuesta WhatsApp para una clínica (https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica).
+
+  - Usuarios o profesionales. Kommo cobra por usuario; en AgendaPro, cada plan cubre un rango de profesionales. Pregunta siempre qué pasa al añadir a alguien.
+
+  - Permanencia. Facturación anual o pago semestral por adelantado cambian lo que pagas el primer mes.
+
+  - IA y módulos. Los asistentes con IA, las notas clínicas o los cobros suelen ser productos adicionales.
+
+## Cómo elegir
+
+  - Si te falta el software de gestión (agenda, ficha, facturación): AgendaPro o Dentalink, según seas centro de servicios o clínica dental.
+
+  - Si te faltan pacientes nuevos: un directorio como Doctoralia.
+
+  - Si vendes por chat y no necesitas nada clínico: un CRM como Kommo.
+
+  - Si ya tienes agenda y lo que te desborda es WhatsApp (dar citas, recordar, reprogramar, responder fuera de horario): un asistente de WhatsApp especializado, que trabaja junto a tu software.
+
+Esto último es lo que hace IAEVA: un asistente con IA que atiende el WhatsApp de la clínica, da citas, envía recordatorios y gestiona la lista de espera, y pasa a una persona lo que lo necesita. Cuesta 39, 79 o 149 USD al mes, más los mensajes de Meta, con 7 días de prueba; los planes están en la sección de precios (https://iaeva.com/#precios). Para comparar asistentes entre sí, mira cómo elegir un chatbot de WhatsApp para tu clínica (https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas).
+
+## Preguntas frecuentes
+
+**¿Cuánto cuesta AgendaPro en 2026?**
+Según su página de planes, en México va de 299 MXN (Individual) a 4.500 MXN (Pro) al mes + IVA, y en Chile de 15.900 CLP a 249.900 CLP al mes + IVA. Los módulos adicionales, como más mensajes de WhatsApp, se cobran aparte.
+
+**¿Cuánto cuesta Doctoralia para un médico?**
+En España, los planes para especialistas cuestan 89, 109 y 129 € + IVA al mes con facturación anual. En México, su página muestra 1.740, 2.340 y 2.970 pesos + IVA al mes, con suscripción mínima de 12 meses.
+
+**¿Cuánto cuesta Dentalink?**
+Dentalink no publica el precio de sus planes y pide solicitar presupuesto. Su módulo Contact Center IA para WhatsApp y llamadas se anuncia en México a 1.000 MXN al mes, IVA incluido, con hasta 80 conversaciones al mes para un profesional.
+
+**¿Cuánto cuesta Kommo?**
+Kommo cobra 20 USD (Básico), 30 USD (Avanzado) o 45 USD (Pro) por usuario al mes, con pago mínimo de seis meses por adelantado. El plan Empresarial se cotiza a medida. Los mensajes de Meta van aparte.
+
+**¿Cuál incluye WhatsApp?**
+AgendaPro incluye un cupo de confirmaciones o paquetes según el plan; Doctoralia envía recordatorios por WhatsApp en los planes Plus y VIP; Dentalink lo ofrece como módulo adicional con IA; Kommo incluye números de WhatsApp según el plan. En todos, conviene preguntar quién paga los mensajes de Meta.
+
+## Fuentes
+
+- AgendaPro México: planes: https://agendapro.com/mx/planes
+- AgendaPro Chile: planes: https://agendapro.com/cl/planes
+- Doctoralia España: precios: https://pro.doctoralia.es/precios
+- Doctoralia México: precios para especialistas: https://pro.doctoralia.com.mx/precios/medicos-y-especialistas
+- Dentalink México: planes: https://www.softwaredentalink.com/mx/planes
+- Kommo: planes y precios: https://www.kommo.com/es/buy/tariff/
 
 
 ---

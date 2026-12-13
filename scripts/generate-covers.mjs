@@ -32,6 +32,10 @@ const STYLE =
 
 /** Escena de cada portada, ligada al tema del artículo. */
 const SCENES = {
+  'whatsapp-business-api':
+    'Small business owner at a bright modern office desk connecting a smartphone to a laptop, a cable and a coffee cup nearby, both screens turned away from the camera, calm focused mood',
+  'precios-agendapro-doctoralia-dentalink-kommo':
+    'A clinic owner at a wooden desk comparing several printed brochures and a notebook with a pen, a closed laptop beside them, thoughtful decision-making mood, papers show no readable text',
   'whatsapp-para-clinicas':
     'A receptionist at a clean clinic front desk smiling while reading a chat conversation on a smartphone, a patient waiting softly out of focus in the background',
   'whatsapp-business-app-o-api-clinica':

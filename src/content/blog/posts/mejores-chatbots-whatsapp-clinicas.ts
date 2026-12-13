@@ -19,6 +19,7 @@ export const post: Post = {
     'Pide una prueba con tu propio número y tus servicios: una demo con datos de ejemplo no dice cómo responde a tus pacientes.',
   ],
   html: `
+<p>¿Comparas también software de gestión o directorios? Tienes los precios oficiales de AgendaPro, Doctoralia, Dentalink y Kommo en <a href="/blog/precios-agendapro-doctoralia-dentalink-kommo">esta comparativa</a>.</p>
 <p><em>Transparencia: este artículo lo escribe el equipo de IAEVA, que es una de las opciones. Hemos intentado describir las alternativas con lo que publican sus propios fabricantes.</em></p>
 
 <h2 id="tipos">Los cuatro tipos de herramientas</h2>

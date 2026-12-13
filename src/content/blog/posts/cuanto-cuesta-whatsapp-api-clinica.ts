@@ -20,6 +20,7 @@ export const post: Post = {
   ],
   html: `
 <h2 id="como-cobra-meta">Cómo cobra Meta</h2>
+<p>Si aún no sabes qué es la API ni cómo se activa, empieza por la <a href="/blog/whatsapp-business-api">guía de la API de WhatsApp Business</a>.</p>
 <p>Desde el 1 de julio de 2025, Meta cobra la API de WhatsApp <strong>por mensaje de plantilla entregado</strong>. Tres reglas lo explican casi todo:</p>
 <ul>
   <li><strong>Manda el país del paciente.</strong> La tarifa la fija el prefijo del número que recibe el mensaje.</li>

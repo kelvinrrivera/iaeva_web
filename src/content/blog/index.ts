@@ -24,6 +24,8 @@ import { post as pVentajasAsistenteVirtualIaGestionCitas } from './posts/ventaja
 import { post as pWhatsappBusinessAppOApiClinica } from './posts/whatsapp-business-app-o-api-clinica';
 import { post as pWhatsappPacientesProteccionDatos } from './posts/whatsapp-pacientes-proteccion-datos';
 import { post as pWhatsappParaClinicas } from './posts/whatsapp-para-clinicas';
+import { post as pWhatsappBusinessApi } from './posts/whatsapp-business-api';
+import { post as pPreciosAgendaproDoctoraliaDentalinkKommo } from './posts/precios-agendapro-doctoralia-dentalink-kommo';
 
 const ALL: Post[] = [
   p5HerramientasIaClinicaDental2026,
@@ -46,6 +48,8 @@ const ALL: Post[] = [
   pWhatsappBusinessAppOApiClinica,
   pWhatsappPacientesProteccionDatos,
   pWhatsappParaClinicas,
+  pWhatsappBusinessApi,
+  pPreciosAgendaproDoctoraliaDentalinkKommo,
 ];
 
 /** Más recientes primero (por fecha de publicación). */
