@@ -83,13 +83,24 @@
   display: block;
 }
 
-/* Estilos para tablas */
+/* Estilos para tablas (las de los artículos no llevan clase) */
+.blog-content table {
+  font-size: 0.95rem;
+}
+@media (max-width: 640px) {
+  .blog-content table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+.blog-content table,
 .blog-table {
   width: 100%;
   border-collapse: collapse;
   margin: 1.5rem 0;
 }
 
+.blog-content th,
 .blog-table th {
   background-color: #f0f9ff;
   color: #1e4d7f;
@@ -99,11 +110,13 @@
   border: 1px solid #cbd5e1;
 }
 
+.blog-content td,
 .blog-table td {
   padding: 0.75rem;
   border: 1px solid #cbd5e1;
 }
 
+.blog-content tbody tr:nth-child(even),
 .blog-table tr:nth-child(even) {
   background-color: #f8fafc;
 }
@@ -258,4 +271,12 @@
 
 nav.hidden.lg\:block.sticky.top-24.max-h-\[calc\(100vh-120px\)\].overflow-y-auto.pr-6.pb-12.text-sm.w-72 {
   margin-right: 10px;
+}
+/* Bloques de código de los artículos: desplazamiento propio, sin ensanchar la página */
+.blog-content pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.blog-content pre code {
+  white-space: pre;
 }

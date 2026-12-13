@@ -366,7 +366,7 @@ const BlogPostPage = () => {
                   {tocItems.length > 0 && <TableOfContents items={tocItems} />}
 
                   {/* Contenido principal */}
-                  <div className="lg:flex-1 max-w-4xl mx-auto lg:mx-0">
+                  <div className="w-full min-w-0 lg:flex-1 max-w-4xl mx-auto lg:mx-0">
                     {/* Botón volver al blog */}
                     <div className="mb-6">
                       <Link

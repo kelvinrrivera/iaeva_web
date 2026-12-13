@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Gestión Médica',
   tags: ['coste ausencias', 'no-show', 'absentismo pacientes', 'rentabilidad clínica'],
-  coverImage: '/images/blog/Impacto_de_ausencias_citas_medicas.webp',
+  coverImage: '/images/blog/no_show_clinic_waiting_room.png',
   readingTime: '6 min de lectura',
   summary: [
     'Coste mensual de las ausencias = citas al mes × tasa de ausencias × ingreso medio por cita.',

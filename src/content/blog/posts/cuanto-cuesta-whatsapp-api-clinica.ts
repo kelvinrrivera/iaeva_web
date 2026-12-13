@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Guías',
   tags: ['precio WhatsApp API', 'WhatsApp Business coste', 'recordatorios de citas', 'Meta'],
-  coverImage: '/images/blog/dashboard_kpis_citas_medicas.webp',
+  coverImage: '/images/blog/post-2/asistente_virtual_multicanal.webp',
   readingTime: '7 min de lectura',
   summary: [
     'Meta cobra por cada mensaje de plantilla entregado, con una tarifa que depende del país del número del paciente, no del de la clínica.',
