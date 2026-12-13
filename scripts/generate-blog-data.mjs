@@ -46,6 +46,12 @@ for (const p of POSTS) {
     if (!POSTS.some((q) => q.slug === href)) errores.push(`${p.slug}: enlace a /blog/${href}, que no existe`);
   }
 }
+// Portadas repetidas: aviso (las genera scripts/generate-covers.mjs, una por artículo)
+const porPortada = Object.groupBy(POSTS, (p) => p.coverImage);
+for (const [img, ps] of Object.entries(porPortada)) {
+  if (ps.length > 1) console.warn(`⚠ Portada repetida en ${ps.length} artículos: ${img}`);
+}
+
 if (errores.length) {
   console.error('✗ Blog:\n  ' + errores.join('\n  '));
   process.exit(1);

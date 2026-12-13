@@ -14,7 +14,8 @@
     "preview:cf": "wrangler preview --watch",
     "clean": "rm -rf node_modules/.vite node_modules/.cache && npm ci && npm run dev",
     "verify:seo": "node scripts/verify-seo.js",
-    "indexnow": "node scripts/indexnow.mjs"
+    "indexnow": "node scripts/indexnow.mjs",
+    "covers": "node scripts/generate-covers.mjs"
   },
   "dependencies": {
     "@calcom/atoms": "^1.0.101-booker",
