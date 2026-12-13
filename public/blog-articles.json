@@ -40,7 +40,7 @@
         "@type": "WebPage",
         "@id": "https://iaeva.com/blog/coste-ausencias-pacientes-calculo"
       },
-      "image": "https://iaeva.com/images/blog/Impacto_de_ausencias_citas_medicas.webp",
+      "image": "https://iaeva.com/images/blog/no_show_clinic_waiting_room.png",
       "author": {
         "@type": "Person",
         "name": "Kelvin Rivera"
@@ -66,7 +66,7 @@
         "@type": "WebPage",
         "@id": "https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica"
       },
-      "image": "https://iaeva.com/images/blog/dashboard_kpis_citas_medicas.webp",
+      "image": "https://iaeva.com/images/blog/post-2/asistente_virtual_multicanal.webp",
       "author": {
         "@type": "Person",
         "name": "Kelvin Rivera"
