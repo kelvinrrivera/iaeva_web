@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Gestión Médica',
   tags: ['coste ausencias', 'no-show', 'absentismo pacientes', 'rentabilidad clínica'],
-  coverImage: '/images/blog/no_show_clinic_waiting_room.png',
+  coverImage: '/images/blog/covers/coste-ausencias-pacientes-calculo.webp',
   readingTime: '6 min de lectura',
   summary: [
     'Coste mensual de las ausencias = citas al mes × tasa de ausencias × ingreso medio por cita.',

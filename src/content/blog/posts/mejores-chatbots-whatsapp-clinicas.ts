@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Guías',
   tags: ['mejor chatbot WhatsApp clínica', 'comparativa', 'software clínica WhatsApp', 'asistente IA'],
-  coverImage: '/images/blog/ai_vs_call_center_comparison.png',
+  coverImage: '/images/blog/covers/mejores-chatbots-whatsapp-clinicas.webp',
   readingTime: '10 min de lectura',
   summary: [
     'Hay cuatro tipos de herramientas: el programa de gestión con WhatsApp incluido, las plataformas de mensajería sobre la API, los CRM con WhatsApp y los asistentes con IA especializados en citas.',

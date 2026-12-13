@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Gestión Médica',
   tags: ['lista de espera', 'cancelaciones', 'huecos en la agenda', 'gestión de citas'],
-  coverImage: '/images/blog/no_show_clinic_waiting_room.png',
+  coverImage: '/images/blog/covers/lista-de-espera-clinica-rellenar-huecos.webp',
   readingTime: '7 min de lectura',
   summary: [
     'Una cancelación con antelación solo es una pérdida si nadie ocupa el hueco; una lista de espera convierte cancelaciones en citas.',

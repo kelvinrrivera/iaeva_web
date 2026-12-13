@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Guías',
   tags: ['plantillas WhatsApp', 'recordatorio de cita', 'mensajes clínica', 'confirmación de citas'],
-  coverImage: '/images/blog/post-2/asistente_virtual_multicanal.webp',
+  coverImage: '/images/blog/covers/plantillas-whatsapp-recordatorio-citas.webp',
   readingTime: '9 min de lectura',
   summary: [
     'Un buen recordatorio dice quién, qué día, a qué hora y dónde, y permite confirmar o cambiar con una respuesta.',

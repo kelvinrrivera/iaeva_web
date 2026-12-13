@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Guías',
   tags: ['WhatsApp Business', 'WhatsApp API', 'clínicas', 'recepción'],
-  coverImage: '/images/blog/receptionist_overwhelmed_phone.png',
+  coverImage: '/images/blog/covers/whatsapp-business-app-o-api-clinica.webp',
   readingTime: '8 min de lectura',
   summary: [
     'La app de WhatsApp Business es gratis y suficiente para una consulta que responde a mano pocos mensajes al día.',

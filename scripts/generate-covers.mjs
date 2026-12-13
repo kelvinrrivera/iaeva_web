@@ -1,6 +1,8 @@
 /**
  * Portadas del blog con fal.ai: una imagen propia y realista por artículo.
  *
+ *   node --env-file=/Users/kelvin/Desktop/IAEVA-SAAS/iaeva-app/.env scripts/generate-covers.mjs --only=slug
+ *     (la clave está en el .env de la app, como FAL_API_KEY; solo se generan las portadas que pidas)
  *   FAL_KEY=… node scripts/generate-covers.mjs              → genera las que falten
  *   FAL_KEY=… node scripts/generate-covers.mjs --force      → las rehace todas
  *   FAL_KEY=… node scripts/generate-covers.mjs --only=slug  → solo esa (admite varias, separadas por coma)
@@ -18,7 +20,9 @@ import { tmpdir } from 'node:os';
 const ROOT = new URL('..', import.meta.url).pathname;
 const OUT_DIR = join(ROOT, 'public/images/blog/covers');
 const MODEL = process.env.FAL_MODEL || 'fal-ai/flux-pro/v1.1-ultra';
-const KEY = process.env.FAL_KEY;
+// La clave puede venir con distintos nombres (FAL_KEY, FAL_API_KEY, FALAI_TOKEN…); nunca se imprime su valor
+const KEY_NAME = Object.keys(process.env).find((k) => /fal/i.test(k) && /key|token|secret/i.test(k));
+const KEY = KEY_NAME && process.env[KEY_NAME];
 
 const STYLE =
   'Editorial documentary photograph, natural window light, shot on a 35mm lens, shallow depth of field, ' +
@@ -35,13 +39,13 @@ const SCENES = {
   'cuanto-cuesta-whatsapp-api-clinica':
     'Clinic manager reviewing monthly costs on a tablet at a tidy office desk with a calculator and a coffee cup, overhead three-quarter angle',
   'plantillas-whatsapp-recordatorio-citas':
-    'A patient at home in the evening glancing at an appointment reminder notification on her smartphone, warm interior light, a calendar on the wall blurred',
+    'A single woman alone at home in the evening sitting on a sofa, smiling as she reads an appointment reminder on her smartphone held in both of her own hands, warm interior light, only one person in the frame',
   'chatbot-whatsapp-clinica-dental':
     'Bright modern dental clinic treatment room with a dental chair, a dentist in the background, and in the foreground a smartphone resting on the reception counter',
   'lista-de-espera-clinica-rellenar-huecos':
     'A patient walking into a clinic waiting room with a few empty chairs, a receptionist welcoming him, morning light, sense of a freed slot being filled',
   'integrar-whatsapp-software-gestion-clinica':
-    'Over-the-shoulder view of a clinic administrator at a desktop computer with an abstract scheduling interface, a smartphone next to the keyboard, cables tidy',
+    'Tidy clinic administration desk seen from a low three-quarter angle with no people: the back of a desktop monitor, a smartphone lying next to the keyboard, a neat bundle of cables connecting the devices, a small plant, blurred bright clinic corridor behind',
   'whatsapp-pacientes-proteccion-datos':
     'A doctor in a white coat holding a smartphone carefully, a closed medical folder and a small padlock object on the desk, conveying privacy and confidentiality',
   'coste-ausencias-pacientes-calculo':
@@ -130,4 +134,4 @@ for (const [slug, scene] of Object.entries(SCENES)) {
   if (next !== src) await writeFile(postPath, next);
 }
 
-console.log(`Portadas generadas: ${hechas} (modelo ${MODEL})`);
+console.log(`Portadas generadas: ${hechas} (modelo ${MODEL}, clave ${KEY_NAME})`);

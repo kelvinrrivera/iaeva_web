@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Tecnología Sanitaria',
   tags: ['asistente virtual', 'IA en salud', 'citas médicas', 'gestión de citas'],
-  coverImage: '/images/blog/post-2/asistente_virtual_multicanal.webp',
+  coverImage: '/images/blog/covers/ventajas-asistente-virtual-ia-gestion-citas.webp',
   readingTime: '9 min de lectura',
   summary: [
     'Un asistente virtual con IA atiende a los pacientes por WhatsApp a cualquier hora y da citas con la agenda real.',

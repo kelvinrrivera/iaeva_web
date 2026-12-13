@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Tecnología Sanitaria',
   tags: ['integración WhatsApp', 'software de gestión clínica', 'API', 'webhooks', 'Google Calendar'],
-  coverImage: '/images/blog/post-3/agenda_medica_ia_flujo.webp',
+  coverImage: '/images/blog/covers/integrar-whatsapp-software-gestion-clinica.webp',
   readingTime: '8 min de lectura',
   summary: [
     'La regla es una sola agenda: el asistente de WhatsApp tiene que ver los mismos huecos que recepción y escribir las citas en el mismo sitio.',

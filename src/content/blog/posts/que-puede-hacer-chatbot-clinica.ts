@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Tecnología Sanitaria',
   tags: ['chatbot sanidad', 'IA en clínicas', 'triaje', 'AI Act', 'seguridad del paciente'],
-  coverImage: '/images/blog/doctor-using-iaeva.jpg',
+  coverImage: '/images/blog/covers/que-puede-hacer-chatbot-clinica.webp',
   readingTime: '8 min de lectura',
   summary: [
     'Un chatbot de clínica debe limitarse a lo administrativo: citas, cambios, recordatorios, horarios, precios y preguntas frecuentes.',

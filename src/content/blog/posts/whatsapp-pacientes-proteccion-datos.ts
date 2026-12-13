@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Legal',
   tags: ['protección de datos', 'RGPD', 'WhatsApp pacientes', 'LFPDPPP', 'Ley 1581', 'datos de salud'],
-  coverImage: '/images/blog/ia-medicine-cover.jpg',
+  coverImage: '/images/blog/covers/whatsapp-pacientes-proteccion-datos.webp',
   readingTime: '11 min de lectura',
   summary: [
     'Sí, una clínica puede usar WhatsApp para gestionar citas, siempre que lo informe en su aviso de privacidad, use datos mínimos y lo haga con una cuenta de empresa, no con móviles personales.',

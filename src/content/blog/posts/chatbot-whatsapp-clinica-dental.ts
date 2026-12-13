@@ -10,7 +10,7 @@ export const post: Post = {
   authorId: 'kelvin',
   category: 'Odontología',
   tags: ['chatbot clínica dental', 'WhatsApp dental', 'citas dentista', 'recordatorios dentales'],
-  coverImage: '/images/blog/dental_ai_tools_futuristic.png',
+  coverImage: '/images/blog/covers/chatbot-whatsapp-clinica-dental.webp',
   readingTime: '9 min de lectura',
   summary: [
     'En una clínica dental, el asistente de WhatsApp rinde más en tres cosas: primeras visitas fuera de horario, citas de tratamientos por fases y revisiones periódicas.',
