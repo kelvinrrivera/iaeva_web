@@ -49,7 +49,7 @@ export const blogPostsMetadata: PostMeta[] = [
     date: "2025-05-13",
     slug: "automatizacion-reduce-ausencias-clinicas",
     author: "Dr. Alejandro Vega",
-    coverImage: "/images/blog/evolución_tecnológica_citas_medicas.webp",
+    coverImage: "/images/blog/evolucion-tecnologica-citas-medicas.webp",
     readingTime: "12 min de lectura",
     language: "es",
     category: "Gestión Médica",
