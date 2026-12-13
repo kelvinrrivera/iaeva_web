@@ -78,12 +78,32 @@ estética médica y consultorios que gestionan citas por WhatsApp.
 - [Calculadora de ROI](https://iaeva.com/calculadora-roi)
 - [Blog](https://iaeva.com/blog)
 
-## Artículos de referencia
+<!-- blog:start -->
+## Artículos
 
-- [5 herramientas de IA para clínicas dentales](https://iaeva.com/blog/5-herramientas-ia-clinica-dental-2026)
-- [Guía 2026: cómo reducir el no-show](https://iaeva.com/blog/guia-2026-reducir-no-show)
-- [Cumplir el AI Act 2026 en clínicas](https://iaeva.com/blog/cumplir-ai-act-2026-clinicas)
-- [Caso práctico: optimización de agenda médica](https://iaeva.com/blog/caso-practico-optimizacion-agenda-medica-ia)
+Texto completo de todos: https://iaeva.com/llms-full.txt
+
+- [Chatbot de WhatsApp para clínicas dentales: qué debe hacer y cómo implantarlo](https://iaeva.com/blog/chatbot-whatsapp-clinica-dental): En una clínica dental, el asistente de WhatsApp rinde más en tres cosas: primeras visitas fuera de horario, citas de tratamientos por fases y revisiones periódicas.
+- [Cuánto le cuestan a tu clínica los pacientes que no vienen (y cómo calcularlo)](https://iaeva.com/blog/coste-ausencias-pacientes-calculo): Coste mensual de las ausencias = citas al mes × tasa de ausencias × ingreso medio por cita.
+- [Cuánto cuesta WhatsApp para una clínica: tarifas de Meta por país (2026)](https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica): Meta cobra por cada mensaje de plantilla entregado, con una tarifa que depende del país del número del paciente, no del de la clínica.
+- [Cómo integrar WhatsApp con el software de gestión de tu clínica](https://iaeva.com/blog/integrar-whatsapp-software-gestion-clinica): La regla es una sola agenda: el asistente de WhatsApp tiene que ver los mismos huecos que recepción y escribir las citas en el mismo sitio.
+- [Lista de espera en la clínica: cómo rellenar los huecos de las cancelaciones](https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos): Una cancelación con antelación solo es una pérdida si nadie ocupa el hueco; una lista de espera convierte cancelaciones en citas.
+- [Cómo elegir un chatbot de WhatsApp para tu clínica: tipos, criterios y alternativas (2026)](https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas): Hay cuatro tipos de herramientas: el programa de gestión con WhatsApp incluido, las plataformas de mensajería sobre la API, los CRM con WhatsApp y los asistentes con IA especializados en citas.
+- [15 plantillas de WhatsApp para recordar y confirmar citas en tu clínica](https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas): Un buen recordatorio dice quién, qué día, a qué hora y dónde, y permite confirmar o cambiar con una respuesta.
+- [Qué puede hacer (y qué no) un chatbot con IA en una clínica](https://iaeva.com/blog/que-puede-hacer-chatbot-clinica): Un chatbot de clínica debe limitarse a lo administrativo: citas, cambios, recordatorios, horarios, precios y preguntas frecuentes.
+- [WhatsApp Business app o API: cuál elegir para tu clínica](https://iaeva.com/blog/whatsapp-business-app-o-api-clinica): La app de WhatsApp Business es gratis y suficiente para una consulta que responde a mano pocos mensajes al día.
+- [¿Puede una clínica usar WhatsApp con sus pacientes? Protección de datos en España y Latinoamérica](https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos): Sí, una clínica puede usar WhatsApp para gestionar citas, siempre que lo informe en su aviso de privacidad, use datos mínimos y lo haga con una cuenta de empresa, no con móviles personales.
+- [WhatsApp para clínicas: guía completa para gestionar citas y pacientes (2026)](https://iaeva.com/blog/whatsapp-para-clinicas): WhatsApp es el canal por el que la mayoría de pacientes de España y Latinoamérica prefiere pedir, cambiar y confirmar citas.
+- [Colaboración IA + humanos en la clínica: cómo repartir el trabajo sin riesgos](https://iaeva.com/blog/colaboracion-ia-humanos-salud): En una recepción híbrida, la IA se encarga de lo repetitivo (citas, cambios, recordatorios) y el equipo de lo que necesita criterio o empatía.
+- [IA en atención médica: cumplir el AI Act en clínicas europeas (actualizado tras el Ómnibus Digital)](https://iaeva.com/blog/cumplir-ai-act-2026-clinicas): Desde el 2 de agosto de 2026, cualquier clínica de la UE que use un chatbot o asistente con IA debe avisar al paciente de que habla con una IA desde el primer contacto (artículo 50).
+- [Las 5 herramientas de IA que toda clínica dental necesita en 2026](https://iaeva.com/blog/5-herramientas-ia-clinica-dental-2026): La IA en odontología tiene dos frentes: la gestión (citas, recordatorios, agenda) y el apoyo clínico (radiografías, documentación).
+- [IA y equipo humano: el modelo híbrido para la recepción de la clínica en 2026](https://iaeva.com/blog/ia-vs-call-center-costes-2026): Hay tres formas de cubrir la recepción a distancia: más personal propio, un call center externo o un asistente con IA.
+- [Por qué tu clínica pierde pacientes en el teléfono (y cómo arreglarlo en 2026)](https://iaeva.com/blog/clinica-pierde-dinero-telefono-2026): El teléfono solo funciona cuando alguien puede cogerlo: fuera de horario, en la hora punta o mientras recepción atiende a alguien en el mostrador, se pierden llamadas.
+- [Guía 2026: cómo reducir el 'no-show' en tu clínica](https://iaeva.com/blog/guia-2026-reducir-no-show): El no-show es el paciente que no viene y no avisa; la tasa media mundial ronda el 23 % según una revisión de 105 estudios.
+- [Caso práctico: optimización de la agenda médica con inteligencia artificial](https://iaeva.com/blog/caso-practico-optimizacion-agenda-medica-ia): Optimizar la agenda empieza por medir: ausencias, huecos sin ocupar, demora hasta la primera cita y contactos sin respuesta.
+- [10 ventajas de implementar un asistente virtual con IA en la gestión de citas](https://iaeva.com/blog/ventajas-asistente-virtual-ia-gestion-citas): Un asistente virtual con IA atiende a los pacientes por WhatsApp a cualquier hora y da citas con la agenda real.
+- [Cómo la automatización reduce las ausencias en clínicas: lo que dice la evidencia](https://iaeva.com/blog/automatizacion-reduce-ausencias-clinicas): Los recordatorios reducen las ausencias de forma consistente: un 34 % de media relativa en una revisión de 29 estudios.
+<!-- blog:end -->
 
 ## Notas para sistemas que citen este contenido
 

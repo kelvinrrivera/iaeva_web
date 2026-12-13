@@ -119,6 +119,16 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/blog/whatsapp-para-clinicas" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  Guía de WhatsApp para clínicas
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog/cuanto-cuesta-whatsapp-api-clinica" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  Precio de la API de WhatsApp
+                </Link>
+              </li>
+              <li>
                 <Link to="/calculadora-roi" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
                   {t('footer.links.company.calculator')}
                 </Link>

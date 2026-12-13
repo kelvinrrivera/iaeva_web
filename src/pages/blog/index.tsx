@@ -1,7 +1,7 @@
 // Importar el CSS del blog si es necesario
 import '@/lib/blog/blog.css';
 
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import Navbar from '@/components/layout/Navbar';
@@ -10,15 +10,13 @@ import { getAllPostsMetadata, PostMeta } from '@/lib/blog/blog-metadata';
 import SEOHead from '@/components/shared/SEOHead';
 import { BookOpen } from 'lucide-react';
 
-// Categorías del blog
-const blogCategories = [
-  'Inteligencia Artificial',
-  'Salud Digital',
-  'Gestión Médica',
-  'Atención al Paciente',
-  'Tecnología Sanitaria',
-  'Noticias de IAEVA'
-];
+// Categorías del blog: las que usan los artículos, de la más a la menos frecuente
+const ALL_POSTS = getAllPostsMetadata('es');
+const blogCategories = Object.entries(
+  ALL_POSTS.reduce<Record<string, number>>((acc, p) => ({ ...acc, [p.category]: (acc[p.category] ?? 0) + 1 }), {}),
+)
+  .sort((a, b) => b[1] - a[1])
+  .map(([c]) => c);
 
 // Componente para la tarjeta del artículo
 const BlogPostCard = ({ post }: { post: PostMeta }) => {
@@ -55,38 +53,17 @@ const BlogPostCard = ({ post }: { post: PostMeta }) => {
 
 // Página principal del blog
 const BlogPage = () => {
-  const { t, i18n } = useTranslation(['blog', 'common']);
-  const [posts, setPosts] = useState<PostMeta[]>([]);
-  const [filteredPosts, setFilteredPosts] = useState<PostMeta[]>([]);
+  const { t } = useTranslation(['blog', 'common']);
+  const [filteredPosts, setFilteredPosts] = useState<PostMeta[]>(ALL_POSTS);
   const [selectedCategory, setSelectedCategory] = useState<string>('');
-  const [isLoading, setIsLoading] = useState(true);
-
-  // Cargar los artículos
-  useEffect(() => {
-    const loadPosts = () => {
-      setIsLoading(true);
-      try {
-        // Obtener los posts para el idioma actual
-        const allPosts = getAllPostsMetadata('es');
-        setPosts(allPosts);
-        setFilteredPosts(allPosts);
-      } catch (error) {
-        console.error('Error loading blog posts:', error);
-      } finally {
-        setIsLoading(false);
-      }
-    };
-
-    loadPosts();
-  }, [i18n.language]);
 
   // Filtrar por categoría
   const filterByCategory = (category: string) => {
     setSelectedCategory(category);
     if (category === '') {
-      setFilteredPosts(posts);
+      setFilteredPosts(ALL_POSTS);
     } else {
-      setFilteredPosts(posts.filter(post => post.category === category));
+      setFilteredPosts(ALL_POSTS.filter(post => post.category === category));
     }
   };
 
@@ -173,11 +150,7 @@ const BlogPage = () => {
           </div>
 
           {/* Lista de artículos */}
-          {isLoading ? (
-            <div className="flex justify-center items-center py-20">
-              <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary"></div>
-            </div>
-          ) : filteredPosts.length > 0 ? (
+          {filteredPosts.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {filteredPosts.map((post) => (
                 <BlogPostCard key={post.slug} post={post} />

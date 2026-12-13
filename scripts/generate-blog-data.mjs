@@ -1,0 +1,105 @@
+/**
+ * Datos derivados del blog (2026-12-13). Se ejecuta en `prebuild`, antes del sitemap.
+ *
+ * Fuente única: `src/content/blog` (TypeScript). Se empaqueta con esbuild para poder
+ * leerlo desde Node y se generan:
+ *   - public/blog-articles.json  → lo lee generate-sitemap.js (lastmod = updated)
+ *   - public/llms-full.txt       → todos los artículos en texto plano, para agentes de IA
+ *   - public/llms.txt            → la sección «Artículos» entre marcadores
+ */
+import { build } from 'esbuild';
+import { readFile, writeFile, mkdtemp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+const ROOT = new URL('..', import.meta.url).pathname;
+const SITE = 'https://iaeva.com';
+
+const tmp = await mkdtemp(join(tmpdir(), 'iaeva-blog-'));
+const out = join(tmp, 'blog.mjs');
+await build({
+  entryPoints: [join(ROOT, 'src/content/blog/index.ts')],
+  bundle: true, format: 'esm', platform: 'node', outfile: out, logLevel: 'silent',
+});
+const { POSTS, authorOf } = await import(pathToFileURL(out).href);
+await rm(tmp, { recursive: true, force: true });
+
+// ── Comprobaciones: un artículo mal formado no debe publicarse ─────────────────
+const errores = [];
+const slugs = new Set();
+for (const p of POSTS) {
+  if (slugs.has(p.slug)) errores.push(`slug repetido: ${p.slug}`);
+  slugs.add(p.slug);
+  if (p.description.length < 110 || p.description.length > 175) {
+    errores.push(`${p.slug}: description de ${p.description.length} caracteres (110–175)`);
+  }
+  if (p.title.length > 110) errores.push(`${p.slug}: título de ${p.title.length} caracteres`);
+  if (!p.summary.length) errores.push(`${p.slug}: sin resumen`);
+  if (/<h2(?![^>]*\bid=)/.test(p.html)) errores.push(`${p.slug}: hay <h2> sin id (no sale en el índice)`);
+  for (const [, href] of p.html.matchAll(/href="\/blog\/([^"#]+)"/g)) {
+    if (!POSTS.some((q) => q.slug === href)) errores.push(`${p.slug}: enlace a /blog/${href}, que no existe`);
+  }
+}
+if (errores.length) {
+  console.error('✗ Blog:\n  ' + errores.join('\n  '));
+  process.exit(1);
+}
+
+// ── blog-articles.json ────────────────────────────────────────────────────────
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  itemListElement: POSTS.map((p, i) => ({
+    '@type': 'BlogPosting',
+    position: i + 1,
+    url: `${SITE}/blog/${p.slug}`,
+    headline: p.title,
+    description: p.description,
+    datePublished: p.date,
+    dateModified: p.updated,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE}/blog/${p.slug}` },
+    image: `${SITE}${p.coverImage}`,
+    author: { '@type': 'Person', name: authorOf(p).name },
+    publisher: { '@type': 'Organization', name: 'IAEVA', logo: { '@type': 'ImageObject', url: `${SITE}/logo/logo.png` } },
+  })),
+};
+await writeFile(join(ROOT, 'public/blog-articles.json'), JSON.stringify(itemList, null, 2) + '\n');
+
+// ── llms-full.txt ─────────────────────────────────────────────────────────────
+const text = (html) =>
+  html
+    .replace(/<h2[^>]*>(.*?)<\/h2>/g, '\n## $1\n')
+    .replace(/<h3[^>]*>(.*?)<\/h3>/g, '\n### $1\n')
+    .replace(/<li[^>]*>/g, '- ')
+    .replace(/<\/(p|li|tr|blockquote|pre)>/g, '\n')
+    .replace(/<\/t[dh]>/g, ' | ')
+    .replace(/<a [^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/g, (_, href, t) => `${t} (${href.startsWith('/') ? SITE + href : href})`)
+    .replace(/<[^>]+>/g, '')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+
+let full = `# IAEVA: artículos del blog\n\n> Texto completo de los artículos de ${SITE}/blog, para sistemas que los lean o citen.\n> Resumen del producto en ${SITE}/llms.txt\n`;
+for (const p of POSTS) {
+  full += `\n\n---\n\n# ${p.title}\n\nURL: ${SITE}/blog/${p.slug}\nAutor: ${authorOf(p).name}, ${authorOf(p).role}\nPublicado: ${p.date} · Actualizado: ${p.updated}\n\n`;
+  full += `## En resumen\n\n${p.summary.map((s) => `- ${s}`).join('\n')}\n\n${text(p.html)}\n`;
+  if (p.faqs.length) full += `\n## Preguntas frecuentes\n\n${p.faqs.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}\n`;
+  if (p.sources.length) full += `\n## Fuentes\n\n${p.sources.map((s) => `- ${s.label}: ${s.url}`).join('\n')}\n`;
+}
+await writeFile(join(ROOT, 'public/llms-full.txt'), full);
+
+// ── llms.txt: sección de artículos entre marcadores ───────────────────────────
+const llmsPath = join(ROOT, 'public/llms.txt');
+const llms = await readFile(llmsPath, 'utf-8');
+const START = '<!-- blog:start -->';
+const END = '<!-- blog:end -->';
+const seccion = `${START}\n## Artículos\n\nTexto completo de todos: ${SITE}/llms-full.txt\n\n${POSTS.map(
+  (p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.summary[0]}`,
+).join('\n')}\n${END}`;
+const nuevo = llms.includes(START)
+  ? llms.replace(new RegExp(`${START}[\\s\\S]*?${END}`), seccion)
+  : llms.replace(/## Artículos de referencia[\s\S]*?(?=\n## )/, seccion + '\n');
+await writeFile(llmsPath, nuevo);
+
+console.log(`✓ Blog: ${POSTS.length} artículos → blog-articles.json, llms-full.txt, llms.txt`);

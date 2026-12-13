@@ -82,7 +82,7 @@ function generateSitemap() {
                     const relativePath = urlObj.pathname;
                     return {
                         loc: relativePath,
-                        lastmod: post.datePublished,
+                        lastmod: post.dateModified || post.datePublished,
                         changefreq: 'monthly',
                         priority: '0.7'
                     };

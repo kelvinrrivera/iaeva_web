@@ -6,6 +6,8 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { getPostMetadataBySlug, getAllPostsMetadata, PostMeta } from '@/lib/blog/blog-metadata';
 import { getArticleContent } from '@/lib/blog/blog-content';
+import { getPost, authorOf } from '@/content/blog';
+import { organizationSchema } from '@/lib/schema';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import SEOHead from '@/components/shared/SEOHead';
@@ -162,6 +164,10 @@ const BlogPostPage = () => {
         });
 
         setTocItems(items);
+      } else {
+        // Artículos nuevos: el índice sale de los <h2 id> del cuerpo.
+        const heads = contentRef.current.querySelectorAll('h2[id]');
+        setTocItems(Array.from(heads).map((h) => ({ id: h.id, text: h.textContent || '' })));
       }
     }
   }, [content]);
@@ -223,6 +229,12 @@ const BlogPostPage = () => {
     }
   };
 
+  const full = slug ? getPost(slug) : undefined;
+  const author = full ? authorOf(full) : undefined;
+  const fmt = (d: string) =>
+    new Date(`${d}T12:00:00`).toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' });
+  const wordCount = full ? full.html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length : 0;
+
   return (
     <>
       {post && (
@@ -232,27 +244,45 @@ const BlogPostPage = () => {
           keywords={post.tags.join(', ')}
           canonicalUrl={`/blog/${slug}`}
           ogImage={post.coverImage}
-          structuredData={[{
-            "@context": "https://schema.org",
-            "@type": "Article",
-            "headline": post.title,
-            "description": post.description,
-            "image": post.coverImage.startsWith('http') ? post.coverImage : `https://iaeva.com${post.coverImage}`,
-            "datePublished": post.date,
-            "author": {
-              "@type": "Person",
-              "name": post.author
+          breadcrumbs={[
+            { name: 'Inicio', url: '/' },
+            { name: 'Blog', url: '/blog' },
+            { name: post.title, url: `/blog/${slug}` },
+          ]}
+          structuredData={[
+            organizationSchema,
+            {
+              "@context": "https://schema.org",
+              "@type": "BlogPosting",
+              "@id": `https://iaeva.com/blog/${slug}#article`,
+              "mainEntityOfPage": `https://iaeva.com/blog/${slug}`,
+              "headline": post.title,
+              "description": post.description,
+              "image": post.coverImage.startsWith('http') ? post.coverImage : `https://iaeva.com${post.coverImage}`,
+              "datePublished": post.date,
+              "dateModified": post.updated || post.date,
+              "inLanguage": "es",
+              "articleSection": post.category,
+              "keywords": post.tags.join(', '),
+              ...(wordCount ? { "wordCount": wordCount } : {}),
+              "author": author
+                ? { "@type": "Person", "name": author.name, "jobTitle": author.role, "url": author.url, "worksFor": { "@id": "https://iaeva.com/#organization" } }
+                : { "@id": "https://iaeva.com/#organization" },
+              "publisher": { "@id": "https://iaeva.com/#organization" },
+              ...(full?.sources.length ? { "citation": full.sources.map((src) => src.url) } : {}),
             },
-            "publisher": {
-              "@type": "Organization",
-              "name": "IAEVA",
-              "logo": {
-                "@type": "ImageObject",
-                "url": "https://iaeva.com/logo/logo.png"
-              }
-            },
-            "inLanguage": "es"
-          }]}
+            ...(full?.faqs.length
+              ? [{
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  "mainEntity": full.faqs.map((f) => ({
+                    "@type": "Question",
+                    "name": f.q,
+                    "acceptedAnswer": { "@type": "Answer", "text": f.a },
+                  })),
+                }]
+              : []),
+          ]}
         />
       )}
 
@@ -299,14 +329,20 @@ const BlogPostPage = () => {
                       {post.description}
                     </p>
                     <div className="flex flex-wrap items-center text-gray-600 mb-4 gap-6 text-sm">
+                      {author && (
+                        <a href={author.url} rel="author noopener" target="_blank" className="font-medium text-gray-800 hover:underline">
+                          {author.name}
+                        </a>
+                      )}
                       <div className="flex items-center">
                         <CalendarIcon className="w-4 h-4 mr-1" />
-                        <span>{new Date(post.date).toLocaleDateString(i18n.language === 'fr' ? 'fr-FR' : 'es-ES', {
-                          year: 'numeric',
-                          month: 'long',
-                          day: 'numeric'
-                        })}</span>
+                        <time dateTime={post.date}>{fmt(post.date)}</time>
                       </div>
+                      {post.updated && post.updated !== post.date && (
+                        <div>
+                          Actualizado el <time dateTime={post.updated}>{fmt(post.updated)}</time>
+                        </div>
+                      )}
                       <div className="flex items-center">
                         <ClockIcon className="w-4 h-4 mr-1" />
                         <span>{post.readingTime}</span>
@@ -353,12 +389,59 @@ const BlogPostPage = () => {
                       </div>
                     )}
 
+                    {/* Resumen: responde a la pregunta del título desde el principio */}
+                    {full && full.summary.length > 0 && (
+                      <aside aria-labelledby="resumen" className="mb-10 rounded-xl border border-sky-200 bg-sky-50 p-6">
+                        <h2 id="resumen" className="text-lg font-bold text-gray-900">En resumen</h2>
+                        <ul className="mt-3 list-disc space-y-2 pl-5 text-gray-800">
+                          {full.summary.map((line) => <li key={line}>{line}</li>)}
+                        </ul>
+                      </aside>
+                    )}
+
                     {/* Contenido HTML del artículo */}
                     <div
                       ref={contentRef}
                       className="prose prose-lg max-w-none dark:prose-invert prose-headings:font-bold prose-a:text-primary blog-content"
                       dangerouslySetInnerHTML={{ __html: content }}
                     />
+
+                    {full && full.faqs.length > 0 && (
+                      <section aria-labelledby="preguntas-frecuentes" className="mt-12 blog-content">
+                        <h2 id="preguntas-frecuentes" className="text-2xl font-bold text-gray-900">Preguntas frecuentes</h2>
+                        <dl className="mt-6 space-y-6">
+                          {full.faqs.map((f) => (
+                            <div key={f.q}>
+                              <dt className="font-semibold text-gray-900">{f.q}</dt>
+                              <dd className="mt-2 text-gray-700 leading-relaxed">{f.a}</dd>
+                            </div>
+                          ))}
+                        </dl>
+                      </section>
+                    )}
+
+                    {full && full.sources.length > 0 && (
+                      <section aria-labelledby="fuentes" className="mt-12">
+                        <h2 id="fuentes" className="text-xl font-bold text-gray-900">Fuentes</h2>
+                        <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm text-gray-700">
+                          {full.sources.map((src) => (
+                            <li key={src.url}>
+                              <a href={src.url} target="_blank" rel="noopener" className="text-sky-800 underline">{src.label}</a>
+                            </li>
+                          ))}
+                        </ol>
+                      </section>
+                    )}
+
+                    {author && (
+                      <section aria-label="Sobre el autor" className="mt-12 rounded-xl border border-gray-200 p-6">
+                        <p className="font-semibold text-gray-900">
+                          <a href={author.url} rel="author noopener" target="_blank" className="hover:underline">{author.name}</a>
+                          <span className="font-normal text-gray-500">, {author.role.toLowerCase()}</span>
+                        </p>
+                        <p className="mt-2 text-sm text-gray-700">{author.bio}</p>
+                      </section>
+                    )}
 
                     {/* Etiquetas */}
                     {post.tags.length > 0 && (

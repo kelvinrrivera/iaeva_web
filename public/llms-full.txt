@@ -1,0 +1,1783 @@
+# IAEVA: artículos del blog
+
+> Texto completo de los artículos de https://iaeva.com/blog, para sistemas que los lean o citen.
+> Resumen del producto en https://iaeva.com/llms.txt
+
+
+---
+
+# Chatbot de WhatsApp para clínicas dentales: qué debe hacer y cómo implantarlo
+
+URL: https://iaeva.com/blog/chatbot-whatsapp-clinica-dental
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- En una clínica dental, el asistente de WhatsApp rinde más en tres cosas: primeras visitas fuera de horario, citas de tratamientos por fases y revisiones periódicas.
+- Cada profesional (odontología general, ortodoncia, higiene) tiene su agenda y sus duraciones; el asistente tiene que respetarlas.
+- El presupuesto y el dolor no se resuelven por chat: el asistente da el precio orientativo configurado y pasa a una persona las dudas clínicas y las urgencias.
+- Los mensajes no deben nombrar el tratamiento: es un dato de salud y no hace falta para recordar la cita.
+
+## Por qué la clínica dental es un buen caso
+
+La odontología combina mucho volumen de citas, tratamientos en varias sesiones (endodoncias, implantes, ortodoncia) y revisiones periódicas. Casi todo lo que llega por WhatsApp es administrativo: pedir hueco, cambiarlo, preguntar el precio de una limpieza o la dirección. Es exactamente lo que un asistente puede resolver sin intervención.
+
+## Las tareas que más tiempo ahorran
+
+### Primeras visitas fuera de horario
+
+Muchos pacientes nuevos escriben por la noche o el fin de semana. Si nadie contesta, preguntan en otra clínica. El asistente da la primera cita en el momento, con el profesional y la duración correctos, y pide los datos mínimos para la ficha.
+
+### Tratamientos por fases
+
+Cuando un tratamiento tiene varias sesiones, el asistente puede proponer la siguiente al terminar una, o recordar al paciente que tiene una sesión pendiente. Así se evitan tratamientos a medias, que son ingresos que no llegan y un problema clínico.
+
+### Revisiones e higienes
+
+Las revisiones periódicas son el ejemplo típico de reactivación. Ojo: un mensaje de «te toca la revisión» enviado por iniciativa de la clínica es comunicación comercial y necesita el consentimiento del paciente. Tienes textos de ejemplo en plantillas de WhatsApp para clínicas (https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas).
+
+### Huecos por cancelación
+
+Un sillón vacío una hora es dinero perdido. Con una lista de espera, cuando alguien cancela el asistente ofrece el hueco a quien lo había pedido. Lo explicamos en cómo rellenar los huecos (https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos).
+
+## Lo que hay que configurar
+
+  - Servicios con duración y precio orientativo: primera visita, limpieza, revisión, urgencia, consulta de ortodoncia…
+
+  - Qué profesional hace qué: no todos los odontólogos hacen todo, y la higienista tiene su agenda.
+
+  - Horarios por profesional y gabinete.
+
+  - Política de cancelación y con cuánta antelación se puede cambiar una cita.
+
+  - Qué se pasa siempre a una persona: dolor, inflamación, traumatismos, presupuestos de tratamientos complejos, quejas.
+
+## Dónde no debe entrar el asistente
+
+Un paciente que escribe «me duele mucho la muela y tengo la cara hinchada» no necesita un chatbot que valore la gravedad. Necesita que una persona lo vea cuanto antes y, si procede, que se le indique el número de emergencias. Un asistente que decide qué es urgente está haciendo triaje: además del riesgo clínico, eso lo convertiría en un sistema de alto riesgo según el AI Act. Lo correcto es derivar. Más en qué puede y qué no puede hacer un chatbot en una clínica (https://iaeva.com/blog/que-puede-hacer-chatbot-clinica).
+
+Con los presupuestos pasa algo parecido: el asistente puede dar el precio de una limpieza o de la primera visita, pero el de un tratamiento depende de la exploración.
+
+## Si la clínica ya usa un programa de gestión dental
+
+Lo importante es que la agenda sea una sola. Si el programa de gestión tiene API o puede recibir webhooks, el asistente escribe las citas allí y lee los huecos ocupados. Si no, al menos debe sincronizar con un calendario. Explicamos las opciones en cómo integrar WhatsApp con el software de gestión (https://iaeva.com/blog/integrar-whatsapp-software-gestion-clinica).
+
+## Qué medir el primer mes
+
+  - Citas reservadas por WhatsApp y cuántas fuera del horario de recepción.
+
+  - Tasa de ausencias antes y después de los recordatorios.
+
+  - Huecos de cancelación recuperados con la lista de espera.
+
+  - Conversaciones que terminan en una persona, y por qué.
+
+IAEVA es un asistente de WhatsApp para clínicas que hace todo lo anterior. Puedes verlo aplicado a odontología en la página de asistente para clínicas dentales (https://iaeva.com/dental-clinic-assistant) o probarlo 7 días gratis (https://app.iaeva.com/signup).
+
+## Preguntas frecuentes
+
+**¿Un chatbot puede dar presupuestos dentales?**
+Puede dar los precios fijos que configure la clínica, como una limpieza o la primera visita. El presupuesto de un tratamiento depende de la exploración y debe darlo una persona.
+
+**¿Qué hace el asistente si un paciente tiene dolor?**
+No valora la gravedad. Pasa la conversación a recepción para que le den hueco de urgencia y, si hay signos de gravedad, recuerda el número de emergencias.
+
+**¿Funciona con pacientes mayores?**
+Un asistente con IA entiende mensajes escritos con naturalidad y notas de voz, lo que facilita el uso frente a los menús de botones. Y siempre se puede pedir hablar con una persona.
+
+## Fuentes
+
+- Reglamento (UE) 2024/1689 de Inteligencia Artificial: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+
+
+---
+
+# Cuánto le cuestan a tu clínica los pacientes que no vienen (y cómo calcularlo)
+
+URL: https://iaeva.com/blog/coste-ausencias-pacientes-calculo
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Coste mensual de las ausencias = citas al mes × tasa de ausencias × ingreso medio por cita.
+- Una revisión de 105 estudios sitúa la tasa media de ausencias en torno al 23 %, con grandes diferencias entre especialidades y países.
+- Los recordatorios reducen las ausencias alrededor de un tercio según la evidencia; el resto del hueco solo se recupera si alguien lo ocupa.
+- El cálculo con tus propios datos es lo único que vale: mira tu agenda de los últimos tres meses.
+
+## La fórmula
+
+El coste directo de las ausencias es sencillo de calcular:
+
+Coste mensual = citas al mes × tasa de ausencias × ingreso medio por cita
+
+Es una estimación por lo bajo: no incluye el tiempo de recepción reorganizando la agenda, los tratamientos que se alargan ni el paciente que se quedó sin hueco porque estaba ocupado por alguien que no vino.
+
+## De dónde sacar cada dato
+
+  - Citas al mes: tu agenda de los últimos tres meses, dividida entre tres.
+
+  - Tasa de ausencias: citas en las que el paciente no vino ni avisó, entre el total de citas. Las cancelaciones con aviso cuéntalas aparte: esas se pueden recuperar.
+
+  - Ingreso medio por cita: facturación del periodo entre el número de citas atendidas.
+
+Si no tienes tu tasa, la revisión sistemática de Dantas y colaboradores (2018), con 105 estudios, sitúa la media mundial en torno al 23 %: más alta en África (43 %) y más baja en Oceanía (13 %). Úsala solo como referencia: en tu clínica puede ser muy distinta.
+
+## Un ejemplo paso a paso
+
+Ejemplo ilustrativo con números redondos, no datos de un cliente.
+
+Una clínica de fisioterapia con 600 citas al mes, una tasa de ausencias del 10 % y un ingreso medio de 40 USD por sesión:
+
+  - Citas perdidas al mes: 600 × 0,10 = 60
+
+  - Coste mensual: 60 × 40 USD = 2.400 USD
+
+  - Coste anual: 28.800 USD
+
+## Cuánto se puede recuperar
+
+Dos palancas, con evidencia distinta:
+
+  - Recordatorios. La revisión de Hasvold y Wootton (2011), con 29 estudios, encontró una reducción relativa media de las ausencias del 34 % al enviar recordatorios. La revisión Cochrane sobre mensajes al móvil (2013) halló que la asistencia pasaba del 67,8 % sin recordatorio al 78,6 % con recordatorio. En el ejemplo, reducir un 34 % las 60 ausencias son unas 20 citas recuperadas al mes, unos 800 USD.
+
+  - Lista de espera. El recordatorio con confirmación hace que más pacientes avisen antes de faltar; si ese hueco se ofrece enseguida a la lista de espera, se ocupa. Cómo hacerlo: rellenar los huecos de las cancelaciones (https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos).
+
+Desconfía de promesas de reducciones del 60 % o el 70 % sin estudio detrás: la evidencia publicada apunta a mejoras de en torno a un tercio con recordatorios.
+
+## Hazlo con tus números
+
+La calculadora de ROI (https://iaeva.com/calculadora-roi) hace estas cuentas con tus datos. Y para las estrategias que más funcionan, lee la guía para reducir el no-show (https://iaeva.com/blog/guia-2026-reducir-no-show).
+
+## Preguntas frecuentes
+
+**¿Qué tasa de ausencias es normal en una clínica?**
+Varía mucho por especialidad y país. Una revisión de 105 estudios (Dantas et al., 2018) estima una media del 23 %, pero muchas clínicas privadas con recordatorios están bastante por debajo. Lo útil es medir la propia.
+
+**¿Las cancelaciones con aviso cuentan como ausencias?**
+No. Una cancelación con antelación deja un hueco que se puede ocupar. La ausencia es cuando el paciente no viene sin avisar.
+
+## Fuentes
+
+- Dantas LF et al. No-shows in appointment scheduling: a systematic literature review. Health Policy. 2018: https://doi.org/10.1016/j.healthpol.2018.02.002
+- Hasvold PE, Wootton R. Use of telephone and SMS reminders to improve attendance at hospital appointments: a systematic review. J Telemed Telecare. 2011: https://doi.org/10.1258/jtt.2011.110707
+- Gurol-Urganci I et al. Mobile phone messaging reminders for attendance at healthcare appointments. Cochrane Database Syst Rev. 2013: https://doi.org/10.1002/14651858.CD007458.pub3
+
+
+---
+
+# Cuánto cuesta WhatsApp para una clínica: tarifas de Meta por país (2026)
+
+URL: https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Meta cobra por cada mensaje de plantilla entregado, con una tarifa que depende del país del número del paciente, no del de la clínica.
+- Un recordatorio de cita es una plantilla de «utilidad», la categoría barata: unos 0,02 USD en España y Chile, 0,0085 USD en México y menos de 0,001 USD en Colombia (referencia de octubre de 2026).
+- Las plantillas de marketing (campañas, reactivación) cuestan entre 3 y 15 veces más que las de utilidad según el país.
+- Para una clínica con 400 citas al mes, los recordatorios cuestan en Meta entre menos de 1 USD (Colombia) y unos 10 USD (Argentina) al mes; a eso se suma la cuota del software.
+
+## Cómo cobra Meta
+
+Desde el 1 de julio de 2025, Meta cobra la API de WhatsApp por mensaje de plantilla entregado. Tres reglas lo explican casi todo:
+
+  - Manda el país del paciente. La tarifa la fija el prefijo del número que recibe el mensaje.
+
+  - Manda la categoría de la plantilla. Utilidad (recordatorios, confirmaciones), marketing (promociones) y autenticación (códigos) tienen precios distintos.
+
+  - Responder tiene otro tratamiento. Dentro de la ventana de 24 horas desde el último mensaje del paciente, las respuestas libres son mensajes de servicio. Según la documentación para desarrolladores de Meta, desde el 1 de octubre de 2026 cada número tiene 1.000 mensajes de servicio gratis al mes y a partir de ahí se cobran a la tarifa de utilidad del país.
+
+## Tarifas de referencia por país
+
+Precios en USD por mensaje entregado, recopilados de la tabla de Meta vigente desde octubre de 2026. Meta los revisa cada trimestre: comprueba la cifra actual en su página de precios antes de presupuestar.
+
+  País del paciente | Utilidad (recordatorios) | Marketing | 
+
+  
+    España | 0,0200 | 0,0707 | 
+
+    México | 0,0085 | 0,0397 | 
+
+    Colombia | 0,0008 | 0,0125 | 
+
+    Argentina | 0,0260 | 0,0618 | 
+
+    Chile | 0,0200 | 0,0889 | 
+
+    República Dominicana (tarifa «Resto de Latinoamérica») | 0,0113 | 0,0740 | 
+
+  
+
+## Ejemplo: lo que cuestan los recordatorios de una clínica
+
+Una clínica con 400 citas al mes que envía un recordatorio por cita gasta en Meta, aproximadamente:
+
+  País | 400 recordatorios al mes | 
+
+  
+    España | 8,00 USD | 
+
+    México | 3,40 USD | 
+
+    Colombia | 0,32 USD | 
+
+    Argentina | 10,40 USD | 
+
+    Chile | 8,00 USD | 
+
+    República Dominicana | 4,52 USD | 
+
+  
+
+Para ponerlo en contexto: con que el recordatorio evite una sola ausencia al mes, en casi cualquier especialidad ya cubre el coste. La evidencia sobre cuántas ausencias evitan los recordatorios está en cómo la automatización reduce las ausencias (https://iaeva.com/blog/automatizacion-reduce-ausencias-clinicas).
+
+## Cuidado con las plantillas de marketing
+
+Una campaña de «revisión anual» o «hace un año que no vienes» es marketing, aunque la clínica lo vea como un servicio. Cuesta varias veces más que un recordatorio y, sobre todo, exige el consentimiento previo del paciente para recibir comunicaciones comerciales. Meta revisa la categoría al aprobar la plantilla y puede reclasificarla si el texto es promocional.
+
+## El otro coste: el software
+
+La API no tiene aplicación propia, así que siempre hay un software encima, con su cuota mensual. Al comparar, mira si la cuota incluye un número de mensajes, si repercute el coste de Meta con margen y qué hace exactamente: no es lo mismo una bandeja de mensajes que un asistente que da citas con tu agenda. Hay una lista de criterios en cómo elegir un chatbot de WhatsApp para tu clínica (https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas).
+
+Los planes de IAEVA cuestan 39, 79 y 149 USD al mes, con 7 días de prueba gratis. Los detalles están en la sección de precios (https://iaeva.com/#precios).
+
+## Preguntas frecuentes
+
+**¿Cuánto cuesta un mensaje de WhatsApp para una empresa en España?**
+Según la tabla de Meta de octubre de 2026, una plantilla de utilidad (por ejemplo, un recordatorio) cuesta unos 0,02 USD y una de marketing unos 0,07 USD por mensaje entregado a un número español.
+
+**¿Se pagan los mensajes que envía el paciente?**
+No. Meta cobra los mensajes que envía la empresa. Los que escribe el paciente no tienen coste.
+
+**¿El precio depende de dónde está la clínica?**
+No. Depende del país del número de teléfono del paciente que recibe el mensaje.
+
+## Fuentes
+
+- Meta: precios de WhatsApp Business Platform: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/
+- Meta: cambios de precio de mensajes de servicio y utilidad: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages
+
+
+---
+
+# Cómo integrar WhatsApp con el software de gestión de tu clínica
+
+URL: https://iaeva.com/blog/integrar-whatsapp-software-gestion-clinica
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- La regla es una sola agenda: el asistente de WhatsApp tiene que ver los mismos huecos que recepción y escribir las citas en el mismo sitio.
+- Hay tres formas de conectarlos: integración nativa, API con webhooks, o un calendario compartido (Google Calendar o ICS).
+- Con API y webhooks, las citas viajan en los dos sentidos al momento; el programa de gestión puede enviar solo «ocupado» sin datos del paciente.
+- Lo que hay que pedir al proveedor del software: documentación de la API, claves revocables y eventos de cita creada, cambiada y cancelada.
+
+## El problema de las dos agendas
+
+Si el asistente de WhatsApp tiene su propia agenda y recepción usa otra en el programa de gestión, tarde o temprano dos pacientes acaban en la misma hora. La integración existe para evitarlo: que haya una sola fuente de verdad sobre qué huecos están libres.
+
+## Las tres formas de conectarlo
+
+### 1. Integración nativa
+
+Algunos programas de gestión traen su propio módulo de WhatsApp o una integración ya hecha con un proveedor concreto. Es lo más sencillo si existe y hace lo que necesitas; el inconveniente es que te ata a lo que ese programa ofrezca.
+
+### 2. API y webhooks
+
+El asistente de WhatsApp expone una API y envía avisos (webhooks) cuando pasa algo: una cita creada, cambiada o cancelada. El proveedor de tu programa de gestión lo conecta una vez y las dos agendas quedan sincronizadas en los dos sentidos:
+
+  - Las citas que reserva el asistente llegan al momento a tu programa.
+
+  - Las que crea recepción en el programa dejan de ofrecerse por WhatsApp.
+
+Una variante útil para la privacidad: el programa de gestión puede enviar solo bloques de «ocupado», sin nombre ni motivo de la cita. El asistente sabe que ese hueco no está libre y no recibe ningún dato clínico.
+
+### 3. Calendario compartido
+
+Si no hay programa de gestión, o no tiene API, se puede sincronizar con Google Calendar o con cualquier calendario que lea enlaces ICS. Es menos inmediato que los webhooks, pero suficiente para muchas consultas pequeñas.
+
+## Qué pedir a tu proveedor de software
+
+  - Documentación pública de la API del asistente (formato OpenAPI si es posible).
+
+  - Claves de acceso que la clínica crea y puede revocar en cualquier momento.
+
+  - Webhooks firmados, para que tu sistema compruebe que el aviso viene de quien dice.
+
+  - Identificadores externos de profesionales y servicios, para que cada cita caiga en la agenda correcta.
+
+  - Reintentos si tu sistema no responde en ese momento.
+
+## Cómo se ve un aviso de cita
+
+Cuando un paciente reserva por WhatsApp, el programa de gestión recibe algo así:
+
+POST https://tu-programa.com/webhooks/iaeva
+IAEVA-Event: appointment.created
+
+{
+  "type": "appointment.created",
+  "source": "whatsapp",
+  "data": { "object": {
+    "start": "2026-12-15T09:30:00-04:00",
+    "service": { "name": "Limpieza dental" },
+    "professional": { "external_id": "DR-04" },
+    "patient": { "name": "Pedro Matos" }
+  } }
+}
+
+## Privacidad
+
+Cada integración es un flujo de datos de pacientes entre dos encargados del tratamiento. Conviene que el contrato con cada proveedor lo recoja y que se envíen solo los datos necesarios para la cita: nada de historia clínica por WhatsApp. Más en WhatsApp y protección de datos de pacientes (https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos).
+
+## Cómo lo hace IAEVA
+
+IAEVA tiene una API pública con webhooks para citas, bloqueos y pacientes, y sincronización con Google Calendar e ICS. La documentación para desarrolladores está en app.iaeva.com/developers (https://app.iaeva.com/developers): puedes pasársela directamente a tu proveedor.
+
+## Preguntas frecuentes
+
+**¿Mi proveedor de software tiene que darme acceso a su sistema?**
+No necesariamente. Con un asistente que tiene API pública, es tu proveedor quien la usa: llama a la API y recibe los webhooks. No hace falta abrir su sistema a terceros.
+
+**¿Qué pasa si mi programa de gestión no tiene API?**
+Se puede sincronizar mediante un calendario (Google Calendar o ICS). Si tampoco es posible, la alternativa es que el asistente lleve la agenda de las citas que entran por WhatsApp y recepción las vea en el panel.
+
+## Fuentes
+
+- IAEVA: documentación de la API para desarrolladores: https://app.iaeva.com/developers
+- OpenAPI Specification: https://spec.openapis.org/oas/latest.html
+
+
+---
+
+# Lista de espera en la clínica: cómo rellenar los huecos de las cancelaciones
+
+URL: https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Una cancelación con antelación solo es una pérdida si nadie ocupa el hueco; una lista de espera convierte cancelaciones en citas.
+- Para que funcione, cada entrada debe decir qué servicio, con qué profesional y en qué franjas puede venir el paciente.
+- El aviso tiene que ser inmediato y con un plazo corto para responder; el primero que confirma se queda el hueco.
+- Por WhatsApp se automatiza por completo: el sistema detecta la cancelación, avisa a los candidatos y reserva al que responde.
+
+## Por qué la lista de espera de papel no funciona
+
+Casi todas las clínicas tienen una lista de espera: un cuaderno, una nota en el ordenador o «llámame si se libera algo». El problema es el tiempo. Cuando alguien cancela, recepción tiene que encontrar la lista, mirar quién encaja, llamar a varias personas y esperar respuesta, normalmente mientras atiende a otros pacientes. Si el hueco es para mañana a primera hora, casi nunca da tiempo.
+
+## Qué datos guardar de cada paciente en espera
+
+  - Servicio que necesita (y su duración).
+
+  - Profesional, si tiene preferencia o si el servicio lo exige.
+
+  - Franjas en las que puede venir: mañanas, tardes, días concretos, con cuánta antelación necesita que le avisen.
+
+  - Fecha en que se apuntó, para respetar el orden.
+
+  - Hasta cuándo le interesa: una lista con entradas de hace meses genera avisos inútiles.
+
+## En qué orden avisar
+
+Hay dos estrategias razonables:
+
+  - Por orden de llegada, de uno en uno, con un plazo corto para responder. Es la más justa, pero lenta si el hueco está cerca.
+
+  - A varios a la vez, y el primero que confirma se lo queda. Es la más rápida; a los demás hay que avisarles enseguida de que el hueco ya está ocupado para no generar frustración.
+
+Lo práctico es combinar: de uno en uno si el hueco es dentro de varios días, a varios a la vez si es para hoy o mañana.
+
+## Qué decir en el aviso
+
+Hola, Laura. Se ha liberado un hueco en Clínica Sonrisa mañana a las 10:30. Estabas en la lista de espera: ¿lo quieres? Responde SÍ y te lo reservamos.
+
+Tienes más textos (incluido el de «ese hueco ya está ocupado») en plantillas de WhatsApp para clínicas (https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas). Este aviso es una comunicación de servicio: el paciente pidió que le avisaran.
+
+## La lista de espera necesita recordatorios
+
+La lista de espera solo recupera los huecos de quien cancela con antelación. El paciente que simplemente no aparece deja un hueco que ya no se puede ocupar. Por eso las dos piezas van juntas: el recordatorio con confirmación hace que el paciente que no puede venir avise antes, y la lista de espera ocupa ese hueco. La evidencia sobre recordatorios está en cómo la automatización reduce las ausencias (https://iaeva.com/blog/automatizacion-reduce-ausencias-clinicas).
+
+## Cómo se automatiza
+
+  - El paciente pide una cita y no hay hueco que le encaje: el asistente le ofrece apuntarse a la lista de espera.
+
+  - Otro paciente cancela o cambia su cita por WhatsApp.
+
+  - El sistema busca en la lista a quien encaja por servicio, profesional y franja.
+
+  - Avisa por WhatsApp y reserva al primero que confirma, sin que recepción intervenga.
+
+IAEVA incluye la lista de espera en todos sus planes. Para ver cuánto te cuestan hoy los huecos vacíos, usa la calculadora de ROI (https://iaeva.com/calculadora-roi) o lee cómo calcular el coste de las ausencias (https://iaeva.com/blog/coste-ausencias-pacientes-calculo).
+
+## Preguntas frecuentes
+
+**¿Cuánto tiempo hay que dar al paciente para responder?**
+Depende de lo cerca que esté el hueco. Para una cita del mismo día, minutos; para una cita dentro de varios días, unas horas. Si no responde, se avisa al siguiente.
+
+**¿Es legal avisar por WhatsApp a quien está en lista de espera?**
+Sí, si el paciente pidió que le avisaran. Es una comunicación relacionada con el servicio que solicitó, no publicidad.
+
+## Fuentes
+
+- Dantas LF et al. No-shows in appointment scheduling: a systematic literature review. Health Policy. 2018: https://doi.org/10.1016/j.healthpol.2018.02.002
+
+
+---
+
+# Cómo elegir un chatbot de WhatsApp para tu clínica: tipos, criterios y alternativas (2026)
+
+URL: https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Hay cuatro tipos de herramientas: el programa de gestión con WhatsApp incluido, las plataformas de mensajería sobre la API, los CRM con WhatsApp y los asistentes con IA especializados en citas.
+- El criterio decisivo es si la herramienta da citas con tu agenda real o solo envía y recibe mensajes.
+- En sanidad hay tres criterios que no se negocian: aviso de que es una IA, no hacer triaje y dónde se alojan los datos.
+- Pide una prueba con tu propio número y tus servicios: una demo con datos de ejemplo no dice cómo responde a tus pacientes.
+
+Transparencia: este artículo lo escribe el equipo de IAEVA, que es una de las opciones. Hemos intentado describir las alternativas con lo que publican sus propios fabricantes.
+
+## Los cuatro tipos de herramientas
+
+### 1. Programa de gestión clínica con WhatsApp incluido
+
+Muchos programas de gestión y agenda médica incluyen recordatorios o confirmaciones por WhatsApp, como Dentalink en odontología o Medesk y AgendaPro en Latinoamérica, según su propia documentación. Ventaja: todo está en un sitio. Límite habitual: WhatsApp es un módulo más, a menudo para enviar recordatorios, no para conversar y dar citas por chat a cualquier hora.
+
+### 2. Plataformas de mensajería sobre la API de WhatsApp
+
+Herramientas como Wati ofrecen acceso a la API, bandeja compartida, chatbots sin código y plantillas aprobadas, para cualquier sector. Ventaja: flexibles y con buena bandeja de equipo. Límite: no traen agenda médica; hay que construir los flujos y conectarlos con tu agenda.
+
+### 3. CRM con WhatsApp
+
+CRM de ventas como Kommo tienen versiones para salud. Ventaja: seguimiento comercial de pacientes potenciales. Límite: están pensados para embudos de venta más que para la agenda diaria de una clínica.
+
+### 4. Asistentes con IA especializados en citas
+
+Es la categoría de IAEVA: un asistente que conversa por WhatsApp, da citas con la disponibilidad real, envía recordatorios y gestiona la lista de espera, con una bandeja para que el equipo intervenga. Ventaja: resuelve la conversación completa sin construir flujos. Límite: no sustituye al programa de gestión clínica (historia clínica, facturación), sino que se conecta con él.
+
+## 10 criterios para elegir
+
+  - ¿Da citas con tu agenda real? O solo recoge peticiones para que alguien las apunte.
+
+  - ¿Entiende lenguaje natural y notas de voz? O solo funciona con botones y menús.
+
+  - ¿Avisa de que es una IA? Obligatorio en la UE desde el 2 de agosto de 2026.
+
+  - ¿Se niega a hacer triaje o dar consejos médicos? Pregunta qué responde a «me duele el pecho».
+
+  - ¿Puede intervenir una persona? Bandeja compartida, traspaso con contexto, y que la IA se calle mientras atiende alguien.
+
+  - ¿Recordatorios con confirmación y lista de espera?
+
+  - ¿Se integra con tu programa de gestión? API pública, webhooks o calendario.
+
+  - ¿Dónde se alojan los datos? Y si hay contrato de encargo del tratamiento.
+
+  - ¿Usa la API oficial de WhatsApp? Las soluciones no oficiales arriesgan el bloqueo del número.
+
+  - ¿Cuánto cuesta en total? Cuota, mensajes de Meta incluidos o aparte, permanencia.
+
+## Resumen por tipo
+
+  Tipo | Da citas por chat | Bandeja de equipo | Agenda médica | Para quién | 
+
+  
+    Gestión clínica con WhatsApp | Depende | Depende | Sí | Quien quiere todo en un programa | 
+
+    Plataforma de mensajería | Si lo construyes | Sí | No | Equipos con recursos técnicos | 
+
+    CRM con WhatsApp | Limitado | Sí | No | Captación de pacientes | 
+
+    Asistente con IA para citas | Sí | Sí | Agenda propia o conectada | Clínicas que quieren automatizar la recepción | 
+
+  
+
+## Qué probar en la demo
+
+  - Escribe como un paciente real: «hola, ¿me podéis cambiar lo del martes al jueves por la tarde?».
+
+  - Manda una nota de voz.
+
+  - Pregunta algo clínico y algo urgente, y mira qué hace.
+
+  - Cancela una cita y comprueba si avisa a la lista de espera.
+
+  - Pide hablar con una persona.
+
+## Dónde encaja IAEVA
+
+IAEVA es un asistente de WhatsApp con IA para clínicas, disponible en España, México, Colombia, Argentina, Chile y República Dominicana. Cumple los diez criterios de la lista; el precio va de 39 a 149 USD al mes y se puede probar 7 días gratis (https://app.iaeva.com/signup) con tu propio número. Si buscas más contexto, empieza por la guía de WhatsApp para clínicas (https://iaeva.com/blog/whatsapp-para-clinicas).
+
+## Preguntas frecuentes
+
+**¿Cuál es el mejor chatbot de WhatsApp para una clínica?**
+Depende de lo que necesites. Si quieres que el chatbot dé citas por sí solo a cualquier hora, busca un asistente con IA especializado en citas que se conecte con tu agenda. Si solo necesitas recordatorios, puede bastar el módulo de WhatsApp de tu programa de gestión.
+
+**¿Es arriesgado usar soluciones de WhatsApp no oficiales?**
+Sí. Las herramientas que automatizan la app normal de WhatsApp en lugar de usar la API oficial incumplen las condiciones de Meta y pueden provocar el bloqueo del número de la clínica.
+
+## Fuentes
+
+- Dentalink: confirmar citas por WhatsApp: https://intercom.help/softwaredentalink/es/articles/9493137-como-notificar-cita-por-whatsapp
+- Wati para la atención de la salud: https://www.wati.io/es/healthcare/
+- AgendaPro: software para consulta médica: https://agendapro.com/mx/consulta-medica/software-para-consulta-medica
+- Medesk: agenda médica: https://www.medesk.net/es/schedule
+- Kommo: CRM de WhatsApp para salud: https://www.kommo.com/es/industrias/salud/
+
+
+---
+
+# 15 plantillas de WhatsApp para recordar y confirmar citas en tu clínica
+
+URL: https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Un buen recordatorio dice quién, qué día, a qué hora y dónde, y permite confirmar o cambiar con una respuesta.
+- Los recordatorios, confirmaciones y cambios son plantillas de «utilidad»; las campañas y la reactivación son «marketing» y necesitan consentimiento.
+- No incluyas datos de salud innecesarios: «tu cita en Clínica Sonrisa» es suficiente; «tu cita de endodoncia» no hace falta.
+- Las variables entre llaves dobles ({{1}}, {{2}}) son las que rellena el sistema para cada paciente.
+
+## Reglas antes de copiar
+
+  - Datos mínimos. El mensaje puede verlo cualquiera que mire la pantalla del móvil. Nombra la clínica y el profesional, no el tratamiento ni el motivo de consulta.
+
+  - Una acción clara. Confirmar, cambiar o cancelar, con botones de respuesta rápida si tu herramienta los permite.
+
+  - Categoría correcta. Si el texto promociona algo, Meta lo clasificará como marketing, que cuesta más y exige consentimiento. Mantén los recordatorios estrictamente informativos.
+
+  - Identifícate. Si responde un asistente con IA, el primer mensaje de la conversación debe decirlo (AI Act, artículo 50).
+
+En las plantillas, {{1}}, {{2}}… son variables que rellena el sistema para cada paciente.
+
+## Recordatorio de cita (utilidad)
+
+1. Recordatorio estándar
+
+Hola, {{1}}. Te recordamos tu cita en {{2}} el {{3}} a las {{4}} con {{5}}. ¿Nos confirmas que vienes? Responde SÍ para confirmar o CAMBIAR si necesitas otra hora.
+
+2. Recordatorio con dirección
+
+Hola, {{1}}. Mañana {{2}} a las {{3}} te esperamos en {{4}} ({{5}}). Si no puedes venir, avísanos por aquí y liberamos el hueco para otro paciente.
+
+3. Recordatorio corto, el mismo día
+
+{{1}}, te esperamos hoy a las {{2}} en {{3}}. Si te retrasas, escríbenos por aquí.
+
+## Confirmación y cambios (utilidad)
+
+4. Cita reservada
+
+Listo, {{1}}: tu cita en {{2}} queda el {{3}} a las {{4}}. Te escribiremos antes para recordártela. Para cambiarla, responde a este mensaje.
+
+5. Cita cambiada
+
+Hola, {{1}}. Hemos cambiado tu cita en {{2}}: ahora es el {{3}} a las {{4}}. Si no te viene bien, responde y te buscamos otra hora.
+
+6. Cita cancelada por la clínica
+
+Hola, {{1}}. Sentimos tener que cancelar tu cita del {{2}} en {{3}} por {{4}}. Responde a este mensaje y te damos la primera hora disponible.
+
+7. Cancelación confirmada
+
+Hecho, {{1}}: hemos cancelado tu cita del {{2}}. Cuando quieras volver a pedir cita, escríbenos por aquí.
+
+## Lista de espera (utilidad)
+
+8. Hueco libre
+
+Hola, {{1}}. Se ha liberado un hueco en {{2}} el {{3}} a las {{4}}. Estabas en la lista de espera: ¿lo quieres? Responde SÍ y te lo reservamos.
+
+9. Hueco ya ocupado
+
+{{1}}, ese hueco ya lo ha ocupado otra persona. Sigues en la lista de espera y te avisaremos del siguiente.
+
+Cómo organizar la lista para que funcione: rellenar los huecos de las cancelaciones (https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos).
+
+## Primera visita y después de la cita (utilidad)
+
+10. Instrucciones de primera visita
+
+Hola, {{1}}. Para tu primera visita en {{2}} el {{3}}, trae tu documento de identidad y, si tienes, informes anteriores. Llega 10 minutos antes para completar la ficha.
+
+11. Paciente que no vino
+
+Hola, {{1}}. Hoy te esperábamos a las {{2}} en {{3}}. Si quieres una nueva cita, responde a este mensaje y te buscamos hora.
+
+12. Próxima sesión de un tratamiento
+
+{{1}}, te queda pendiente la siguiente sesión en {{2}}. ¿Te reservamos el {{3}} a las {{4}}? Responde SÍ o dinos qué día te viene mejor.
+
+## Reactivación y campañas (marketing: solo con consentimiento)
+
+13. Revisión periódica
+
+Hola, {{1}}. Hace {{2}} meses de tu última revisión en {{3}}. ¿Quieres que te busquemos hora? Si prefieres no recibir estos mensajes, responde BAJA.
+
+14. Nueva disponibilidad
+
+Hola, {{1}}. {{2}} abre agenda los sábados por la mañana desde el {{3}}. Si te viene mejor, responde y te reservamos. Para no recibir avisos, responde BAJA.
+
+15. Valoración tras la visita
+
+Gracias por venir a {{1}}, {{2}}. ¿Nos dejas tu opinión? {{3}}. Para no recibir estos mensajes, responde BAJA.
+
+Estas tres necesitan que el paciente haya aceptado recibir comunicaciones comerciales y una forma sencilla de darse de baja. El detalle legal por país está en WhatsApp y protección de datos de pacientes (https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos).
+
+## Cómo se aprueban
+
+Las plantillas se envían a Meta desde tu herramienta y suelen aprobarse en minutos u horas. Los rechazos más frecuentes son por variables al principio o al final del texto, por mezclar promoción en una plantilla de utilidad o por pedir datos sensibles. Lo que cuesta cada categoría por país está en cuánto cuesta WhatsApp para una clínica (https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica).
+
+Con IAEVA no tienes que escribirlas ni programarlas: el asistente envía los recordatorios y gestiona las respuestas, y si alguien cancela avisa a la lista de espera.
+
+## Preguntas frecuentes
+
+**¿Cuánto tiempo antes de la cita conviene enviar el recordatorio?**
+La revisión sistemática de Hasvold y Wootton (2011) no encontró diferencias entre recordar el día antes o la semana antes. Lo práctico es enviarlo con tiempo para que, si el paciente cancela, el hueco pueda ofrecerse a otra persona.
+
+**¿Puedo poner el tratamiento en el recordatorio?**
+Mejor no. Es un dato de salud y no hace falta para recordar la cita. Basta con la clínica, el profesional, el día y la hora.
+
+**¿Por qué Meta rechaza mi plantilla?**
+Lo más habitual es que empiece o acabe con una variable, que tenga tono promocional en una plantilla de utilidad, o que tenga errores de formato en las variables.
+
+## Fuentes
+
+- Hasvold PE, Wootton R. Use of telephone and SMS reminders to improve attendance at hospital appointments: a systematic review. J Telemed Telecare. 2011: https://doi.org/10.1258/jtt.2011.110707
+- Meta: plantillas de mensajes de WhatsApp: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview
+
+
+---
+
+# Qué puede hacer (y qué no) un chatbot con IA en una clínica
+
+URL: https://iaeva.com/blog/que-puede-hacer-chatbot-clinica
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Un chatbot de clínica debe limitarse a lo administrativo: citas, cambios, recordatorios, horarios, precios y preguntas frecuentes.
+- No debe diagnosticar, recomendar tratamientos ni decidir qué es urgente: eso es criterio clínico y, en el caso del triaje, lo convertiría en un sistema de alto riesgo según el AI Act.
+- Ante cualquier consulta clínica o posible urgencia, debe pasar la conversación a una persona y recordar el número de emergencias.
+- Siempre debe decir que es una IA y permitir hablar con una persona.
+
+## La línea: administrativo sí, clínico no
+
+La pregunta útil no es si la IA «sabe» de medicina, sino qué debe hacer un sistema que habla con pacientes sin que nadie lo supervise en tiempo real. La respuesta prudente es que se limite a lo que no requiere criterio clínico.
+
+  Sí debe hacer | No debe hacer | 
+
+  
+    Dar, cambiar y cancelar citas con la agenda real | Valorar síntomas o decir si algo «es grave» | 
+
+    Recordar citas y pedir confirmación | Decidir quién tiene prioridad por gravedad (triaje) | 
+
+    Informar de horarios, precios, dirección y qué traer | Recomendar tratamientos, medicación o dosis | 
+
+    Avisar a la lista de espera de un hueco libre | Interpretar resultados o informes | 
+
+    Pasar la conversación a una persona | Hacerse pasar por una persona | 
+
+  
+
+## Por qué esa línea
+
+### Seguridad del paciente
+
+Los modelos de lenguaje pueden dar respuestas convincentes y equivocadas. En una consulta sobre horarios, un error es una molestia; en una pregunta sobre un dolor en el pecho, puede ser grave. Un asistente que no opina sobre síntomas elimina ese riesgo de raíz.
+
+### El AI Act
+
+El Reglamento europeo de Inteligencia Artificial considera de alto riesgo los sistemas destinados a evaluar y clasificar llamadas de emergencia o a establecer prioridades en la atención sanitaria de urgencia (anexo III). Un sistema de alto riesgo necesita gestión de riesgos, documentación técnica, registro y supervisión humana formal. Tras el Ómnibus Digital, esas obligaciones se aplican desde diciembre de 2027. Un asistente que solo gestiona citas es de riesgo limitado: su obligación principal es la transparencia.
+
+### Producto sanitario
+
+Un software cuya finalidad sea diagnosticar o proponer tratamientos puede considerarse producto sanitario según el Reglamento (UE) 2017/745, con su propio marcado y evaluación. Un asistente administrativo no lo es.
+
+## Cómo derivar bien
+
+  - Detectar y no opinar. Si el mensaje habla de síntomas, dolor, medicación o resultados, el asistente no responde sobre el fondo.
+
+  - Emergencias primero. Si hay señales de urgencia, recuerda el número de emergencias del país (112 en España; 911 en México y República Dominicana; 107 para emergencias médicas en Argentina; 123 en Colombia; 131 para ambulancias en Chile).
+
+  - Pasar a una persona con contexto. La conversación llega a recepción con todo lo hablado, para que nadie pregunte dos veces.
+
+  - Callar mientras atiende una persona. Si alguien del equipo toma la conversación, la IA no interviene hasta que se la devuelvan.
+
+## Transparencia: decir que es una IA
+
+Desde el 2 de agosto de 2026, el artículo 50 del AI Act obliga a informar a la persona de que interactúa con una IA, de forma clara y en la primera interacción. La AESIA lo resume así: deben avisarte si hablas con una IA y tienen prohibido fingir que son humanos. En la práctica, un primer mensaje como este cumple:
+
+Te atiende el asistente con IA de Clínica Sonrisa 🤖. Si prefieres hablar con una persona del equipo, dímelo.
+
+Más detalle en cómo cumplir el AI Act en una clínica (https://iaeva.com/blog/cumplir-ai-act-2026-clinicas).
+
+## Cómo lo aplica IAEVA
+
+IAEVA está diseñado con esta línea: gestiona agenda y recepción, no opina sobre síntomas, da el número oficial de emergencias y avisa al equipo, y siempre se presenta como IA, sin que la clínica pueda desactivarlo. Las medidas completas están en cumplimiento normativo (https://iaeva.com/cumplimiento-normativo).
+
+## Preguntas frecuentes
+
+**¿Un chatbot puede decirle a un paciente si debe ir a urgencias?**
+No debería. Decidir si algo es urgente es triaje, que requiere criterio clínico y, en la UE, convertiría el sistema en uno de alto riesgo. Lo correcto es recordar el número de emergencias y pasar la conversación a una persona.
+
+**¿Puede responder preguntas sobre la preparación de una prueba?**
+Puede dar las instrucciones generales que la clínica haya escrito y aprobado, como el ayuno previo. Las dudas personales sobre esas instrucciones deben pasar a un profesional.
+
+**¿Es obligatorio decir que es una IA aunque el paciente no pregunte?**
+En la Unión Europea, sí, desde el 2 de agosto de 2026: el aviso debe darse en la primera interacción, salvo que sea evidente para una persona razonablemente informada.
+
+## Fuentes
+
+- Reglamento (UE) 2024/1689 de Inteligencia Artificial (art. 50 y anexo III): https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- AESIA: derechos de la ciudadanía y artículo 50: https://aesia.digital.gob.es/storage/media/derechosciudadania-art50.pdf
+- Reglamento (UE) 2017/745 sobre productos sanitarios: https://eur-lex.europa.eu/eli/reg/2017/745/oj
+
+
+---
+
+# WhatsApp Business app o API: cuál elegir para tu clínica
+
+URL: https://iaeva.com/blog/whatsapp-business-app-o-api-clinica
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- La app de WhatsApp Business es gratis y suficiente para una consulta que responde a mano pocos mensajes al día.
+- La API (WhatsApp Business Platform) es la que permite un asistente automático, recordatorios programados, conexión con la agenda y una bandeja para todo el equipo.
+- En la API los mensajes de plantilla se pagan por mensaje según el país del paciente; la app no cobra mensajes.
+- La señal para cambiar: mensajes sin contestar fuera de horario, recordatorios enviados a mano o varias personas compartiendo un móvil.
+
+## Dos productos con el mismo nombre
+
+«WhatsApp Business» se usa para dos cosas distintas. La app es la aplicación gratuita que se instala en un móvil, parecida a WhatsApp normal pero con perfil de empresa, catálogo y respuestas rápidas. La API, que Meta llama WhatsApp Business Platform, no tiene aplicación propia: se usa a través de un software (un asistente, un CRM, una bandeja compartida) que envía y recibe los mensajes.
+
+## Comparativa para una clínica
+
+  Necesidad | App | API | 
+
+  
+    Responder a mano | Sí | Sí, desde una bandeja | 
+
+    Varias personas a la vez | Limitado a dispositivos vinculados | Sí, con usuarios y asignación de conversaciones | 
+
+    Dar citas automáticamente con la agenda real | No | Sí | 
+
+    Recordatorios automáticos | No (se envían a mano) | Sí, con plantillas aprobadas | 
+
+    Asistente con IA | No | Sí | 
+
+    Envíos a muchos pacientes | Listas de difusión pequeñas, solo a quien te tiene guardado | Sí, con consentimiento y plantillas | 
+
+    Coste de los mensajes | Gratis | Plantillas de pago por mensaje | 
+
+  
+
+## Cuándo basta con la app
+
+Si eres un profesional que atiende solo, recibes pocos mensajes al día y puedes contestarlos entre pacientes, la app es suficiente. Configura un mensaje de ausencia con tu horario, respuestas rápidas para precios y dirección, y etiquetas para distinguir pacientes nuevos.
+
+## Señales de que necesitas la API
+
+  - Hay mensajes que se quedan sin contestar por la noche o el fin de semana, y esas personas reservan en otro sitio.
+
+  - Alguien dedica tiempo cada día a enviar recordatorios uno a uno.
+
+  - Varias personas comparten el móvil de recepción y no se sabe quién contestó qué.
+
+  - Las citas se apuntan en WhatsApp y luego en la agenda, con errores al copiar.
+
+  - Quieres avisar a una lista de espera cuando alguien cancela.
+
+## Cómo pasar de la app a la API
+
+  - Elige proveedor: la API se usa a través de un software. Algunos son genéricos (sirven para cualquier negocio) y otros están pensados para clínicas, con agenda y recordatorios ya resueltos.
+
+  - Verifica la empresa en Meta (Business Manager) y conecta el número. Normalmente el proveedor guía el proceso con el registro integrado de Meta.
+
+  - Ten en cuenta el número: mientras esté en la API no puede usarse en la app normal. El historial antiguo del móvil no pasa a la API.
+
+  - Crea las plantillas de recordatorio y confirmación y espera su aprobación (suele tardar minutos u horas).
+
+  - Avisa a tu equipo de dónde se atienden ahora las conversaciones.
+
+## Costes
+
+La app no cobra mensajes. En la API pagas a Meta por cada plantilla entregada (los recordatorios son de la categoría más barata, «utilidad») y, aparte, la cuota del software. Desde octubre de 2026 Meta también cobra los mensajes de servicio por encima de 1.000 gratuitos al mes por número, según su documentación. Las cifras por país están en cuánto cuesta la API de WhatsApp para una clínica (https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica).
+
+## Cómo lo resuelve IAEVA
+
+IAEVA usa la API oficial de WhatsApp. El asistente con IA da, cambia y cancela citas, envía los recordatorios, y tu equipo ve todas las conversaciones en una bandeja compartida, desde la que puede tomar el control, transferir o devolver la conversación a la IA. Más contexto en la guía de WhatsApp para clínicas (https://iaeva.com/blog/whatsapp-para-clinicas).
+
+## Preguntas frecuentes
+
+**¿Puedo tener el mismo número en la app y en la API?**
+No a la vez. Un número registrado en la API deja de funcionar en la aplicación de WhatsApp del móvil mientras esté en la API.
+
+**¿La API de WhatsApp es solo para empresas grandes?**
+No. Desde que Meta ofrece la API en la nube y cobra por mensaje, una consulta pequeña puede usarla a través de un proveedor sin coste de instalación.
+
+**¿Pierdo las conversaciones anteriores al pasar a la API?**
+El historial que hay en el móvil no se traslada a la API. Conviene exportar lo que necesites conservar antes de migrar.
+
+## Fuentes
+
+- WhatsApp: diferencias entre WhatsApp y WhatsApp Business: https://business.whatsapp.com/whatsapp-vs-whatsapp-business
+- Meta: precios de WhatsApp Business Platform: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/
+
+
+---
+
+# ¿Puede una clínica usar WhatsApp con sus pacientes? Protección de datos en España y Latinoamérica
+
+URL: https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Sí, una clínica puede usar WhatsApp para gestionar citas, siempre que lo informe en su aviso de privacidad, use datos mínimos y lo haga con una cuenta de empresa, no con móviles personales.
+- Los datos de salud son una categoría especial en todos estos países: no deben circular por WhatsApp más allá de lo imprescindible para la cita.
+- Recordar una cita es parte del servicio; enviar promociones o campañas de reactivación requiere consentimiento previo y una forma fácil de darse de baja.
+- Si usas un proveedor (un asistente, un CRM), es encargado del tratamiento: necesitas contrato y saber dónde aloja los datos.
+
+Este artículo es informativo y no sustituye el asesoramiento jurídico. Las normas cambian: comprueba la versión vigente en cada país.
+
+## La respuesta corta
+
+Usar WhatsApp para dar, recordar y cambiar citas es legal en España y en los países de Latinoamérica donde opera IAEVA. Lo que la ley exige no es evitar WhatsApp, sino usarlo con las mismas reglas que cualquier otro tratamiento de datos de pacientes: base legal, información, datos mínimos, seguridad y proveedores bajo contrato.
+
+## Principios comunes a todos los países
+
+  - Informa. El aviso de privacidad de la clínica debe decir que se usa WhatsApp, para qué y con qué proveedores.
+
+  - Datos mínimos. Nombre, día, hora y clínica. El motivo de consulta, el diagnóstico o los resultados no deben ir por WhatsApp.
+
+  - Cuenta de empresa, no móviles personales. Un WhatsApp en el móvil de una recepcionista mezcla datos de pacientes con su vida privada y se pierde cuando cambia de trabajo.
+
+  - Servicio frente a publicidad. El recordatorio de una cita que el paciente pidió es servicio. Una campaña o un «te toca la revisión» por iniciativa de la clínica es comunicación comercial y necesita consentimiento previo.
+
+  - Proveedores con contrato. El software que gestiona los mensajes trata datos por cuenta de la clínica: es encargado del tratamiento y debe haber un contrato que lo regule.
+
+## España: RGPD, LOPDGDD y LSSI
+
+Los datos de salud son una categoría especial según el artículo 9 del RGPD. La gestión de citas de un paciente que solicita asistencia tiene base en la propia prestación sanitaria, pero eso no autoriza a usar sus datos para otra cosa. La clínica debe informar (artículo 13 del RGPD), firmar un contrato de encargo con cada proveedor (artículo 28) y controlar las transferencias fuera del Espacio Económico Europeo.
+
+Las comunicaciones comerciales por medios electrónicos, WhatsApp incluido, necesitan consentimiento previo según el artículo 21 de la Ley 34/2002 (LSSI). La autoridad de control es la Agencia Española de Protección de Datos (AEPD).
+
+Si además la clínica usa un asistente con IA, desde el 2 de agosto de 2026 debe avisar al paciente de que habla con una IA (artículo 50 del AI Act). Lo explicamos en cómo cumplir el AI Act en una clínica (https://iaeva.com/blog/cumplir-ai-act-2026-clinicas).
+
+## México: nueva LFPDPPP (2025)
+
+La nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares se publicó en el Diario Oficial de la Federación el 20 de marzo de 2025. Los datos de salud son datos sensibles y su tratamiento requiere consentimiento expreso del titular. La clínica debe poner a disposición su aviso de privacidad antes de tratar los datos y atender los derechos ARCO (acceso, rectificación, cancelación y oposición).
+
+## Colombia: Ley 1581 de 2012
+
+La Ley Estatutaria 1581 de 2012 y el Decreto 1377 de 2013 exigen autorización previa, expresa e informada del titular, y los datos de salud son datos sensibles: el paciente no está obligado a autorizar su tratamiento salvo excepciones legales. La autoridad es la Superintendencia de Industria y Comercio (SIC).
+
+## Argentina: Ley 25.326
+
+La Ley 25.326 de Protección de los Datos Personales considera los datos de salud como datos sensibles. Los establecimientos sanitarios pueden tratarlos respetando el secreto profesional, y la clínica debe informar a sus pacientes y registrar sus bases de datos ante la Agencia de Acceso a la Información Pública (AAIP).
+
+## Chile: Ley 19.628 y la reforma de la Ley 21.719
+
+Hoy rige la Ley 19.628 sobre Protección de la Vida Privada, que trata los datos de salud como datos sensibles, junto con la Ley 20.584 de derechos y deberes de los pacientes, que protege la confidencialidad de la ficha clínica. La Ley 21.719 reforma el sistema, eleva las exigencias y crea una Agencia de Protección de Datos Personales; su entrada en vigor tiene un periodo transitorio, así que conviene prepararse ya y verificar la fecha vigente.
+
+## República Dominicana: Ley 172-13
+
+La Ley 172-13 de Protección de Datos de Carácter Personal considera los datos de salud como datos sensibles, que requieren consentimiento expreso salvo las excepciones que prevé la ley, y obliga a informar al titular sobre la finalidad y los destinatarios de sus datos.
+
+## Lista de comprobación para la clínica
+
+  - El aviso de privacidad menciona WhatsApp y el proveedor que lo gestiona.
+
+  - WhatsApp se usa con una cuenta de empresa a través de una herramienta, no en móviles personales.
+
+  - Los mensajes no incluyen diagnósticos, tratamientos ni resultados.
+
+  - Hay contrato de encargo con cada proveedor y sabes dónde aloja los datos.
+
+  - Las promociones solo llegan a quien dio su consentimiento, y hay baja con una palabra.
+
+  - Si hay un asistente con IA, lo dice desde el primer mensaje.
+
+## Cómo está diseñado IAEVA
+
+IAEVA aloja su base de datos en la Unión Europea (Irlanda), no guarda historia clínica, borra las notas de voz en 24 horas como máximo y solo envía mensajes de reactivación a pacientes que dieron permiso, con la fecha registrada. La clínica es la responsable del tratamiento e IAEVA actúa como encargado. El detalle por país está en cumplimiento normativo (https://iaeva.com/cumplimiento-normativo).
+
+## Preguntas frecuentes
+
+**¿Necesito el consentimiento del paciente para enviarle un recordatorio de cita por WhatsApp?**
+En general, el recordatorio de una cita que el paciente ha solicitado forma parte del servicio y no requiere un consentimiento comercial, pero debe estar informado en el aviso de privacidad. En México y Colombia, el tratamiento de datos sensibles exige consentimiento o autorización expresa, que suele recogerse al dar de alta al paciente.
+
+**¿Puedo enviar resultados de pruebas por WhatsApp?**
+No es recomendable. Son datos de salud y es preferible un canal seguro, como un portal del paciente. Por WhatsApp basta con avisar de que los resultados están disponibles.
+
+**¿Es un problema que WhatsApp sea de Meta?**
+Hay que tenerlo en cuenta: Meta presta el servicio de mensajería y puede implicar transferencias internacionales de datos. Por eso conviene informar al paciente, reducir los datos que viajan en los mensajes y usar la API oficial a través de un proveedor con contrato.
+
+## Fuentes
+
+- Reglamento (UE) 2016/679 (RGPD): https://eur-lex.europa.eu/eli/reg/2016/679/oj
+- Ley 34/2002 de servicios de la sociedad de la información (LSSI), BOE: https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758
+- LFPDPPP 2025, Cámara de Diputados de México: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- Ley 1581 de 2012, Función Pública de Colombia: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981
+- Ley 25.326, InfoLEG Argentina: https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm
+- Ley 21.719, Biblioteca del Congreso Nacional de Chile: https://www.bcn.cl/leychile/navegar?idNorma=1209272
+
+
+---
+
+# WhatsApp para clínicas: guía completa para gestionar citas y pacientes (2026)
+
+URL: https://iaeva.com/blog/whatsapp-para-clinicas
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- WhatsApp es el canal por el que la mayoría de pacientes de España y Latinoamérica prefiere pedir, cambiar y confirmar citas.
+- La app gratuita de WhatsApp Business sirve para una consulta pequeña que responde a mano; para automatizar citas, recordatorios y varios usuarios hace falta la API (WhatsApp Business Platform).
+- Fuera de la ventana de 24 horas desde el último mensaje del paciente solo se pueden enviar plantillas aprobadas por Meta, que se cobran por mensaje según el país del paciente.
+- Un asistente con IA puede dar citas 24/7, pero debe avisar de que es una IA (artículo 50 del AI Act), no hacer triaje y pasar a una persona lo que no sea administrativo.
+- Los datos de pacientes por WhatsApp exigen base legal, información clara y datos mínimos: nada de historia clínica en el chat.
+
+## Por qué WhatsApp se ha convertido en la recepción de la clínica
+
+En España y en casi toda Latinoamérica, WhatsApp es la aplicación de mensajería que usa la gran mayoría de la población adulta. Para un paciente, escribir «¿tenéis hueco el jueves?» es más cómodo que llamar en horario de oficina, y para la clínica es la forma de atender a quien escribe a las once de la noche sin perder la cita.
+
+El problema es que, si WhatsApp lo lleva una persona desde el móvil de recepción, el canal crece más rápido que el equipo: mensajes sin contestar, citas apuntadas a mano en dos sitios y recordatorios que se envían uno a uno. Esta guía explica cómo ordenar ese canal: qué versión de WhatsApp usar, qué se puede automatizar, cuánto cuesta y qué obligaciones legales hay.
+
+## WhatsApp Business app o API: cuál necesita tu clínica
+
+Meta ofrece dos productos para empresas, y la diferencia importa:
+
+   | WhatsApp Business (app) | WhatsApp Business Platform (API) | 
+
+  
+    Precio | Gratis | Por mensaje de plantilla, según el país del paciente | 
+
+    Quién responde | Una persona, desde el móvil o dispositivos vinculados | Un sistema: chatbot, asistente con IA o bandeja compartida | 
+
+    Automatización | Mensaje de bienvenida, de ausencia y respuestas rápidas | Conversaciones completas, reservas, recordatorios automáticos | 
+
+    Conexión con la agenda | No | Sí, mediante integraciones | 
+
+    Para quién | Una consulta con pocos mensajes al día | Clínicas que quieren automatizar o tienen varios profesionales | 
+
+  
+
+Lo explicamos en detalle en WhatsApp Business app o API: cuál elegir para tu clínica (https://iaeva.com/blog/whatsapp-business-app-o-api-clinica).
+
+## Qué se puede automatizar (y qué no conviene)
+
+Lo que funciona bien por WhatsApp es todo lo administrativo y repetitivo:
+
+  - Dar citas con la disponibilidad real de cada profesional, a cualquier hora.
+
+  - Cambiar y cancelar sin que el paciente tenga que llamar.
+
+  - Recordatorios y confirmación antes de la cita, con respuesta del paciente.
+
+  - Lista de espera: cuando alguien cancela, avisar a quien quería ese hueco. Lo vemos en cómo rellenar los huecos de las cancelaciones (https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos).
+
+  - Preguntas frecuentes: horarios, precios, dirección, qué traer a la primera visita.
+
+Lo que no debe hacer un sistema automático es valorar síntomas, recomendar tratamientos o decidir si algo es urgente. Eso es triaje, y además de un riesgo clínico convierte el sistema en uno de alto riesgo según el AI Act. Lo explicamos en qué puede y qué no puede hacer un chatbot en una clínica (https://iaeva.com/blog/que-puede-hacer-chatbot-clinica).
+
+## La regla de las 24 horas y las plantillas de Meta
+
+Es la regla que más confunde. Cuando un paciente escribe, se abre una ventana de 24 horas en la que la clínica puede contestar con mensajes libres. Pasadas esas 24 horas, la clínica solo puede iniciar la conversación con una plantilla aprobada por Meta.
+
+Las plantillas tienen categoría, y la categoría determina el precio:
+
+  - Utilidad: recordatorios de cita, confirmaciones, cambios. Son las más baratas.
+
+  - Marketing: promociones, campañas de revisión, reactivación de pacientes. Son las más caras y exigen que el paciente haya aceptado recibirlas.
+
+  - Autenticación: códigos de verificación.
+
+Tienes ejemplos listos para usar en plantillas de WhatsApp para recordatorios de citas (https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas).
+
+## Cuánto cuesta WhatsApp para una clínica
+
+Desde julio de 2025 Meta cobra por mensaje de plantilla entregado, con una tarifa que depende del país del número del paciente. Un recordatorio (plantilla de utilidad) cuesta del orden de céntimos de dólar en España y Chile, y fracciones de céntimo en Colombia o México; un mensaje de marketing cuesta varias veces más. A esto se suma lo que cobra la herramienta que uses.
+
+Hacemos las cuentas por país en cuánto cuesta la API de WhatsApp para una clínica (https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica).
+
+## Asistente con IA o chatbot de botones
+
+Un chatbot de botones («pulsa 1 para pedir cita») funciona si el paciente sigue el guion. Un asistente con IA entiende mensajes como «¿me podéis cambiar lo del martes al jueves por la tarde?» o una nota de voz, y responde con la agenda real. La diferencia se nota sobre todo en pacientes mayores y en mensajes fuera de guion.
+
+A cambio, la IA exige más cuidado: tiene que limitarse a los datos que configura la clínica (servicios, precios, horarios), no inventar respuestas y avisar de que no es una persona.
+
+## Normativa: AI Act y protección de datos
+
+Desde el 2 de agosto de 2026, el artículo 50 del Reglamento europeo de Inteligencia Artificial obliga a que quien habla con una IA lo sepa desde el primer contacto. Afecta a cualquier clínica de la Unión Europea que use un asistente de este tipo, aunque no sea de alto riesgo. Lo detallamos en cómo cumplir el AI Act en una clínica (https://iaeva.com/blog/cumplir-ai-act-2026-clinicas).
+
+Además, los datos de pacientes por WhatsApp se rigen por la ley de protección de datos de cada país: RGPD y LOPDGDD en España, la LFPDPPP en México, la Ley 1581 en Colombia, la Ley 25.326 en Argentina, la Ley 19.628 en Chile y la Ley 172-13 en República Dominicana. Lo resumimos en WhatsApp y protección de datos de pacientes (https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos) y, aplicado a IAEVA, en la página de cumplimiento normativo (https://iaeva.com/cumplimiento-normativo).
+
+## Conectar WhatsApp con tu programa de gestión
+
+Si la clínica ya usa un programa de gestión o historia clínica, el asistente de WhatsApp tiene que ver los mismos huecos y escribir las citas en el mismo sitio. Hay tres formas habituales: integración nativa, API y webhooks, o calendario compartido. Lo explicamos en cómo integrar WhatsApp con el software de gestión de la clínica (https://iaeva.com/blog/integrar-whatsapp-software-gestion-clinica).
+
+## Cómo empezar, paso a paso
+
+  - Decide el número. Puede ser el actual de la clínica; si pasa a la API deja de usarse en la app normal.
+
+  - Prepara la información: servicios con duración y precio, horarios por profesional, política de cancelación.
+
+  - Actualiza tu aviso de privacidad para incluir WhatsApp y, si vas a enviar promociones, cómo se recoge el consentimiento.
+
+  - Elige herramienta con criterios claros. Tienes una lista en cómo elegir un chatbot de WhatsApp para tu clínica (https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas).
+
+  - Mide tres cosas desde el primer mes: citas reservadas por WhatsApp, ausencias y conversaciones que acaban en una persona.
+
+IAEVA hace exactamente esto: un asistente de WhatsApp con IA que da citas con tu agenda, envía recordatorios, gestiona la lista de espera y te pasa a ti lo que necesita una persona. Puedes probarlo 7 días gratis (https://app.iaeva.com/signup).
+
+## Preguntas frecuentes
+
+**¿Puedo usar el número de WhatsApp que ya tiene la clínica?**
+Sí. Un número puede pasarse a la API de WhatsApp Business. Mientras esté en la API no se puede usar a la vez en la aplicación normal del móvil, así que las conversaciones se atienden desde la herramienta que elijas.
+
+**¿Es legal enviar recordatorios de cita por WhatsApp?**
+Sí, si el paciente ha facilitado su número para gestionar sus citas y la clínica lo informa en su aviso de privacidad. Los recordatorios son comunicaciones de servicio; las promociones necesitan consentimiento expreso.
+
+**¿Un chatbot de WhatsApp puede sustituir a recepción?**
+No del todo, ni debería. Puede encargarse de lo repetitivo (dar, cambiar y recordar citas) y dejar a recepción lo que necesita criterio: dudas clínicas, quejas, casos especiales y la atención presencial.
+
+**¿Qué pasa si el paciente escribe una urgencia por WhatsApp?**
+Un asistente bien configurado no valora la urgencia: recuerda el número de emergencias del país y pasa la conversación a una persona del equipo de inmediato.
+
+## Fuentes
+
+- Meta: precios de WhatsApp Business Platform: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/
+- Reglamento (UE) 2024/1689 de Inteligencia Artificial, artículo 50: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- AESIA: derechos de la ciudadanía y artículo 50: https://aesia.digital.gob.es/storage/media/derechosciudadania-art50.pdf
+
+
+---
+
+# Colaboración IA + humanos en la clínica: cómo repartir el trabajo sin riesgos
+
+URL: https://iaeva.com/blog/colaboracion-ia-humanos-salud
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-02-05 · Actualizado: 2026-12-13
+
+## En resumen
+
+- En una recepción híbrida, la IA se encarga de lo repetitivo (citas, cambios, recordatorios) y el equipo de lo que necesita criterio o empatía.
+- El traspaso es la pieza clave: la conversación pasa a una persona con todo el contexto y la IA deja de responder mientras atiende alguien.
+- Una bandeja compartida permite ver todas las conversaciones, tomar el control, transferir a un compañero y devolver a la IA.
+- El paciente siempre debe saber que habla con una IA y poder pedir una persona.
+
+## El reparto del trabajo
+
+  La IA | El equipo | 
+
+  
+    Dar, cambiar y cancelar citas | Dudas clínicas y posibles urgencias | 
+
+    Recordatorios y confirmaciones | Quejas y situaciones delicadas | 
+
+    Horarios, precios, dirección | Presupuestos que dependen de una exploración | 
+
+    Avisar a la lista de espera | Pacientes que piden hablar con una persona | 
+
+    Atender fuera de horario | Atención presencial | 
+
+  
+
+No es una cuestión de «IA contra recepcionistas». Es quitarle a recepción las decenas de mensajes iguales del día para que tenga tiempo para lo que solo puede hacer una persona.
+
+## El traspaso: la pieza que lo hace funcionar
+
+Un modelo híbrido falla cuando el paso de la IA a la persona es torpe: el paciente tiene que repetir todo, o la IA sigue contestando mientras la recepcionista escribe. Un buen traspaso tiene cuatro reglas:
+
+  - Disparadores claros: el paciente pide una persona, hay una consulta clínica, una queja, o la IA no sabe responder con los datos de la clínica.
+
+  - Contexto completo: la persona ve toda la conversación y los datos de la cita.
+
+  - La IA se calla mientras atiende una persona.
+
+  - Vuelta a la IA cuando el equipo termina, para que siga con lo rutinario.
+
+## La bandeja compartida
+
+En lugar de un móvil que pasa de mano en mano, todo el equipo ve las conversaciones en una bandeja: quién espera a una persona, quién está atendiendo, qué resolvió la IA. Desde ahí se puede atender, transferir a un compañero y devolver a la IA. Junto a la conversación, la ficha del paciente: visitas, última visita, ausencias y próxima cita.
+
+## Y el AI Act
+
+El AI Act exige supervisión humana formal (artículo 14) a los sistemas de alto riesgo, que en sanidad son por ejemplo los de triaje de urgencias. Un asistente de citas no lo es, pero aplicar el mismo principio, que una persona pueda intervenir siempre, es buena práctica y es lo que espera el paciente. La obligación que sí aplica a cualquier asistente es avisar de que es una IA (artículo 50). Lo explicamos en cómo cumplir el AI Act en una clínica (https://iaeva.com/blog/cumplir-ai-act-2026-clinicas).
+
+## Cómo saber si el reparto funciona
+
+  - Porcentaje de conversaciones resueltas por la IA sin intervención.
+
+  - Tiempo de respuesta cuando la conversación pasa a una persona.
+
+  - Motivos de traspaso: si muchos son por falta de información, completa los datos de la clínica.
+
+## Con IAEVA
+
+IAEVA funciona así: la IA atiende por WhatsApp, y la bandeja compartida permite atender, transferir o devolver a la IA, que no interviene mientras atiende una persona. Más sobre los límites de la IA en qué puede y qué no puede hacer un chatbot en una clínica (https://iaeva.com/blog/que-puede-hacer-chatbot-clinica).
+
+## Preguntas frecuentes
+
+**¿Qué pasa si la IA y la recepcionista contestan a la vez?**
+En un sistema bien diseñado no ocurre: cuando una persona toma la conversación, la IA deja de responder hasta que se la devuelven.
+
+**¿Cuántas conversaciones puede resolver la IA sola?**
+Depende de la clínica y de lo completos que estén sus datos (servicios, precios, horarios). Lo útil es medirlo el primer mes y revisar los motivos de traspaso.
+
+## Fuentes
+
+- Reglamento (UE) 2024/1689 de Inteligencia Artificial (arts. 14 y 50): https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+
+
+---
+
+# IA en atención médica: cumplir el AI Act en clínicas europeas (actualizado tras el Ómnibus Digital)
+
+URL: https://iaeva.com/blog/cumplir-ai-act-2026-clinicas
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-02-01 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Desde el 2 de agosto de 2026, cualquier clínica de la UE que use un chatbot o asistente con IA debe avisar al paciente de que habla con una IA desde el primer contacto (artículo 50).
+- Las obligaciones para sistemas de alto riesgo, como el triaje de urgencias, se aplazaron a diciembre de 2027 con el Ómnibus Digital (Reglamento UE 2026/1744).
+- Un asistente que solo gestiona citas es de riesgo limitado: su obligación principal es la transparencia.
+- Incumplir el artículo 50 puede costar hasta 15 millones de euros o el 3 % de la facturación mundial; en España supervisa la AESIA.
+
+Artículo actualizado el 13 de diciembre de 2026 para reflejar el Ómnibus Digital. Es información general, no asesoramiento jurídico.
+
+## Qué es el AI Act y a quién afecta
+
+El Reglamento (UE) 2024/1689, conocido como AI Act o Reglamento de Inteligencia Artificial (RIA), regula los sistemas de IA según su riesgo. Afecta tanto a quien desarrolla un sistema (proveedor) como a quien lo usa en su actividad profesional (responsable del despliegue). Una clínica que usa un asistente con IA para atender a pacientes es responsable del despliegue.
+
+## Los niveles de riesgo, aplicados a una clínica
+
+  Nivel | Ejemplos en sanidad | Obligaciones | 
+
+  
+    Prohibido | Manipulación subliminal, puntuación social | No se puede usar | 
+
+    Alto riesgo | Triaje de urgencias, priorización de pacientes, IA en productos sanitarios | Gestión de riesgos, documentación, registro, supervisión humana | 
+
+    Riesgo limitado | Asistente que da citas, chatbot de información | Transparencia: avisar de que es una IA | 
+
+    Riesgo mínimo | Filtros de spam, correctores | Ninguna específica | 
+
+  
+
+## La obligación que ya aplica: el artículo 50
+
+Desde el 2 de agosto de 2026, los sistemas de IA que interactúan con personas deben diseñarse para que esas personas sepan que hablan con una IA, salvo que sea evidente. Según la hoja informativa de la AESIA, el aviso debe ser claro, accesible y darse en la primera interacción, y el sistema tiene prohibido fingir que es humano.
+
+Para una clínica, eso significa:
+
+  - El primer mensaje del asistente dice que es una IA.
+
+  - Si el paciente pregunta «¿eres una persona?», la respuesta es clara.
+
+  - Hay una forma sencilla de hablar con una persona.
+
+  - Revisa también los contratos con tu proveedor para saber cómo lo garantiza.
+
+La Comisión Europea aprobó directrices no vinculantes sobre la aplicación del artículo 50 en julio de 2026.
+
+## Qué cambió con el Ómnibus Digital
+
+El Reglamento (UE) 2026/1744, conocido como Ómnibus Digital, entró en vigor el 27 de julio de 2026 y aplazó las obligaciones de los sistemas de alto riesgo: las del anexo III, como el triaje, pasan a aplicarse desde el 2 de diciembre de 2027. No aplazó la transparencia de los chatbots, que se aplica desde agosto de 2026. Hay además un periodo transitorio para el marcado técnico del contenido sintético (artículo 50.2), que afecta a sistemas que generan imágenes, audio o vídeo, no a un asistente de citas.
+
+## Cuándo un sistema de la clínica sería de alto riesgo
+
+El anexo III incluye los sistemas destinados a evaluar y clasificar llamadas de emergencia o a establecer prioridades en la atención sanitaria de urgencia. Un chatbot que decide si un paciente debe ir a urgencias o quién se atiende antes entra ahí. También los sistemas de IA que forman parte de un producto sanitario. Por eso un asistente de citas prudente no hace triaje: deriva a una persona. Lo explicamos en qué puede y qué no puede hacer un chatbot en una clínica (https://iaeva.com/blog/que-puede-hacer-chatbot-clinica).
+
+## Multas
+
+  Infracción | Multa máxima | 
+
+  
+    Prácticas prohibidas | 35 millones de euros o el 7 % de la facturación mundial | 
+
+    Otras obligaciones, incluida la transparencia del artículo 50 | 15 millones de euros o el 3 % de la facturación mundial | 
+
+    Información incorrecta a las autoridades | 7,5 millones de euros o el 1 % de la facturación mundial | 
+
+  
+
+Para pymes se aplica la cuantía menor de cada par. En España, la autoridad de supervisión es la Agencia Española de Supervisión de la Inteligencia Artificial (AESIA).
+
+## Lista de comprobación para la clínica
+
+  - Haz inventario de los sistemas de IA que usas y con quién interactúan.
+
+  - Comprueba que el asistente se presenta como IA en el primer mensaje.
+
+  - Comprueba que no valora síntomas ni prioriza pacientes.
+
+  - Asegura que una persona puede intervenir en cualquier conversación.
+
+  - Revisa la protección de datos: ver WhatsApp y protección de datos de pacientes (https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos).
+
+  - Forma al equipo sobre qué hace y qué no hace la IA.
+
+## Cómo cumple IAEVA
+
+IAEVA es un asistente de riesgo limitado: avisa de que es una IA en el primer mensaje, sin que la clínica pueda desactivarlo; no hace triaje ni diagnostica; y una persona puede tomar el control en cualquier momento. El detalle está en cumplimiento normativo (https://iaeva.com/cumplimiento-normativo).
+
+## Preguntas frecuentes
+
+**¿Desde cuándo tiene que decir un chatbot que es una IA?**
+En la Unión Europea, desde el 2 de agosto de 2026, por el artículo 50 del Reglamento de Inteligencia Artificial. El Ómnibus Digital no aplazó esta obligación.
+
+**¿Un chatbot de citas es de alto riesgo?**
+No, si solo gestiona citas e información administrativa. Sería de alto riesgo si hiciera triaje o priorizara pacientes en urgencias, o si formara parte de un producto sanitario.
+
+**¿Quién sanciona en España?**
+La Agencia Española de Supervisión de la Inteligencia Artificial (AESIA) es la autoridad de supervisión del AI Act en España.
+
+## Fuentes
+
+- Reglamento (UE) 2024/1689 de Inteligencia Artificial: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- AESIA: normas de transparencia, datos clave: https://aesia.digital.gob.es/storage/media/normas-de-transparencia-datos-clave.pdf
+- Comisión Europea: directrices de transparencia sobre contenido generado por IA: https://digital-strategy.ec.europa.eu/policies/guidelines-transparency-ai-generated-content
+- Guía práctica del artículo 50 (artificialintelligenceact.eu): https://artificialintelligenceact.eu/es/transparency-rules-article-50/
+
+
+---
+
+# Las 5 herramientas de IA que toda clínica dental necesita en 2026
+
+URL: https://iaeva.com/blog/5-herramientas-ia-clinica-dental-2026
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-01-20 · Actualizado: 2026-12-13
+
+## En resumen
+
+- La IA en odontología tiene dos frentes: la gestión (citas, recordatorios, agenda) y el apoyo clínico (radiografías, documentación).
+- Las herramientas de gestión son las más fáciles de implantar y las que antes se notan en la agenda.
+- Las de apoyo diagnóstico son productos sanitarios: deben tener marcado CE (en la UE) o el registro sanitario del país, y la decisión siempre es del odontólogo.
+- Empieza por un problema medible: huecos vacíos, mensajes sin contestar o tiempo de documentación.
+
+## 1. Asistente de citas por WhatsApp
+
+Da, cambia y cancela citas por WhatsApp a cualquier hora, con la agenda de cada profesional, y pasa a recepción las dudas clínicas y las urgencias. Es la herramienta con efecto más inmediato: recupera las primeras visitas que llegan fuera de horario. Cómo implantarlo: chatbot de WhatsApp para clínicas dentales (https://iaeva.com/blog/chatbot-whatsapp-clinica-dental).
+
+## 2. Recordatorios con confirmación y lista de espera
+
+Los recordatorios son la medida con más evidencia para reducir ausencias: una revisión de 29 estudios encontró una reducción relativa media del 34 %. Si el recordatorio pide confirmación y la cancelación se ofrece a la lista de espera, el sillón no se queda vacío. Ver cómo rellenar los huecos (https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos).
+
+## 3. Apoyo en la lectura de radiografías
+
+Existen sistemas de IA que señalan posibles caries, pérdida ósea o lesiones periapicales en radiografías para que el odontólogo las revise. Son productos sanitarios: en la UE deben tener marcado CE según el Reglamento (UE) 2017/745, y en Latinoamérica el registro de la autoridad sanitaria de cada país. Son una ayuda: el diagnóstico es del profesional.
+
+## 4. Transcripción y documentación clínica
+
+Herramientas que transcriben lo que dicta el profesional y lo ordenan en la ficha. Ahorran tiempo de escritura, pero tratan datos de salud: revisa dónde se procesan, el contrato de encargo y que el profesional revise siempre el texto antes de guardarlo.
+
+## 5. Análisis de la agenda
+
+Ver qué franjas se llenan, qué servicios tienen más ausencias y qué profesionales tienen huecos ayuda a reorganizar horarios. No hace falta una herramienta compleja: muchos programas de gestión y asistentes de citas ofrecen estos datos.
+
+## Por dónde empezar
+
+  - Elige el problema que más te cuesta: huecos vacíos, mensajes sin contestar o tiempo de documentación.
+
+  - Mide la situación actual durante un mes.
+
+  - Implanta una sola herramienta y compara.
+
+Si el problema es la agenda, IAEVA cubre las dos primeras herramientas: asistente de WhatsApp, recordatorios y lista de espera. Más en asistente para clínicas dentales (https://iaeva.com/dental-clinic-assistant).
+
+## Preguntas frecuentes
+
+**¿La IA puede diagnosticar caries?**
+Hay sistemas que ayudan a detectar posibles caries en radiografías, pero son productos sanitarios de apoyo: el diagnóstico corresponde siempre al odontólogo.
+
+**¿Qué herramienta de IA tiene más impacto en la agenda de una clínica dental?**
+Los recordatorios con confirmación combinados con la lista de espera, porque reducen ausencias y ocupan los huecos de las cancelaciones.
+
+## Fuentes
+
+- Hasvold PE, Wootton R. Use of telephone and SMS reminders to improve attendance at hospital appointments: a systematic review. J Telemed Telecare. 2011: https://doi.org/10.1258/jtt.2011.110707
+- Reglamento (UE) 2017/745 sobre productos sanitarios: https://eur-lex.europa.eu/eli/reg/2017/745/oj
+
+
+---
+
+# IA y equipo humano: el modelo híbrido para la recepción de la clínica en 2026
+
+URL: https://iaeva.com/blog/ia-vs-call-center-costes-2026
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-01-15 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Hay tres formas de cubrir la recepción a distancia: más personal propio, un call center externo o un asistente con IA.
+- El personal propio conoce la clínica pero tiene horario; el call center amplía horario pero no conoce a tus pacientes y cobra por minuto o llamada; la IA atiende 24/7 a coste fijo pero solo lo administrativo.
+- El modelo híbrido combina lo mejor: la IA resuelve citas y recordatorios y el equipo propio se queda con lo que necesita una persona.
+- Compara con tus propios números: volumen de contactos, horario que quieres cubrir y coste por hora de recepción.
+
+## Las tres opciones
+
+   | Personal propio | Call center externo | Asistente con IA | 
+
+  
+    Horario | El del contrato | Ampliado, según lo que pagues | 24/7 | 
+
+    Conoce la clínica | Sí | Poco | Lo que configures (servicios, precios, agenda) | 
+
+    Coste | Fijo, por persona | Variable, por minuto o por llamada | Cuota fija mensual | 
+
+    Picos de demanda | Se satura | Depende del contrato | Atiende en paralelo | 
+
+    Criterio y empatía | Sí | Variable | No para casos complejos: deriva | 
+
+  
+
+## Cómo hacer las cuentas
+
+No te fíes de comparativas con cifras genéricas: los sueldos, las tarifas y el volumen cambian mucho entre países y clínicas. Haz estas tres cuentas con tus datos:
+
+  - Coste por contacto atendido hoy = coste mensual de recepción dedicada a teléfono y mensajes ÷ contactos atendidos al mes.
+
+  - Contactos perdidos = llamadas no contestadas + mensajes respondidos tarde o fuera de horario.
+
+  - Parte automatizable = porcentaje de contactos que son pedir, cambiar o confirmar cita, o preguntar horarios y precios.
+
+Si la parte automatizable es alta (suele serlo), la IA libera horas de recepción y recupera los contactos fuera de horario. Si la mayoría de contactos son clínicos o complejos, el ahorro será menor.
+
+## Por qué el modelo híbrido
+
+El call center amplía horario, pero no conoce a tus pacientes ni tu agenda y cobra más cuanto más se usa. La IA conoce tu agenda y no tiene horario, pero no debe tratar asuntos clínicos ni delicados. Tu equipo tiene criterio, pero no puede estar en todas partes. El modelo híbrido asigna cada cosa a quien la hace mejor:
+
+  - IA: citas, cambios, recordatorios, lista de espera, preguntas frecuentes, a cualquier hora.
+
+  - Equipo propio: dudas clínicas, urgencias, quejas, presupuestos, atención presencial.
+
+Cómo se reparte el trabajo en la práctica: colaboración IA + humanos en la clínica (https://iaeva.com/blog/colaboracion-ia-humanos-salud).
+
+## Con IAEVA
+
+IAEVA cuesta de 39 a 149 USD al mes según el tamaño de la clínica, sin permanencia, y se puede probar 7 días gratis (https://app.iaeva.com/signup). Para estimar el retorno con tus números, usa la calculadora de ROI (https://iaeva.com/calculadora-roi).
+
+## Preguntas frecuentes
+
+**¿Un asistente con IA sustituye a un call center?**
+Para lo administrativo (citas, cambios, recordatorios, información) puede hacerlo a coste fijo y 24/7. Para urgencias y asuntos que requieren criterio, el asistente debe derivar a una persona del equipo.
+
+**¿Qué parte de los contactos de una clínica se puede automatizar?**
+Depende de la clínica. Revisa una semana de llamadas y mensajes y cuenta cuántos son pedir, cambiar o confirmar citas o preguntar horarios y precios: esa es la parte automatizable.
+
+
+---
+
+# Por qué tu clínica pierde pacientes en el teléfono (y cómo arreglarlo en 2026)
+
+URL: https://iaeva.com/blog/clinica-pierde-dinero-telefono-2026
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-01-12 · Actualizado: 2026-12-13
+
+## En resumen
+
+- El teléfono solo funciona cuando alguien puede cogerlo: fuera de horario, en la hora punta o mientras recepción atiende a alguien en el mostrador, se pierden llamadas.
+- Un paciente nuevo que no consigue cita suele probar en otra clínica; el coste no se ve, pero existe.
+- Pasar la petición de citas a WhatsApp permite atender a todos a la vez y a cualquier hora, con un asistente que da la cita y una persona para lo demás.
+- Mide tus llamadas perdidas antes de decidir: la mayoría de centralitas y operadores lo registran.
+
+## El problema no es la recepcionista, es el canal
+
+Una persona solo puede atender una llamada a la vez. Si está con un paciente en el mostrador, con otra llamada o fuera de horario, la llamada siguiente se pierde. Y las llamadas no llegan repartidas: se concentran a primera hora y después de comer, justo cuando recepción está más ocupada.
+
+## Cuánto se pierde
+
+No hay una cifra universal y desconfía de quien te la dé: depende de tu volumen, tu horario y tu equipo. Lo que sí puedes hacer es medirlo. La mayoría de centralitas y operadores registran las llamadas no contestadas. Con ese dato:
+
+Pacientes perdidos al mes ≈ llamadas perdidas × porcentaje de llamadas que eran para pedir cita × porcentaje que no vuelve a llamar
+
+Multiplicado por el valor de un paciente nuevo (no solo la primera cita, sino las siguientes), sale lo que cuesta el canal. Para el otro gran agujero, las ausencias, mira cómo calcular su coste (https://iaeva.com/blog/coste-ausencias-pacientes-calculo).
+
+## Por qué WhatsApp lo resuelve mejor que más teléfono
+
+  - Es asíncrono. El paciente escribe cuando le viene bien y nadie tiene que estar libre en ese segundo.
+
+  - Escala. Un asistente puede atender muchas conversaciones a la vez, también de noche.
+
+  - Queda por escrito. Día, hora y dirección quedan en el chat del paciente.
+
+  - Es el canal que ya usan tus pacientes en España y Latinoamérica.
+
+## Sin perder el trato humano
+
+El miedo habitual es que el paciente sienta que habla con una máquina. Dos reglas lo evitan: que el asistente diga desde el principio que es una IA y ofrezca hablar con una persona, y que el traspaso a recepción sea inmediato cuando hace falta. Así funciona el modelo híbrido IA + equipo (https://iaeva.com/blog/colaboracion-ia-humanos-salud).
+
+## Cómo hacer la transición
+
+  - Pon tu número de WhatsApp en la web, Google Business Profile y redes, junto o en lugar del teléfono para citas.
+
+  - Añade un mensaje en el contestador: «para pedir o cambiar cita, escríbenos por WhatsApp al…».
+
+  - Configura el asistente con tus servicios, horarios y profesionales.
+
+  - Mantén el teléfono para urgencias y para quien lo prefiera.
+
+IAEVA es un asistente de WhatsApp para clínicas que da citas con tu agenda a cualquier hora. Más en recepcionista virtual para clínicas (https://iaeva.com/recepcionista-virtual-medica).
+
+## Preguntas frecuentes
+
+**¿Los pacientes mayores usarán WhatsApp para pedir cita?**
+Muchos ya lo usan a diario. Un asistente que entiende mensajes escritos con naturalidad y notas de voz lo pone más fácil. Y el teléfono puede seguir disponible para quien lo prefiera.
+
+**¿Tengo que quitar el teléfono?**
+No. Lo práctico es dirigir las peticiones de cita a WhatsApp y mantener el teléfono para urgencias y casos que lo necesiten.
+
+## Fuentes
+
+- WhatsApp Business: diferencias entre WhatsApp y WhatsApp Business: https://business.whatsapp.com/whatsapp-vs-whatsapp-business
+
+
+---
+
+# Guía 2026: cómo reducir el 'no-show' en tu clínica
+
+URL: https://iaeva.com/blog/guia-2026-reducir-no-show
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-01-10 · Actualizado: 2026-12-13
+
+## En resumen
+
+- El no-show es el paciente que no viene y no avisa; la tasa media mundial ronda el 23 % según una revisión de 105 estudios.
+- La medida con más evidencia son los recordatorios: reducen las ausencias en torno a un tercio de media.
+- El recordatorio debe pedir confirmación, para que quien no puede venir avise y el hueco se ofrezca a la lista de espera.
+- Los mayores factores de riesgo son la demora entre la reserva y la cita y haber faltado antes: actúa sobre ellos.
+
+## Qué es el no-show y cuánto hay
+
+Hablamos de no-show cuando el paciente no acude a la cita y no avisa. Es distinto de la cancelación: una cancelación con antelación deja un hueco que se puede ocupar; un no-show, no.
+
+La revisión sistemática de Dantas y colaboradores (2018), con 105 estudios, sitúa la tasa media en torno al 23 %, y encontró que los factores más asociados son la demora entre la reserva y la cita y el historial de ausencias previas del paciente. Son dos pistas directas sobre dónde actuar.
+
+## 10 medidas, de más a menos impacto
+
+### 1. Recordatorios automáticos
+
+Es la medida con más evidencia. La revisión de Hasvold y Wootton (2011), con 29 estudios, encontró una reducción relativa media del 34 % de las ausencias, y no vio diferencia entre recordar el día antes o la semana antes. La revisión Cochrane de 2013 halló que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. Por WhatsApp, además, el paciente responde en el mismo hilo.
+
+### 2. Pedir confirmación, no solo informar
+
+Un recordatorio que pide «responde SÍ o CAMBIAR» convierte una ausencia probable en una cancelación avisada. Y una cancelación avisada se puede recuperar.
+
+### 3. Lista de espera conectada
+
+Cuando alguien cancela, el hueco se ofrece a quien estaba esperando. Lo explicamos en cómo rellenar los huecos de las cancelaciones (https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos).
+
+### 4. Facilitar el cambio de cita
+
+Muchos pacientes faltan porque cambiar la cita les obliga a llamar en horario de oficina. Si pueden cambiarla por WhatsApp a cualquier hora, avisan en vez de faltar.
+
+### 5. Reducir la demora
+
+Cuanto más lejos está la cita, más probable es la ausencia. Ofrece primero los huecos más cercanos y usa la lista de espera para adelantar citas.
+
+### 6. Atención especial a quien ya faltó
+
+El historial de ausencias es de los mejores predictores. A esos pacientes, un segundo recordatorio más cerca de la cita o una llamada de recepción.
+
+### 7. Política de cancelación clara
+
+Explica con cuánta antelación hay que avisar y por qué (otro paciente puede usar el hueco). Que esté en la confirmación de la cita.
+
+### 8. Buen primer contacto
+
+La primera visita es la que más se pierde. Confirma la cita, envía la dirección y qué traer, y deja claro cómo cambiarla.
+
+### 9. Tratamientos con la siguiente cita reservada
+
+En tratamientos por sesiones, reserva la siguiente antes de que el paciente se vaya o recuérdasela poco después.
+
+### 10. Medir cada mes
+
+Tasa de ausencias, cancelaciones avisadas y huecos recuperados. Sin medir no sabrás qué funciona. Para traducirlo a dinero: cómo calcular el coste de las ausencias (https://iaeva.com/blog/coste-ausencias-pacientes-calculo).
+
+## Expectativas realistas
+
+Desconfía de quien promete eliminar las ausencias o reducirlas un 70 %. La evidencia publicada apunta a mejoras de en torno a un tercio con recordatorios; el resto se gana con lista de espera, menos demora y facilidad para cambiar. Combinadas, las medidas suman.
+
+## Automatizarlo por WhatsApp
+
+IAEVA envía los recordatorios, recoge la confirmación, deja cambiar o cancelar por WhatsApp a cualquier hora y avisa a la lista de espera cuando se libera un hueco. Más en reducción del absentismo (https://iaeva.com/reduccion-absentismo).
+
+## Preguntas frecuentes
+
+**¿Cuál es la forma más eficaz de reducir el no-show?**
+Los recordatorios con confirmación, según la evidencia disponible. La revisión de Hasvold y Wootton (2011) encontró una reducción relativa media del 34 % de las ausencias con recordatorios.
+
+**¿Conviene cobrar por no venir?**
+Puede disuadir, pero genera fricción y no siempre es aplicable. Suele funcionar mejor facilitar la cancelación con aviso y aplicar una política clara solo a quien falta de forma repetida.
+
+## Fuentes
+
+- Dantas LF et al. No-shows in appointment scheduling: a systematic literature review. Health Policy. 2018: https://doi.org/10.1016/j.healthpol.2018.02.002
+- Hasvold PE, Wootton R. Use of telephone and SMS reminders to improve attendance at hospital appointments: a systematic review. J Telemed Telecare. 2011: https://doi.org/10.1258/jtt.2011.110707
+- Gurol-Urganci I et al. Mobile phone messaging reminders for attendance at healthcare appointments. Cochrane Database Syst Rev. 2013: https://doi.org/10.1002/14651858.CD007458.pub3
+
+
+---
+
+# Caso práctico: optimización de la agenda médica con inteligencia artificial
+
+URL: https://iaeva.com/blog/caso-practico-optimizacion-agenda-medica-ia
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2025-05-17 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Optimizar la agenda empieza por medir: ausencias, huecos sin ocupar, demora hasta la primera cita y contactos sin respuesta.
+- La IA actúa en tres puntos: atender peticiones a cualquier hora, recordar y confirmar citas, y ocupar las cancelaciones con la lista de espera.
+- La configuración (servicios, duraciones, profesionales y reglas de derivación) es lo que más influye en el resultado.
+- Este caso es un ejemplo ilustrativo de un centro tipo, no los datos de un cliente concreto.
+
+Ejemplo ilustrativo: el centro y sus cifras son un modelo para explicar el proceso, no un cliente real.
+
+## El punto de partida
+
+Un centro médico con cuatro profesionales (medicina general, dermatología, fisioterapia y psicología), una persona en recepción y una agenda en un programa de gestión. Las citas entran por teléfono y por WhatsApp, que se atiende desde el móvil de recepción.
+
+Antes de cambiar nada, el centro mide un mes:
+
+  - Ausencias sin aviso por profesional.
+
+  - Cancelaciones avisadas y cuántos de esos huecos se ocuparon.
+
+  - Demora media hasta la primera cita disponible.
+
+  - Mensajes y llamadas que llegan fuera de horario o se quedan sin respuesta.
+
+## Lo que suele aparecer
+
+  - Las ausencias se concentran en primeras visitas y en citas reservadas con mucha antelación, como describe la literatura (Dantas et al., 2018).
+
+  - Las cancelaciones avisadas casi nunca se recuperan: nadie tiene tiempo de llamar a la lista de espera.
+
+  - Una parte de los WhatsApp llega por la noche y se contesta al día siguiente.
+
+  - Recepción dedica una parte importante del día a confirmar citas por teléfono.
+
+## La configuración
+
+  - Servicios con duración y precio orientativo, y qué profesional hace cada uno.
+
+  - Horarios por profesional, incluidos los días de consulta de cada especialidad.
+
+  - Integración con el programa de gestión para que haya una sola agenda. Ver cómo integrar WhatsApp con el software de gestión (https://iaeva.com/blog/integrar-whatsapp-software-gestion-clinica).
+
+  - Reglas de derivación: cualquier consulta clínica, queja o petición de hablar con una persona pasa a recepción.
+
+  - Recordatorios con confirmación y lista de espera activa.
+
+## Las primeras semanas
+
+  - Semana 1: el asistente atiende WhatsApp; recepción revisa cada día las conversaciones y completa la información que faltaba (aparcamiento, preparación de pruebas, formas de pago).
+
+  - Semanas 2 y 3: se activan los recordatorios y se anuncia el WhatsApp en la web y en el contestador.
+
+  - Semana 4: primera comparación con el mes de partida.
+
+## Qué medir y qué esperar
+
+La referencia más sólida es la evidencia sobre recordatorios: una reducción relativa media de las ausencias del 34 % en la revisión de Hasvold y Wootton (2011). A eso se suman los huecos de cancelaciones que la lista de espera consigue ocupar y las citas que entran fuera de horario. Lo honesto es medir los tres por separado:
+
+  - Tasa de ausencias frente al mes de partida.
+
+  - Huecos de cancelación ocupados.
+
+  - Citas reservadas fuera del horario de recepción.
+
+Para pasarlo a dinero: cómo calcular el coste de las ausencias (https://iaeva.com/blog/coste-ausencias-pacientes-calculo) y la calculadora de ROI (https://iaeva.com/calculadora-roi).
+
+## Lecciones
+
+  - La calidad de la configuración pesa más que la tecnología.
+
+  - Revisar los motivos de traspaso a recepción el primer mes mejora mucho las respuestas.
+
+  - Una sola agenda es imprescindible.
+
+Si quieres hacer este proceso en tu centro, IAEVA se puede probar 7 días gratis (https://app.iaeva.com/signup).
+
+## Preguntas frecuentes
+
+**¿Cuánto tarda en notarse el efecto en la agenda?**
+Las citas fuera de horario se notan desde la primera semana. El efecto sobre las ausencias conviene medirlo con al menos uno o dos meses de datos.
+
+**¿Hace falta cambiar de programa de gestión?**
+No. El asistente se conecta con el programa existente mediante API, webhooks o calendario.
+
+## Fuentes
+
+- Dantas LF et al. No-shows in appointment scheduling: a systematic literature review. Health Policy. 2018: https://doi.org/10.1016/j.healthpol.2018.02.002
+- Hasvold PE, Wootton R. Use of telephone and SMS reminders to improve attendance at hospital appointments: a systematic review. J Telemed Telecare. 2011: https://doi.org/10.1258/jtt.2011.110707
+
+
+---
+
+# 10 ventajas de implementar un asistente virtual con IA en la gestión de citas
+
+URL: https://iaeva.com/blog/ventajas-asistente-virtual-ia-gestion-citas
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2025-05-15 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Un asistente virtual con IA atiende a los pacientes por WhatsApp a cualquier hora y da citas con la agenda real.
+- Sus ventajas principales: no se pierden citas fuera de horario, menos ausencias gracias a los recordatorios y huecos ocupados con la lista de espera.
+- Libera a recepción de lo repetitivo para que se ocupe de lo que necesita a una persona.
+- Tiene límites: no debe tratar asuntos clínicos y debe decir siempre que es una IA.
+
+## Las 10 ventajas
+
+### 1. Atención a cualquier hora
+
+Muchos pacientes piden cita por la noche o el fin de semana. El asistente responde en el momento y la cita queda reservada, en lugar de esperar al día siguiente.
+
+### 2. Ningún paciente esperando
+
+Atiende muchas conversaciones a la vez. En hora punta, nadie se queda sin respuesta porque recepción está ocupada.
+
+### 3. Menos ausencias
+
+Los recordatorios son la medida con más evidencia: una revisión de 29 estudios encontró una reducción relativa media de las ausencias del 34 % (Hasvold y Wootton, 2011). Ver lo que dice la evidencia (https://iaeva.com/blog/automatizacion-reduce-ausencias-clinicas).
+
+### 4. Huecos de cancelación ocupados
+
+Cuando alguien cancela, el asistente avisa a la lista de espera y reserva al primero que confirma. Ver cómo funciona (https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos).
+
+### 5. Cambiar una cita sin llamar
+
+Si el paciente puede cambiar su cita por WhatsApp, avisa en lugar de faltar.
+
+### 6. Recepción libre para lo importante
+
+Lo repetitivo (pedir, cambiar, confirmar, preguntar horarios) lo hace el asistente. Recepción se queda con la atención presencial, las dudas complejas y los pacientes que necesitan a una persona.
+
+### 7. Una sola agenda
+
+Las citas se escriben directamente en la agenda, o en el programa de gestión mediante integración, sin copiarlas a mano. Ver integrar WhatsApp con tu software (https://iaeva.com/blog/integrar-whatsapp-software-gestion-clinica).
+
+### 8. Respuestas coherentes
+
+Precios, horarios e instrucciones salen siempre de la misma información configurada por la clínica.
+
+### 9. Notas de voz y lenguaje natural
+
+Un asistente con IA entiende «¿me podéis pasar lo del martes al jueves por la tarde?» o una nota de voz, algo que un menú de botones no resuelve.
+
+### 10. Datos para decidir
+
+Cuántas citas entran por WhatsApp, a qué horas, cuántas ausencias y cuántos traspasos a una persona: información para ajustar horarios y equipo.
+
+## Los límites que conviene conocer
+
+  - No es un profesional sanitario. No debe valorar síntomas, recomendar tratamientos ni decidir urgencias. Ver qué puede y qué no puede hacer (https://iaeva.com/blog/que-puede-hacer-chatbot-clinica).
+
+  - Debe decir que es una IA. Obligatorio en la UE desde el 2 de agosto de 2026 (artículo 50 del AI Act).
+
+  - Depende de la configuración. Si faltan datos de la clínica, deriva más a recepción.
+
+## IAEVA
+
+IAEVA es un asistente virtual con IA para el WhatsApp de clínicas: da citas, envía recordatorios, gestiona la lista de espera y pasa a tu equipo lo que necesita una persona. Disponible en España, México, Colombia, Argentina, Chile y República Dominicana. Pruébalo 7 días gratis (https://app.iaeva.com/signup).
+
+## Preguntas frecuentes
+
+**¿Qué diferencia hay entre un asistente virtual con IA y un chatbot?**
+Un chatbot clásico sigue un menú de opciones. Un asistente con IA entiende mensajes escritos con naturalidad y notas de voz, y responde con la información y la agenda de la clínica.
+
+**¿Los pacientes aceptan hablar con un asistente virtual?**
+La mayoría solo quiere resolver su cita rápido. Lo importante es que sepan desde el principio que es una IA y que puedan pedir una persona en cualquier momento.
+
+## Fuentes
+
+- Hasvold PE, Wootton R. Use of telephone and SMS reminders to improve attendance at hospital appointments: a systematic review. J Telemed Telecare. 2011: https://doi.org/10.1258/jtt.2011.110707
+- Reglamento (UE) 2024/1689 de Inteligencia Artificial: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+
+
+---
+
+# Cómo la automatización reduce las ausencias en clínicas: lo que dice la evidencia
+
+URL: https://iaeva.com/blog/automatizacion-reduce-ausencias-clinicas
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2025-05-13 · Actualizado: 2026-12-13
+
+## En resumen
+
+- Los recordatorios reducen las ausencias de forma consistente: un 34 % de media relativa en una revisión de 29 estudios.
+- Los recordatorios automáticos funcionan algo menos que una llamada personal (29 % frente a 39 %), pero cuestan mucho menos y escalan.
+- Enviar el recordatorio el día antes o la semana antes no cambió el resultado en esa revisión.
+- La automatización rinde más cuando el paciente puede responder: confirmar, cambiar o cancelar en el mismo mensaje.
+
+## El problema que se intenta resolver
+
+Una ausencia sin aviso deja un hueco que nadie ocupa: tiempo de un profesional pagado y sin actividad, y otro paciente que esperó más de lo necesario. Una revisión sistemática de 105 estudios (Dantas et al., 2018) estima la tasa media mundial en torno al 23 %. El olvido es una de las causas más citadas, y es la que mejor se combate con recordatorios.
+
+## Qué dice la evidencia
+
+### Hasvold y Wootton (2011): 29 estudios
+
+Revisaron estudios de recordatorios por teléfono, SMS y llamadas automáticas en citas hospitalarias. Casi todos encontraron beneficio. La reducción relativa media de las ausencias fue del 34 %. Los recordatorios automáticos redujeron un 29 % y las llamadas personales un 39 %. Recordar el día antes o la semana antes no marcó diferencia, y el coste medio por recordatorio fue de 0,41 €.
+
+### Revisión Cochrane (2013): mensajes al móvil
+
+Ocho ensayos controlados con 6.615 participantes. Con evidencia de calidad moderada, los recordatorios por mensaje de texto aumentaron la asistencia frente a no recordar (riesgo relativo 1,14): del 67,8 % al 78,6 %. Tuvieron un efecto similar a las llamadas y costaron entre un 55 % y un 65 % menos por asistente.
+
+### Qué no dice la evidencia
+
+No hay revisiones sistemáticas específicas de WhatsApp comparables a las de SMS. Es razonable esperar un efecto al menos similar, porque es un mensaje al móvil y además permite responder en el mismo hilo, pero conviene no prometer cifras que no están medidas.
+
+## Automático frente a manual
+
+La llamada personal funciona algo mejor, pero no escala: 30 llamadas al día son horas de recepción. La automatización consigue la mayor parte del efecto a una fracción del coste y libera a recepción para lo que sí requiere una persona, como llamar a los pacientes que ya faltaron antes.
+
+## Cómo aplicarlo bien
+
+  - Pide respuesta. Confirmar, cambiar o cancelar, en el mismo mensaje.
+
+  - Conecta la cancelación con la lista de espera, para que el hueco se ocupe. Ver cómo rellenar los huecos (https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos).
+
+  - Datos mínimos en el mensaje: clínica, profesional, día y hora. Ver plantillas de recordatorio (https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas).
+
+  - Mide antes y después durante al menos tres meses.
+
+## Con IAEVA
+
+IAEVA envía recordatorios por WhatsApp con confirmación, permite cambiar o cancelar respondiendo al mensaje y avisa a la lista de espera. Para las demás medidas que reducen el no-show, lee la guía 2026 para reducir el no-show (https://iaeva.com/blog/guia-2026-reducir-no-show).
+
+## Preguntas frecuentes
+
+**¿Cuánto reducen las ausencias los recordatorios automáticos?**
+En la revisión de Hasvold y Wootton (2011), los recordatorios automáticos redujeron las ausencias un 29 % de media relativa y las llamadas personales un 39 %. La media de todos los recordatorios fue del 34 %.
+
+**¿Es mejor recordar el día antes o la semana antes?**
+Esa misma revisión no encontró diferencias. Lo práctico es recordar con tiempo suficiente para que, si el paciente cancela, el hueco se pueda ofrecer a otra persona.
+
+## Fuentes
+
+- Hasvold PE, Wootton R. Use of telephone and SMS reminders to improve attendance at hospital appointments: a systematic review. J Telemed Telecare. 2011: https://doi.org/10.1258/jtt.2011.110707
+- Gurol-Urganci I et al. Mobile phone messaging reminders for attendance at healthcare appointments. Cochrane Database Syst Rev. 2013: https://doi.org/10.1002/14651858.CD007458.pub3
+- Dantas LF et al. No-shows in appointment scheduling: a systematic literature review. Health Policy. 2018: https://doi.org/10.1016/j.healthpol.2018.02.002
