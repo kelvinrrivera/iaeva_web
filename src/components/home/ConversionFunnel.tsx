@@ -32,8 +32,8 @@ const ConversionFunnel = () => {
               Descubre cómo nuestro asistente virtual IA revoluciona la atención médica y mejora la experiencia del paciente.
             </p>
             <CTAButton
-              text="Ver demostraciones"
-              path="/demostraciones"
+              text="Ver casos de uso"
+              path="/casos-de-uso"
               variant="secondary"
               icon={false}
               className="text-sm px-4 py-2"

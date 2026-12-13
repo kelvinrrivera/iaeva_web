@@ -28,10 +28,10 @@ const BlogCTA = ({ category }: BlogCTAProps) => {
                 };
             case 'Legal':
                 return {
-                    title: 'Cumplimiento AI Act Asegurado',
-                    description: 'Nuestra tecnología cumple con todas las normativas europeas. Agenda una demo para ver la seguridad en acción.',
-                    link: '/contacto',
-                    label: 'Solicitar Demo Segura',
+                    title: 'Preparado para el AI Act',
+                    description: 'Aviso de IA en cada conversación, sin triaje ni diagnóstico y datos en la UE. Mira cómo cumple IAEVA en cada país.',
+                    link: '/cumplimiento-normativo',
+                    label: 'Ver cumplimiento normativo',
                     icon: <MessageSquare className="w-6 h-6" />
                 }
             case 'Fisioterapia': // Assuming this might exist or be mapped

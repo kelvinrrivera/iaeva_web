@@ -224,7 +224,7 @@ export const automatizacionHTMLPart3 = `
     
     <p class="cta-box">¿Estás listo para transformar la gestión de citas en tu centro médico? Solicita una demostración gratuita de IAEVA y descubre cómo nuestra solución de automatización inteligente puede ayudarte a reducir ausencias y optimizar recursos.</p>
     
-    <a href="/contacto" class="button button-primary">SOLICITAR DEMO</a>
+    <a href="https://app.iaeva.com/signup" class="button button-primary">Probar 7 días gratis</a>
   </section>
 `;
 

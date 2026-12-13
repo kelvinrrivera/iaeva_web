@@ -423,7 +423,7 @@ export const agendaMedicaHTML = {
         
         <div class="cta-section">
           <p>¿Te gustaría conocer cómo IAEVA puede ayudarte a optimizar la gestión de agendas en tu centro médico? Solicita una demostración personalizada y descubre el potencial de la IA aplicada a tu contexto específico.</p>
-          <a href="/contacto" class="cta-button">Solicitar demostración ➝</a>
+          <a href="https://app.iaeva.com/signup" class="cta-button">Probar 7 días gratis ➝</a>
         </div>
       </section>
     </div>

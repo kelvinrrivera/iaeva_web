@@ -222,7 +222,7 @@ export const asistenteVirtualEsPart2 = `
       
       <div class="cta-section">
         <p>¿Estás listo para dar el salto a la gestión inteligente de citas? Solicita una demo personalizada de IAEVA y descubre cómo transformar la eficiencia y rentabilidad de tu centro sanitario.</p>
-        <a href="/contacto" class="cta-button">Solicitar demostración ➝</a>
+        <a href="https://app.iaeva.com/signup" class="cta-button">Probar 7 días gratis ➝</a>
       </div>
     </section>
 `;

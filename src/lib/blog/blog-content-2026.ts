@@ -93,8 +93,8 @@ export const guiaNoShowHTML = {
                 <p>Solicitar un pequeño depósito reduce un <strong>25%</strong> las faltas en clínicas dentales y estéticas.</p>
             </div>
             <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
-                <h4 class="font-bold text-primary mb-2">4. Confirmación por voz (IA)</h4>
-                <p>Asistentes virtuales como <a href="/recepcionista-virtual" class="text-blue-600 hover:underline">IAEVA</a> llaman automáticamente para reconfirmar, liberando huecos al instante si el paciente cancela.</p>
+                <h4 class="font-bold text-primary mb-2">4. Confirmación por WhatsApp (IA)</h4>
+                <p>Asistentes virtuales como <a href="/recepcionista-virtual-medica" class="text-blue-600 hover:underline">IAEVA</a> escriben por WhatsApp para reconfirmar, liberando huecos al instante si el paciente cancela.</p>
             </div>
         </div>
       </section>
@@ -439,13 +439,13 @@ export const aiActComplianceHTML = {
 
       <section id="ai-act-overview">
         <h2>AI Act y sanidad: ¿qué cambia en 2026?</h2>
-        <p>A partir de agosto de 2026, el <strong>Reglamento UE 2024/1689 (AI Act)</strong> clasifica la IA médica como <em>high-risk</em> si se utiliza para:</p>
+        <p>El <strong>Reglamento UE 2024/1689 (AI Act)</strong> distingue dos situaciones. Desde el 2 de agosto de 2026 se aplica a todos los asistentes conversacionales la <strong>obligación de transparencia del artículo 50</strong>: el paciente tiene que saber que habla con una IA. Y clasifica la IA médica como <em>high-risk</em> si se utiliza para lo siguiente (obligaciones que el Ómnibus Digital, Reglamento UE 2026/1744, aplazó a diciembre de 2027):</p>
         <ul class="list-disc pl-6 text-gray-700 space-y-2 mb-6">
             <li><strong>Triaje de urgencias:</strong> Priorización de pacientes.</li>
             <li><strong>Decisión de prestaciones:</strong> Acceso a servicios de salud esenciales.</li>
             <li><strong>Diagnóstico asistido:</strong> Herramientas que afectan decisiones clínicas.</li>
         </ul>
-        <p>Esto significa que ya no basta con que la IA funcione; debe ser auditada, transparente y supervisada por humanos.</p>
+        <p>Un asistente que solo gestiona citas, horarios y precios, sin diagnosticar ni priorizar pacientes, no entra en esas categorías: es de riesgo limitado y su obligación principal es la transparencia.</p>
       </section>
 
       <section id="risk-management">
@@ -505,28 +505,28 @@ export const aiActComplianceHTML = {
 
       <section id="compliance-iaeva">
         <h2>IAEVA: cumplimiento nativo del AI Act</h2>
-        <p>Muchas soluciones <em>low-code</em> (como n8n o make) carecen de las certificaciones de seguridad y trazabilidad requeridas. IAEVA está diseñada desde el núcleo para el cumplimiento europeo:</p>
+        <p>IAEVA es un asistente de citas por WhatsApp. Está diseñado como sistema de riesgo limitado y para cumplir la obligación de transparencia:</p>
         
         <ul class="space-y-4 mb-8">
             <li class="flex items-start">
                 <span class="text-green-500 mr-2">✅</span>
-                <strong>Human-in-the-Loop integrado:</strong> El sistema escala automáticamente casos complejos a agentes humanos.
+                <strong>Aviso de IA obligatorio:</strong> el primer mensaje dice que es un asistente con IA y ofrece hablar con una persona. La clínica no puede desactivarlo.
             </li>
             <li class="flex items-start">
                 <span class="text-green-500 mr-2">✅</span>
-                <strong>Logging auditoría:</strong> Registro inmutable de cada decisión de cita para inspección.
+                <strong>Sin triaje ni diagnóstico:</strong> ante una consulta clínica o una urgencia, la conversación pasa a una persona del equipo, que puede tomar el control desde la bandeja.
             </li>
             <li class="flex items-start">
                 <span class="text-green-500 mr-2">✅</span>
-                <strong>Servidores UE:</strong> Datos alojados exclusivamente en Europa (Frankfurt/París) cumpliendo GDPR.
+                <strong>Datos en la UE:</strong> la base de datos está alojada en Irlanda, sin historia clínica, y las notas de voz se borran en 24 horas como máximo.
             </li>
         </ul>
 
         <div class="bg-gradient-to-r from-gray-900 to-blue-900 text-white p-8 rounded-2xl text-center shadow-xl mt-12">
             <h3 class="text-2xl font-bold mb-4">Protege tu clínica, moderniza tu gestión</h3>
-            <p class="mb-6 opacity-90">No arriesgues multas millonarias con automatizaciones caseras. Elige tecnología certificada.</p>
-            <a href="/legal-compliance" class="inline-block bg-gradient-to-r from-iaeva-blue to-iaeva-purple text-white font-bold py-3 px-8 rounded-full hover:shadow-lg transition-all transform hover:scale-105 shadow-md">
-                Consultar certificación IAEVA
+            <p class="mb-6 opacity-90">Mira cómo trata IAEVA el AI Act, el RGPD y la ley de datos de cada país donde opera.</p>
+            <a href="/cumplimiento-normativo" class="inline-block bg-gradient-to-r from-iaeva-blue to-iaeva-purple text-white font-bold py-3 px-8 rounded-full hover:shadow-lg transition-all transform hover:scale-105 shadow-md">
+                Ver cumplimiento normativo
             </a>
         </div>
       </section>
@@ -618,10 +618,10 @@ export const humanAICollaborationHTML = {
 
         <div class="bg-white border rounded-2xl p-8 text-center shadow-lg mt-12 relative overflow-hidden">
              <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-iaeva-blue to-iaeva-purple"></div>
-            <h3 class="text-2xl font-bold text-gray-900 mb-4">Empieza con un sistema híbrido certificado</h3>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Empieza con un sistema híbrido</h3>
             <p class="mb-6 text-gray-600">IAEVA facilita la transición a la clínica del futuro, cumpliendo normativa y potenciando a tu equipo.</p>
-            <a href="/demo-hibrida" class="inline-block bg-gradient-to-r from-iaeva-blue to-iaeva-purple text-white font-bold py-3 px-8 rounded-full hover:shadow-lg transition-all transform hover:scale-105 shadow-md">
-                Ver demo colaborativa
+            <a href="https://app.iaeva.com/signup" class="inline-block bg-gradient-to-r from-iaeva-blue to-iaeva-purple text-white font-bold py-3 px-8 rounded-full hover:shadow-lg transition-all transform hover:scale-105 shadow-md">
+                Probar 7 días gratis
             </a>
         </div>
       </section>

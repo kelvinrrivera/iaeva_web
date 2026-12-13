@@ -53,7 +53,7 @@ const WhatsAppChatWindow = () => {
       </div>
 
       {/* Fondo de WhatsApp */}
-      <div className="bg-[url('/whatsapp-bg.png')] bg-repeat h-96 overflow-y-auto p-4" style={{ backgroundImage: "linear-gradient(rgba(230, 230, 230, 0.95), rgba(230, 230, 230, 0.95)), url('/whatsapp-bg.png')" }}>
+      <div className="h-96 overflow-y-auto p-4 bg-[#e8e8e8]">
         {/* Fecha */}
         <div className="flex justify-center my-2">
           <span className="text-xs bg-white text-gray-500 rounded-lg px-3 py-1 shadow-sm">{t('whatsapp_demo.chat_simulation.today')}</span>
