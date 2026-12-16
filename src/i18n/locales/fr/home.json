@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "IAEVA · L'assistant WhatsApp qui remplit l'agenda de votre clinique",
-    "description": "IAEVA répond au WhatsApp de votre clinique en quelques secondes, prend les rendez-vous, fait confirmer ceux qui risquent de ne pas venir et remplit les créneaux annulés. 7 jours gratuits, sans carte.",
+    "description": "IAEVA répond au WhatsApp de votre clinique en quelques secondes, prend les rendez-vous, fait confirmer ceux qui risquent de ne pas venir et remplit les créneaux annulés. 14 jours gratuits, sans engagement.",
     "siteName": "IAEVA",
     "tagline": "Répond, réserve, confirme et remplit votre agenda sur WhatsApp, avec votre équipe toujours aux commandes.",
     "benefits": "Disponible dans 15 pays hispanophones.",
@@ -11,9 +11,9 @@
     "badge": "Nouvelle Génération",
     "title": "Chaque message sans réponse, c'est un rendez-vous qui part chez un concurrent",
     "description": "IAEVA répond à votre WhatsApp tout de suite, à toute heure, et transforme ces conversations en rendez-vous. Il fait confirmer ceux qui risquent de ne pas venir, remplit les créneaux annulés et vous dit chaque lundi ce qu'il vous a rapporté.",
-    "cta_primary": "Voir comment ça marche",
+    "cta_primary": "Essayer 14 jours gratuitement",
     "cta_secondary": "Calculez ce que vous perdez",
-    "trust_line": "7 jours gratuits, sans carte et sans engagement. Se connecte à votre WhatsApp Business en quelques minutes.",
+    "trust_line": "14 jours gratuits et sans engagement : si vous annulez avant la fin de l'essai, vous ne payez rien. Se connecte à votre WhatsApp Business en quelques minutes.",
     "attention": "Service",
     "attention_subtitle": "continu"
   },
@@ -90,7 +90,7 @@
         "description": "Un résumé sur votre WhatsApp avec les rendez-vous pris, ceux arrivés clinique fermée et les créneaux annulés qui ont été repris, avec leur valeur dans votre devise."
       }
     },
-    "cta": "Commencer mes 7 jours gratuits"
+    "cta": "Commencer mes 14 jours gratuits"
   },
   "vapi_voice": {
     "badge": "Assistant vocal",
@@ -182,7 +182,7 @@
       "benefit4_description": "N'importe qui reprend la conversation depuis la boîte partagée."
     },
     "cta_title": "Boostez votre WhatsApp",
-    "cta_description": "Transformez votre WhatsApp en une machine de gestion de rendez-vous.",
+    "cta_description": "14 jours gratuits, sans engagement.",
     "cta_button": "Essayer démo WhatsApp"
   },
   "whatsapp": {
@@ -246,10 +246,10 @@
   "cta": {
     "badge": "Commencez aujourd'hui",
     "title": "Demain, quelqu'un écrira à votre clinique à 23 h 40. Qui va lui répondre ?",
-    "description": "Connectez votre WhatsApp aujourd'hui et laissez IAEVA répondre, réserver et remplir votre agenda dès ce soir. Vous avez 7 jours pour le vérifier avec vos propres chiffres.",
-    "primary_button": "Essayer 7 jours gratuitement",
+    "description": "Connectez votre WhatsApp aujourd'hui et laissez IAEVA répondre, réserver et remplir votre agenda dès ce soir. Vous avez 14 jours pour le vérifier avec vos propres chiffres.",
+    "primary_button": "Essayer 14 jours gratuitement",
     "secondary_button": "Calculez ce que vous perdez",
-    "guarantee": "Sans carte et sans engagement. S'il ne vous convainc pas, vous ne payez rien.",
+    "guarantee": "Sans engagement. Si vous annulez pendant l'essai, vous ne payez rien.",
     "founders": "Les {{slots}} premières cliniques bénéficient de {{pct}} % de réduction à vie."
   },
   "footer": {
@@ -290,18 +290,20 @@
     "question2": "Est-ce compatible avec mon logiciel actuel ?",
     "answer2": "Oui, IAEVA s'intègre aux principaux logiciels de gestion clinique (EHR/CRM) du marché. Notre équipe technique s'occupe de tout.",
     "question3": "Combien de temps prend la mise en œuvre ?",
-    "answer3": "En général, un après-midi. Vous connectez WhatsApp, collez l'adresse de votre site pour qu'IAEVA charge vos prestations, vérifiez les horaires et l'assistant commence à répondre. Vous avez 7 jours d'essai gratuit.",
+    "answer3": "En général, un après-midi. Vous connectez WhatsApp, collez l'adresse de votre site pour qu'IAEVA charge vos prestations, vérifiez les horaires et l'assistant commence à répondre. Vous avez 14 jours d'essai gratuit.",
     "question4": "Mes patients sauront-ils qu'ils parlent à une IA ?",
     "answer4": "IAEVA est très naturel, mais nous croyons en la transparence. Nous recommandons toujours d'informer qu'il s'agit d'un assistant virtuel.",
     "question5": "Que se passe-t-il si l'IA ne sait pas répondre ?",
     "answer5": "Si IAEVA rencontre une situation complexe, il transfère immédiatement l'appel ou le chat à un humain, avec tout le contexte.",
     "more_questions": "Vous ne trouvez pas votre réponse ?",
-    "contact_button": "Contacter le support",
+    "contact_button": "Essayer 14 jours gratuitement",
     "answer6": "En Espagne, au Mexique, en Colombie, en Argentine, au Chili, en République dominicaine, au Pérou, en Équateur, au Guatemala, au Honduras, au Salvador, au Costa Rica, au Panama, au Paraguay et en Uruguay. Dans chaque pays s'applique sa loi sur la protection des données, et en Espagne également le RGPD et l'AI Act.",
     "question10": "Puis-je gérer l'agenda sans ouvrir le tableau de bord ?",
     "answer10": "Oui. Si vous l'activez dans les réglages, vous écrivez à IAEVA depuis votre WhatsApp pour consulter l'agenda, bloquer des heures, annuler ou déplacer des rendez-vous. Il vous demande confirmation avant tout changement et prévient le patient lui-même.",
     "question11": "Vais-je déranger mes patients avec des messages ?",
-    "answer11": "Non. Les rappels et confirmations font partie du service. Les rappels de contrôle ne sont envoyés qu'à ceux qui ont donné leur accord, respectent les heures de silence, et chacun peut se désinscrire en répondant STOP."
+    "answer11": "Non. Les rappels et confirmations font partie du service. Les rappels de contrôle ne sont envoyés qu'à ceux qui ont donné leur accord, respectent les heures de silence, et chacun peut se désinscrire en répondant STOP.",
+    "question12": "Pourquoi demander une carte pour l'essai ?",
+    "answer12": "Pour que votre assistant continue de répondre sans interruption à la fin de l'essai. Rien n'est débité pendant les 14 jours et vous pouvez annuler depuis votre tableau de bord quand vous voulez ; si vous annulez avant la fin, vous ne payez rien. Sinon, le plan choisi, mensuel ou annuel, est facturé."
   },
   "implementation": {
     "badge": "Implémentation",

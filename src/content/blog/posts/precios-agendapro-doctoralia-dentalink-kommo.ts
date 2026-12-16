@@ -90,7 +90,7 @@ export const post: Post = {
   <li><strong>Si vendes por chat y no necesitas nada clínico</strong>: un CRM como Kommo.</li>
   <li><strong>Si ya tienes agenda y lo que te desborda es WhatsApp</strong> (dar citas, recordar, reprogramar, responder fuera de horario): un asistente de WhatsApp especializado, que trabaja junto a tu software.</li>
 </ul>
-<p>Esto último es lo que hace IAEVA: un asistente con IA que atiende el WhatsApp de la clínica, da citas, envía recordatorios y gestiona la lista de espera, y pasa a una persona lo que lo necesita. Cuesta 39, 79 o 149 USD al mes, más los mensajes de Meta, con 7 días de prueba; los planes están en la <a href="/#precios">sección de precios</a>. Para comparar asistentes entre sí, mira <a href="/blog/mejores-chatbots-whatsapp-clinicas">cómo elegir un chatbot de WhatsApp para tu clínica</a>.</p>
+<p>Esto último es lo que hace IAEVA: un asistente con IA que atiende el WhatsApp de la clínica, da citas, envía recordatorios y gestiona la lista de espera, y pasa a una persona lo que lo necesita. Cuesta 39, 79 o 149 USD al mes, más los mensajes de Meta, con 14 días de prueba; los planes están en la <a href="/#precios">sección de precios</a>. Para comparar asistentes entre sí, mira <a href="/blog/mejores-chatbots-whatsapp-clinicas">cómo elegir un chatbot de WhatsApp para tu clínica</a>.</p>
 `,
   faqs: [
     {

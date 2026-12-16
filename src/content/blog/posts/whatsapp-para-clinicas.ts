@@ -82,7 +82,7 @@ export const post: Post = {
   <li><strong>Elige herramienta</strong> con criterios claros. Tienes una lista en <a href="/blog/mejores-chatbots-whatsapp-clinicas">cómo elegir un chatbot de WhatsApp para tu clínica</a>.</li>
   <li><strong>Mide</strong> tres cosas desde el primer mes: citas reservadas por WhatsApp, ausencias y conversaciones que acaban en una persona.</li>
 </ol>
-<p>IAEVA hace exactamente esto: un asistente de WhatsApp con IA que da citas con tu agenda, envía recordatorios, gestiona la lista de espera y te pasa a ti lo que necesita una persona. Puedes <a href="https://app.iaeva.com/signup">probarlo 7 días gratis</a>.</p>
+<p>IAEVA hace exactamente esto: un asistente de WhatsApp con IA que da citas con tu agenda, envía recordatorios, gestiona la lista de espera y te pasa a ti lo que necesita una persona. Puedes <a href="https://app.iaeva.com/signup">probarlo 14 días gratis</a>.</p>
 `,
   faqs: [
     {

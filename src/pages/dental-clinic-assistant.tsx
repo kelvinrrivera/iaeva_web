@@ -25,7 +25,7 @@ const DentalClinicAssistant = () => {
     },
     {
       question: "¿Puede IAEVA integrarse con el software de gestión de mi clínica dental?",
-      answer: "IAEVA puede funcionar de forma independiente con su propio sistema de gestión de citas o, si lo prefiere, puede evaluarse la posibilidad de integración con su sistema existente. Cada caso se estudia individualmente, priorizando siempre la seguridad de los datos y la integridad de su infraestructura."
+      answer: "IAEVA puede funcionar de forma independiente con tu propio sistema de gestión de citas o, si lo prefieres, puede evaluarse la posibilidad de integración con tu sistema existente. Cada caso se estudia individualmente, priorizando siempre la seguridad de los datos y la integridad de tu infraestructura."
     },
     {
       question: "¿Qué tipo de comunicaciones automatiza IAEVA en una clínica dental?",
@@ -43,7 +43,7 @@ const DentalClinicAssistant = () => {
     <PageLayout>
       <SEOHead
         title="Asistente virtual para clínicas dentales | Gestión de citas | IAEVA"
-        description="Optimice la gestión de pacientes en su clínica dental con IAEVA. Reduzca el absentismo y confirme citas automáticamente por WhatsApp."
+        description="Optimiza la gestión de pacientes en tu clínica dental con IAEVA. Reduce el absentismo y confirma citas automáticamente por WhatsApp."
         canonicalUrl="/dental-clinic-assistant"
         keywords="asistente virtual clínica dental, gestión citas odontología, reducción ausencias dentistas, recordatorios pacientes dentales, software clínica dental, automatización comunicación pacientes, whatsapp clínica dental"
         structuredData={[organizationSchema, faqData]}
@@ -62,8 +62,8 @@ const DentalClinicAssistant = () => {
               Asistente virtual para clínicas dentales
             </h1>
             <p className="text-xl text-gray-600 mb-8">
-              Optimice la gestión de pacientes, reduzca las ausencias y mejore la experiencia
-              en su clínica dental con nuestro asistente virtual especializado en odontología.
+              Optimiza la gestión de pacientes, reduce las ausencias y mejora la experiencia
+              en tu clínica dental con nuestro asistente virtual especializado en odontología.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <CTAButton
@@ -247,7 +247,7 @@ const DentalClinicAssistant = () => {
             <h2 className="text-3xl font-bold mb-6">Flexibilidad en la gestión de citas</h2>
             <p className="text-lg text-gray-600">
               IAEVA ofrece una solución flexible que puede funcionar de forma independiente
-              o adaptarse a su sistema actual, garantizando siempre la máxima seguridad de datos.
+              o adaptarse a tu sistema actual, garantizando siempre la máxima seguridad de datos.
             </p>
           </div>
 
@@ -263,7 +263,7 @@ const DentalClinicAssistant = () => {
               <h3 className="font-semibold text-lg mb-3">Evaluación de integración personalizada</h3>
               <p className="text-gray-600">
                 Para centros con sistemas propios, analizamos cada caso individualmente,
-                priorizando la seguridad de los datos y la integridad de su infraestructura existente.
+                priorizando la seguridad de los datos y la integridad de tu infraestructura existente.
               </p>
             </div>
           </div>
@@ -277,7 +277,7 @@ const DentalClinicAssistant = () => {
             <div className="md:flex">
               <div className="md:w-1/2 bg-gradient-to-br from-iaeva-blue to-iaeva-purple p-12 text-white">
                 <div className="text-2xl font-bold mb-4">Análisis del sector</div>
-                <h3 className="text-3xl font-bold mb-6">Su clínica dental con IAEVA</h3>
+                <h3 className="text-3xl font-bold mb-6">Tu clínica dental con IAEVA</h3>
                 <ul className="space-y-4">
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
@@ -304,7 +304,7 @@ const DentalClinicAssistant = () => {
                   sistemas de gestión automatizada de pacientes experimentan una significativa
                   reducción en ausencias y un aumento en eficiencia operativa.
                   IAEVA ha sido diseñado específicamente para abordar estos desafíos en clínicas
-                  dentales, con resultados potenciales que transformarán su operación diaria."
+                  dentales, con resultados potenciales que transformarán tu operación diaria."
                 </blockquote>
                 <div>
                   <p className="font-bold">Equipo de análisis de IAEVA</p>
@@ -319,10 +319,10 @@ const DentalClinicAssistant = () => {
       {/* CTA Final */}
       <section className="py-16 bg-gradient-to-r from-iaeva-blue to-iaeva-purple text-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-6">Optimice la gestión de su clínica dental</h2>
+          <h2 className="text-3xl font-bold mb-6">Optimiza la gestión de tu clínica dental</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Descubra cómo IAEVA puede transformar la operación de su centro dental,
-            reducir ausencias y mejorar la satisfacción de sus pacientes.
+            Descubre cómo IAEVA puede transformar la operación de tu centro dental,
+            reducir ausencias y mejorar la satisfacción de tus pacientes.
           </p>
           <CTAButton
             className="px-8 py-3 rounded-full bg-white text-iaeva-blue font-medium hover:bg-opacity-90 transition-opacity"

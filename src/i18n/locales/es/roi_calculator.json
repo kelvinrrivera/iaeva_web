@@ -79,16 +79,16 @@
     "title": "Recibe un análisis personalizado y detallado",
     "name": "Nombre",
     "email": "Email profesional",
-    "organization": "Nombre de su",
+    "organization": "Nombre de tu",
     "submit": "Recibir análisis detallado",
     "talk_expert": "Hablar con un experto",
     "thank_you": "Gracias por tu interés. Te hemos enviado un análisis detallado a tu correo electrónico."
   },
   "disclaimer": {
     "title": "Descargo de responsabilidad:",
-    "text1": "Esta calculadora de ROI proporciona una estimación basada en promedios del sector y resultados típicos observados en organizaciones de salud similares. Los resultados reales pueden variar dependiendo de su implementación específica, procesos organizativos y otros factores.",
-    "text2": "Para un análisis de ROI personalizado adaptado a su situación única, por favor",
-    "contact_us": "contáctenos",
+    "text1": "Esta calculadora de ROI proporciona una estimación basada en promedios del sector y resultados típicos observados en organizaciones de salud similares. Los resultados reales pueden variar dependiendo de tu implementación concreta, procesos organizativos y otros factores.",
+    "text2": "Para un análisis de ROI personalizado adaptado a tu caso,",
+    "contact_us": "escríbenos",
     "text3": "para una consulta con uno de nuestros expertos en eficiencia sanitaria."
   },
   "benefits": {

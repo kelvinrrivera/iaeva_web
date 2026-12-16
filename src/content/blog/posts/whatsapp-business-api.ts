@@ -97,7 +97,7 @@ export const post: Post = {
 
 <h2 id="clinicas">Si tienes una clínica</h2>
 <p>En salud hay dos capas más: la protección de datos de salud (qué puede ir en un mensaje) y, en la UE, la obligación del AI Act de avisar de que responde una IA. Las tienes en <a href="/blog/whatsapp-pacientes-proteccion-datos">WhatsApp con pacientes y protección de datos</a> y en <a href="/cumplimiento-normativo">cumplimiento normativo</a>.</p>
-<p>IAEVA conecta el número de la clínica a la API de WhatsApp con el registro integrado de Meta y pone encima un asistente con IA que da citas, envía recordatorios y pasa a una persona lo que lo necesita. Los planes cuestan 39, 79 y 149 USD al mes, más los mensajes de Meta, con 7 días de prueba. La guía general está en <a href="/blog/whatsapp-para-clinicas">WhatsApp para clínicas</a>.</p>
+<p>IAEVA conecta el número de la clínica a la API de WhatsApp con el registro integrado de Meta y pone encima un asistente con IA que da citas, envía recordatorios y pasa a una persona lo que lo necesita. Los planes cuestan 39, 79 y 149 USD al mes, más los mensajes de Meta, con 14 días de prueba. La guía general está en <a href="/blog/whatsapp-para-clinicas">WhatsApp para clínicas</a>.</p>
 `,
   faqs: [
     {

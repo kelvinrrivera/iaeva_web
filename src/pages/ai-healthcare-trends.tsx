@@ -43,7 +43,7 @@ const AIHealthcareTrends = () => {
     <PageLayout>
       <SEOHead 
         title="🧠 Tendencias de IA en el sector sanitario | Innovación médica | IAEVA"
-        description="🔮 Descubra las últimas tendencias en inteligencia artificial aplicada al sector sanitario. Asistentes virtuales, análisis predictivo, diagnóstico por imagen y optimización de procesos clínicos."
+        description="🔮 Descubre las últimas tendencias en inteligencia artificial aplicada al sector sanitario. Asistentes virtuales, análisis predictivo, diagnóstico por imagen y optimización de procesos clínicos."
         canonicalUrl="/ai-healthcare-trends"
         keywords="tendencias IA salud, inteligencia artificial sanitaria, innovación sector médico, futuro asistencia sanitaria, IA diagnóstico médico, automatización procesos clínicos, transformación digital salud, machine learning medicina"
         structuredData={[organizationSchema, faqData]}
@@ -323,7 +323,7 @@ const AIHealthcareTrends = () => {
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold mb-6">Prepárese para el futuro de la atención sanitaria</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Descubra cómo IAEVA está implementando estas tendencias para transformar 
+            Descubre cómo IAEVA está implementando estas tendencias para transformar 
             la gestión sanitaria y mejorar la experiencia tanto de pacientes como profesionales.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">

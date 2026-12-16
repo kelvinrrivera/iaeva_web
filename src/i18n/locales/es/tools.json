@@ -71,7 +71,7 @@
     "generate_pdf": "Generar informe PDF",
     "empty_state": "Ingresa los datos del paciente para calcular el IMC y recibir recomendaciones personalizadas.",
     "interpretation": "Interpretación del IMC:",
-    "disclaimer": "El IMC es solo una herramienta indicativa y no constituye un diagnóstico médico. El porcentaje de grasa corporal es calculado usando la fórmula de Deurenberg y es una aproximación. Siempre consulte con un profesional de la salud para una evaluación completa.",
+    "disclaimer": "El IMC es solo una herramienta indicativa y no constituye un diagnóstico médico. El porcentaje de grasa corporal es calculado usando la fórmula de Deurenberg y es una aproximación. Consulta siempre con un profesional de la salud para una evaluación completa.",
     "categories": {
       "severe_thinness": "Delgadez severa",
       "moderate_thinness": "Delgadez moderada",
@@ -121,8 +121,8 @@
     "invalid_number": "Por favor, introduce un valor numérico válido",
     "incompatible_units": "Las unidades seleccionadas no son compatibles para la conversión",
     "conversion_not_supported": "La conversión entre estas unidades no está soportada",
-    "helper_text": "Seleccione primero una categoría y tipo de conversión para ver las unidades disponibles. Las unidades mostradas son compatibles para realizar conversiones válidas.",
-    "disclaimer": "Esta herramienta está diseñada para asistir en conversiones médicas, pero no sustituye el criterio clínico profesional. Verifique siempre los resultados antes de tomar decisiones médicas.",
+    "helper_text": "Selecciona primero una categoría y tipo de conversión para ver las unidades disponibles. Las unidades mostradas son compatibles para realizar conversiones válidas.",
+    "disclaimer": "Esta herramienta está diseñada para asistir en conversiones médicas, pero no sustituye el criterio clínico profesional. Verifica siempre los resultados antes de tomar decisiones médicas.",
     "categories": {
       "laboratory": "Valores de laboratorio",
       "vital_signs": "Signos vitales",
@@ -300,7 +300,7 @@
       },
       "missing": {
         "q": "¿Qué hago si no encuentro la unidad que necesito?",
-        "a": "Esta herramienta incluye las unidades médicas más comunes. Si requiere una conversión específica que no encuentra, puede contactarnos para sugerir su inclusión en futuras actualizaciones."
+        "a": "Esta herramienta incluye las unidades médicas más comunes. Si necesitas una conversión específica que no encuentras, puedes escribirnos para sugerir su inclusión en futuras actualizaciones."
       }
     }
   },
@@ -345,7 +345,7 @@
       "hamwi": "Hamwi (1964): para hombres 48 + 2.7 × (altura en pulgadas - 60) kg; para mujeres 45.5 + 2.2 × (altura en pulgadas - 60) kg",
       "adjusted": "Peso Corporal Ajustado = Peso Ideal + 0.4 × (Peso Actual - Peso Ideal)"
     },
-    "disclaimer": "Estas fórmulas proporcionan estimaciones y pueden no ser apropiadas para todos los individuos. Consulte siempre con un profesional de la salud para una evaluación completa. El peso ideal varía según edad, composición corporal, historia clínica y otros factores individuales.",
+    "disclaimer": "Estas fórmulas proporcionan estimaciones y pueden no ser apropiadas para todos los individuos. Consulta siempre con un profesional de la salud para una evaluación completa. El peso ideal varía según edad, composición corporal, historia clínica y otros factores individuales.",
     "faq": {
       "title": "Preguntas frecuentes",
       "what_is_ibw": {

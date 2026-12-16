@@ -93,7 +93,7 @@ const ResourcesPage = () => {
                 <a href={SIGNUP_URL} 
                   className="inline-flex items-center font-medium text-blue-600 hover:underline"
                 >
-                  <span>Contáctenos</span>
+                  <span>Escríbenos</span>
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </a>
               </div>

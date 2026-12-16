@@ -70,7 +70,7 @@ export const post: Post = {
   <li>Revisar los motivos de traspaso a recepción el primer mes mejora mucho las respuestas.</li>
   <li>Una sola agenda es imprescindible.</li>
 </ul>
-<p>Si quieres hacer este proceso en tu centro, IAEVA se puede <a href="https://app.iaeva.com/signup">probar 7 días gratis</a>.</p>
+<p>Si quieres hacer este proceso en tu centro, IAEVA se puede <a href="https://app.iaeva.com/signup">probar 14 días gratis</a>.</p>
 `,
   faqs: [
     {

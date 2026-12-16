@@ -43,7 +43,7 @@ const HealthcareEfficiency = () => {
     <PageLayout>
       <SEOHead 
         title="⚡ Eficiencia operativa en salud | Optimización sanitaria con IA | IAEVA"
-        description="🏥 Optimice la eficiencia operativa de su centro médico con inteligencia artificial. Automatice procesos administrativos, mejore la asignación de recursos y aumente la productividad hasta un 35%."
+        description="🏥 Optimiza la eficiencia operativa de tu centro médico con inteligencia artificial. Automatiza procesos administrativos, mejora la asignación de recursos y aumenta la productividad hasta un 35%."
         canonicalUrl="/healthcare-efficiency"
         keywords="eficiencia operativa sanitaria, optimización procesos sanitarios, automatización tareas administrativas salud, gestión eficiente hospital, productividad sanitaria, asignación recursos sanitarios, eficiencia clínica, optimización flujo pacientes"
         structuredData={[organizationSchema, faqData]}
@@ -328,9 +328,9 @@ const HealthcareEfficiency = () => {
       {/* CTA Final */}
       <section className="py-16 bg-gradient-to-r from-iaeva-blue to-iaeva-purple text-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-6">Transforme la eficiencia operativa de su centro médico</h2>
+          <h2 className="text-3xl font-bold mb-6">Transforma la eficiencia operativa de tu centro médico</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Descubra cómo IAEVA puede ayudarle a optimizar procesos, reducir costes y mejorar 
+            Descubre cómo IAEVA puede ayudarte a optimizar procesos, reducir costes y mejorar 
             la experiencia tanto de pacientes como de profesionales sanitarios.
           </p>
           <CTAButton 

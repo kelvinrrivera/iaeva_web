@@ -73,7 +73,7 @@ Lo importante es que la agenda sea una sola. Si el programa de gestión tiene AP
 
   - Conversaciones que terminan en una persona, y por qué.
 
-IAEVA es un asistente de WhatsApp para clínicas que hace todo lo anterior. Puedes verlo aplicado a odontología en la página de asistente para clínicas dentales (https://iaeva.com/dental-clinic-assistant) o probarlo 7 días gratis (https://app.iaeva.com/signup).
+IAEVA es un asistente de WhatsApp para clínicas que hace todo lo anterior. Puedes verlo aplicado a odontología en la página de asistente para clínicas dentales (https://iaeva.com/dental-clinic-assistant) o probarlo 14 días gratis (https://app.iaeva.com/signup).
 
 ## Preguntas frecuentes
 
@@ -244,7 +244,7 @@ Una campaña de «revisión anual» o «hace un año que no vienes» es marketin
 
 La API no tiene aplicación propia, así que siempre hay un software encima, con su cuota mensual. Al comparar, mira si la cuota incluye un número de mensajes, si repercute el coste de Meta con margen y qué hace exactamente: no es lo mismo una bandeja de mensajes que un asistente que da citas con tu agenda. Hay una lista de criterios en cómo elegir un chatbot de WhatsApp para tu clínica (https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas).
 
-Los planes de IAEVA cuestan 39, 79 y 149 USD al mes, con 7 días de prueba gratis. Los detalles están en la sección de precios (https://iaeva.com/#precios).
+Los planes de IAEVA cuestan 39, 79 y 149 USD al mes, con 14 días de prueba gratis. Los detalles están en la sección de precios (https://iaeva.com/#precios).
 
 ## Preguntas frecuentes
 
@@ -518,7 +518,7 @@ Es la categoría de IAEVA: un asistente que conversa por WhatsApp, da citas con 
 
 ## Dónde encaja IAEVA
 
-IAEVA es un asistente de WhatsApp con IA para clínicas, disponible en España, México, Colombia, Argentina, Chile y República Dominicana. Cumple los diez criterios de la lista; el precio va de 39 a 149 USD al mes y se puede probar 7 días gratis (https://app.iaeva.com/signup) con tu propio número. Si buscas más contexto, empieza por la guía de WhatsApp para clínicas (https://iaeva.com/blog/whatsapp-para-clinicas).
+IAEVA es un asistente de WhatsApp con IA para clínicas, disponible en 15 países de habla hispana. Cumple los diez criterios de la lista; el precio va de 39 a 149 USD al mes y se puede probar 14 días gratis (https://app.iaeva.com/signup) con tu propio número. Si buscas más contexto, empieza por la guía de WhatsApp para clínicas (https://iaeva.com/blog/whatsapp-para-clinicas).
 
 ## Preguntas frecuentes
 
@@ -1071,7 +1071,7 @@ Si la clínica ya usa un programa de gestión o historia clínica, el asistente 
 
   - Mide tres cosas desde el primer mes: citas reservadas por WhatsApp, ausencias y conversaciones que acaban en una persona.
 
-IAEVA hace exactamente esto: un asistente de WhatsApp con IA que da citas con tu agenda, envía recordatorios, gestiona la lista de espera y te pasa a ti lo que necesita una persona. Puedes probarlo 7 días gratis (https://app.iaeva.com/signup).
+IAEVA hace exactamente esto: un asistente de WhatsApp con IA que da citas con tu agenda, envía recordatorios, gestiona la lista de espera y te pasa a ti lo que necesita una persona. Puedes probarlo 14 días gratis (https://app.iaeva.com/signup).
 
 ## Preguntas frecuentes
 
@@ -1219,7 +1219,7 @@ Tienes 15 ejemplos listos para clínicas en plantillas de recordatorio de citas 
 
 En salud hay dos capas más: la protección de datos de salud (qué puede ir en un mensaje) y, en la UE, la obligación del AI Act de avisar de que responde una IA. Las tienes en WhatsApp con pacientes y protección de datos (https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos) y en cumplimiento normativo (https://iaeva.com/cumplimiento-normativo).
 
-IAEVA conecta el número de la clínica a la API de WhatsApp con el registro integrado de Meta y pone encima un asistente con IA que da citas, envía recordatorios y pasa a una persona lo que lo necesita. Los planes cuestan 39, 79 y 149 USD al mes, más los mensajes de Meta, con 7 días de prueba. La guía general está en WhatsApp para clínicas (https://iaeva.com/blog/whatsapp-para-clinicas).
+IAEVA conecta el número de la clínica a la API de WhatsApp con el registro integrado de Meta y pone encima un asistente con IA que da citas, envía recordatorios y pasa a una persona lo que lo necesita. Los planes cuestan 39, 79 y 149 USD al mes, más los mensajes de Meta, con 14 días de prueba. La guía general está en WhatsApp para clínicas (https://iaeva.com/blog/whatsapp-para-clinicas).
 
 ## Preguntas frecuentes
 
@@ -1360,7 +1360,7 @@ Kommo no es un software sanitario: no tiene agenda clínica ni ficha de paciente
 
   - Si ya tienes agenda y lo que te desborda es WhatsApp (dar citas, recordar, reprogramar, responder fuera de horario): un asistente de WhatsApp especializado, que trabaja junto a tu software.
 
-Esto último es lo que hace IAEVA: un asistente con IA que atiende el WhatsApp de la clínica, da citas, envía recordatorios y gestiona la lista de espera, y pasa a una persona lo que lo necesita. Cuesta 39, 79 o 149 USD al mes, más los mensajes de Meta, con 7 días de prueba; los planes están en la sección de precios (https://iaeva.com/#precios). Para comparar asistentes entre sí, mira cómo elegir un chatbot de WhatsApp para tu clínica (https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas).
+Esto último es lo que hace IAEVA: un asistente con IA que atiende el WhatsApp de la clínica, da citas, envía recordatorios y gestiona la lista de espera, y pasa a una persona lo que lo necesita. Cuesta 39, 79 o 149 USD al mes, más los mensajes de Meta, con 14 días de prueba; los planes están en la sección de precios (https://iaeva.com/#precios). Para comparar asistentes entre sí, mira cómo elegir un chatbot de WhatsApp para tu clínica (https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas).
 
 ## Preguntas frecuentes
 
@@ -1695,7 +1695,7 @@ Cómo se reparte el trabajo en la práctica: colaboración IA + humanos en la cl
 
 ## Con IAEVA
 
-IAEVA cuesta de 39 a 149 USD al mes según el tamaño de la clínica, sin permanencia, y se puede probar 7 días gratis (https://app.iaeva.com/signup). Para estimar el retorno con tus números, usa la calculadora de ROI (https://iaeva.com/calculadora-roi).
+IAEVA cuesta de 39 a 149 USD al mes según el tamaño de la clínica, sin permanencia, y se puede probar 14 días gratis (https://app.iaeva.com/signup). Para estimar el retorno con tus números, usa la calculadora de ROI (https://iaeva.com/calculadora-roi).
 
 ## Preguntas frecuentes
 
@@ -1939,7 +1939,7 @@ Para pasarlo a dinero: cómo calcular el coste de las ausencias (https://iaeva.c
 
   - Una sola agenda es imprescindible.
 
-Si quieres hacer este proceso en tu centro, IAEVA se puede probar 7 días gratis (https://app.iaeva.com/signup).
+Si quieres hacer este proceso en tu centro, IAEVA se puede probar 14 días gratis (https://app.iaeva.com/signup).
 
 ## Preguntas frecuentes
 
@@ -2022,7 +2022,7 @@ Cuántas citas entran por WhatsApp, a qué horas, cuántas ausencias y cuántos 
 
 ## IAEVA
 
-IAEVA es un asistente virtual con IA para el WhatsApp de clínicas: da citas, envía recordatorios, gestiona la lista de espera y pasa a tu equipo lo que necesita una persona. Disponible en España, México, Colombia, Argentina, Chile y República Dominicana. Pruébalo 7 días gratis (https://app.iaeva.com/signup).
+IAEVA es un asistente virtual con IA para el WhatsApp de clínicas: da citas, envía recordatorios, gestiona la lista de espera y pasa a tu equipo lo que necesita una persona. Disponible en 15 países de habla hispana. Pruébalo 14 días gratis (https://app.iaeva.com/signup).
 
 ## Preguntas frecuentes
 

@@ -30,7 +30,7 @@ const PatientManagementSolutions = () => {
     },
     {
       question: "¿Con qué sistemas de gestión sanitaria es compatible IAEVA?",
-      answer: "IAEVA puede funcionar de forma independiente con su propio sistema de gestión de citas o, si se prefiere, puede evaluarse la integración con sistemas existentes. Cada caso se estudia individualmente, priorizando siempre la seguridad de los datos y cumpliendo estrictamente con la normativa de protección de datos sanitarios."
+      answer: "IAEVA puede funcionar de forma independiente con tu propio sistema de gestión de citas o, si lo prefieres, puede evaluarse la integración con sistemas existentes. Cada caso se estudia individualmente, priorizando siempre la seguridad de los datos y cumpliendo estrictamente con la normativa de protección de datos sanitarios."
     }
   ]);
   
@@ -44,7 +44,7 @@ const PatientManagementSolutions = () => {
     <PageLayout>
       <SEOHead 
         title="🏥 Soluciones de gestión de pacientes | IAEVA"
-        description="🤖 Transforme la gestión de pacientes en su centro médico con IAEVA. Reducción de ausencias, optimización de agendas y comunicación multicanal automatizada."
+        description="🤖 Transforma la gestión de pacientes en tu centro médico con IAEVA. Reducción de ausencias, optimización de agendas y comunicación multicanal automatizada."
         canonicalUrl="/patient-management-solutions"
         keywords="gestión pacientes, reducción ausencias médicas, optimización agenda clínica, comunicación automatizada pacientes, asistente virtual sanitario, eficiencia operativa sanidad"
         structuredData={[organizationSchema]}
@@ -67,8 +67,8 @@ const PatientManagementSolutions = () => {
               Soluciones de gestión de pacientes
             </h1>
             <p className="text-xl text-gray-600 mb-8">
-              Transforme la comunicación con sus pacientes, optimice la gestión de citas y 
-              mejore la eficiencia operativa de su centro médico con nuestro asistente virtual inteligente.
+              Transforma la comunicación con tus pacientes, optimiza la gestión de citas y 
+              mejora la eficiencia operativa de tu centro médico con nuestro asistente virtual inteligente.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <CTAButton 
@@ -214,7 +214,7 @@ const PatientManagementSolutions = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Experiencia del paciente</h3>
               <p className="text-gray-600">
-                Mejora integral de la interacción del paciente con su centro médico, desde la 
+                Mejora integral de la interacción del paciente con tu centro médico, desde la 
                 reserva de citas hasta el seguimiento post-consulta, con atención 24/7.
               </p>
             </motion.div>
@@ -309,7 +309,7 @@ const PatientManagementSolutions = () => {
             <div className="md:flex">
               <div className="md:w-1/2 bg-gradient-to-br from-iaeva-blue to-iaeva-purple p-12 text-white">
                 <div className="text-2xl font-bold mb-4">Análisis del sector sanitario</div>
-                <h3 className="text-3xl font-bold mb-6">Su centro con asistencia virtual</h3>
+                <h3 className="text-3xl font-bold mb-6">Tu centro con asistencia virtual</h3>
                 <ul className="space-y-4">
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
@@ -325,7 +325,7 @@ const PatientManagementSolutions = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
-                    <span>Integración flexible con sus sistemas actuales</span>
+                    <span>Integración flexible con tus sistemas actuales</span>
                   </li>
                 </ul>
               </div>
@@ -362,9 +362,9 @@ const PatientManagementSolutions = () => {
       {/* CTA Final */}
       <section className="py-16 bg-gradient-to-r from-iaeva-blue to-iaeva-purple text-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-6">Transforme la gestión de pacientes de su centro</h2>
+          <h2 className="text-3xl font-bold mb-6">Transforma la gestión de pacientes de tu centro</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Descubra cómo IAEVA puede ayudarle a automatizar comunicaciones, 
+            Descubre cómo IAEVA puede ayudarte a automatizar comunicaciones, 
             reducir ausencias y mejorar la experiencia tanto de pacientes como de profesionales.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">

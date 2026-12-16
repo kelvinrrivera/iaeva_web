@@ -62,7 +62,7 @@ export const post: Post = {
 
 <h2 id="software">El otro coste: el software</h2>
 <p>La API no tiene aplicación propia, así que siempre hay un software encima, con su cuota mensual. Al comparar, mira si la cuota incluye un número de mensajes, si repercute el coste de Meta con margen y qué hace exactamente: no es lo mismo una bandeja de mensajes que un asistente que da citas con tu agenda. Hay una lista de criterios en <a href="/blog/mejores-chatbots-whatsapp-clinicas">cómo elegir un chatbot de WhatsApp para tu clínica</a>.</p>
-<p>Los planes de IAEVA cuestan 39, 79 y 149 USD al mes, con 7 días de prueba gratis. Los detalles están en la <a href="/#precios">sección de precios</a>.</p>
+<p>Los planes de IAEVA cuestan 39, 79 y 149 USD al mes, con 14 días de prueba gratis. Los detalles están en la <a href="/#precios">sección de precios</a>.</p>
 `,
   faqs: [
     {

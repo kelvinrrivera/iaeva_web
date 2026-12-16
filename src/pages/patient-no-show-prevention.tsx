@@ -43,7 +43,7 @@ const PatientNoShowPrevention = () => {
     <PageLayout>
       <SEOHead 
         title="📅 Prevención de ausencias de pacientes | Reducción de no-shows hasta 60% | IAEVA"
-        description="🤖 Sistema inteligente para reducir ausencias de pacientes hasta un 60%. Optimice su agenda médica, mejore la rentabilidad y ofrezca mejor experiencia al paciente con IAEVA."
+        description="🤖 Sistema inteligente para reducir ausencias de pacientes hasta un 60%. Optimiza tu agenda médica, mejora la rentabilidad y ofrece una mejor experiencia al paciente con IAEVA."
         canonicalUrl="/patient-no-show-prevention"
         keywords="prevención ausencias pacientes, reducción no-shows médicos, optimización agenda médica, recordatorios citas médicas, sistema reducción ausencias, algoritmo predicción cancelaciones, confirmación citas automática"
         structuredData={[organizationSchema, faqData]}

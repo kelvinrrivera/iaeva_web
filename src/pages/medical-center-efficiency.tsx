@@ -43,7 +43,7 @@ const MedicalCenterEfficiency = () => {
     <PageLayout>
       <SEOHead 
         title="🏥 Eficiencia en centros médicos | IAEVA"
-        description="🤖 Optimice la operación de su centro médico con nuestro asistente virtual. Reduzca ausencias, coordine especialistas y mejore la experiencia del paciente."
+        description="🤖 Optimiza la operación de tu centro médico con nuestro asistente virtual. Reduce ausencias, coordina especialistas y mejora la experiencia del paciente."
         canonicalUrl="/medical-center-efficiency"
         keywords="eficiencia centros médicos, asistente virtual sanidad, gestión citas médicas, coordinación especialistas, reducción ausencias pacientes, automatización agenda médica, optimización clínicas"
         structuredData={[organizationSchema, faqData]}
@@ -66,8 +66,8 @@ const MedicalCenterEfficiency = () => {
               Eficiencia en centros médicos
             </h1>
             <p className="text-xl text-gray-600 mb-8">
-              Optimice la operación de su centro médico, coordine múltiples especialistas y 
-              mejore la experiencia del paciente con nuestro asistente virtual inteligente.
+              Optimiza la operación de tu centro médico, coordina múltiples especialistas y 
+              mejora la experiencia del paciente con nuestro asistente virtual inteligente.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <CTAButton 
@@ -245,7 +245,7 @@ const MedicalCenterEfficiency = () => {
             <h2 className="text-3xl font-bold mb-6">Flexibilidad en la gestión de citas</h2>
             <p className="text-lg text-gray-600">
               IAEVA ofrece una solución flexible que puede funcionar de forma independiente 
-              o adaptarse a su sistema actual, garantizando siempre la máxima seguridad de datos.
+              o adaptarse a tu sistema actual, garantizando siempre la máxima seguridad de datos.
             </p>
           </div>
           
@@ -261,7 +261,7 @@ const MedicalCenterEfficiency = () => {
               <h3 className="font-semibold text-lg mb-3">Evaluación de integración personalizada</h3>
               <p className="text-gray-600">
                 Para centros con sistemas propios, analizamos cada caso individualmente,
-                priorizando la seguridad de los datos y la integridad de su infraestructura existente.
+                priorizando la seguridad de los datos y la integridad de tu infraestructura existente.
               </p>
             </div>
           </div>
@@ -275,7 +275,7 @@ const MedicalCenterEfficiency = () => {
             <div className="md:flex">
               <div className="md:w-1/2 bg-gradient-to-br from-green-600 to-teal-600 p-12 text-white">
                 <div className="text-2xl font-bold mb-4">Análisis del sector</div>
-                <h3 className="text-3xl font-bold mb-6">Su centro médico con IAEVA</h3>
+                <h3 className="text-3xl font-bold mb-6">Tu centro médico con IAEVA</h3>
                 <ul className="space-y-4">
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
@@ -318,9 +318,9 @@ const MedicalCenterEfficiency = () => {
       {/* CTA Final */}
       <section className="py-16 bg-gradient-to-r from-green-600 to-teal-600 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-6">Eleve la eficiencia de su centro médico</h2>
+          <h2 className="text-3xl font-bold mb-6">Mejora la eficiencia de tu centro médico</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Descubra cómo IAEVA puede optimizar la operación de su centro médico, 
+            Descubre cómo IAEVA puede optimizar la operación de tu centro médico, 
             reducir ausencias y mejorar tanto la experiencia del paciente como los resultados económicos.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">

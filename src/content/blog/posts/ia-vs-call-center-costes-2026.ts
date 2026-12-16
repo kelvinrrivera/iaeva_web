@@ -49,7 +49,7 @@ export const post: Post = {
 <p>Cómo se reparte el trabajo en la práctica: <a href="/blog/colaboracion-ia-humanos-salud">colaboración IA + humanos en la clínica</a>.</p>
 
 <h2 id="iaeva">Con IAEVA</h2>
-<p>IAEVA cuesta de 39 a 149 USD al mes según el tamaño de la clínica, sin permanencia, y se puede <a href="https://app.iaeva.com/signup">probar 7 días gratis</a>. Para estimar el retorno con tus números, usa la <a href="/calculadora-roi">calculadora de ROI</a>.</p>
+<p>IAEVA cuesta de 39 a 149 USD al mes según el tamaño de la clínica, sin permanencia, y se puede <a href="https://app.iaeva.com/signup">probar 14 días gratis</a>. Para estimar el retorno con tus números, usa la <a href="/calculadora-roi">calculadora de ROI</a>.</p>
 `,
   faqs: [
     {

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "IAEVA · El asistente de WhatsApp que llena la agenda de tu clínica",
-    "description": "IAEVA responde el WhatsApp de tu clínica al instante, reserva citas, confirma a quien podría faltar y rellena los horarios cancelados. 7 días gratis, sin tarjeta.",
+    "description": "IAEVA responde el WhatsApp de tu clínica al instante, reserva citas, confirma a quien podría faltar y rellena los horarios cancelados. 14 días gratis, sin permanencia.",
     "siteName": "IAEVA",
     "tagline": "Responde, reserva, confirma y rellena tu agenda por WhatsApp, con tu equipo siempre al mando.",
     "benefits": "Disponible en 15 países de habla hispana.",
@@ -11,9 +11,9 @@
     "badge": "Nueva Generación",
     "title": "Cada mensaje sin responder es una cita que se va a otra clínica",
     "description": "IAEVA contesta tu WhatsApp al instante, a cualquier hora, y convierte esas conversaciones en citas. Pide confirmación a quien podría faltar, rellena los horarios que se cancelan y cada lunes te dice cuánto te ha hecho ganar.",
-    "cta_primary": "Probar 7 días gratis",
+    "cta_primary": "Probar 14 días gratis",
     "cta_secondary": "Calcula cuánto estás perdiendo",
-    "trust_line": "7 días gratis, sin tarjeta y sin permanencia. Se conecta a tu WhatsApp Business en unos minutos.",
+    "trust_line": "14 días gratis y sin permanencia: si cancelas antes de que termine la prueba, no pagas nada. Se conecta a tu WhatsApp Business en unos minutos.",
     "attention": "Atención",
     "attention_subtitle": "24/7"
   },
@@ -76,7 +76,7 @@
         "description": "Un resumen en tu WhatsApp con las citas reservadas, las que llegaron con la clínica cerrada y los horarios cancelados que se volvieron a ocupar, con su valor en tu moneda."
       }
     },
-    "cta": "Empezar mis 7 días gratis"
+    "cta": "Empezar mis 14 días gratis"
   },
   "vapi_voice": {
     "badge": "Voz IA · próximamente",
@@ -110,11 +110,11 @@
     "disclaimer": "* La demo es una simulación. La velocidad y calidad real pueden variar según la conexión."
   },
   "vapi_voice_phone": {
-    "assistant_message1": "Hola, soy el asistente virtual de Clínica Dental IAEVA. Le llamo para confirmar su cita de mañana a las 10:00 AM.",
-    "assistant_message2": "Perfecto, ¿necesita alguna indicación para llegar o tiene alguna otra pregunta?",
+    "assistant_message1": "Hola, soy el asistente virtual de Clínica Dental IAEVA. Te llamo para confirmar tu cita de mañana a las 10:00 AM.",
+    "assistant_message2": "Perfecto, ¿necesitas alguna indicación para llegar o tienes alguna otra pregunta?",
     "assistant_message3": "Entiendo. Tenemos estacionamiento gratuito justo enfrente de la clínica.",
-    "assistant_message4": "¿Hay algo más en lo que pueda ayudarle hoy?",
-    "assistant_message5": "Excelente. ¡Nos vemos mañana! Que tenga un buen día.",
+    "assistant_message4": "¿Hay algo más en lo que pueda ayudarte hoy?",
+    "assistant_message5": "Excelente. ¡Nos vemos mañana! Que tengas un buen día.",
     "user_message1": "Hola, sí, confirmo la asistencia.",
     "user_message2": "¿Tienen estacionamiento?",
     "user_message3": "No, eso es todo, gracias.",
@@ -168,7 +168,7 @@
       "benefit4_description": "Cualquiera toma la conversación desde la bandeja compartida."
     },
     "cta_title": "Pruébalo con tu propio WhatsApp",
-    "cta_description": "7 días gratis, sin permanencia.",
+    "cta_description": "14 días gratis, sin permanencia.",
     "cta_button": "Empezar la prueba"
   },
   "whatsapp": {
@@ -225,10 +225,10 @@
   "cta": {
     "badge": "Empieza hoy",
     "title": "Mañana alguien escribirá a tu clínica a las 23:40. ¿Quién le va a responder?",
-    "description": "Conecta tu WhatsApp hoy y deja que IAEVA conteste, reserve y rellene tu agenda desde esta misma noche. Tienes 7 días para comprobarlo con tus propios números.",
-    "primary_button": "Probar 7 días gratis",
+    "description": "Conecta tu WhatsApp hoy y deja que IAEVA conteste, reserve y rellene tu agenda desde esta misma noche. Tienes 14 días para comprobarlo con tus propios números.",
+    "primary_button": "Probar 14 días gratis",
     "secondary_button": "Calcula cuánto estás perdiendo",
-    "guarantee": "Sin tarjeta y sin permanencia. Si no te convence, no pagas nada.",
+    "guarantee": "Sin permanencia. Si cancelas durante la prueba, no pagas nada.",
     "founders": "Las primeras {{slots}} clínicas tienen un {{pct}} % de descuento de por vida."
   },
   "footer": {
@@ -262,20 +262,20 @@
   "faq": {
     "badge": "Preguntas frecuentes",
     "subtitle": "FAQ",
-    "title": "Resolvemos sus dudas",
+    "title": "Resolvemos tus dudas",
     "description": "Lo que más nos preguntan las clínicas antes de empezar.",
     "question1": "¿IAEVA sustituye a mi recepcionista?",
     "answer1": "No. IAEVA se encarga del WhatsApp para que tu recepción dedique toda su atención a los pacientes que están en la clínica. Lo que necesita a una persona se lo pasa a tu equipo al momento.",
     "question2": "¿Se conecta con mi programa de gestión?",
     "answer2": "Sí. IAEVA tiene una API pública y webhooks: tu proveedor de software puede sincronizar citas en los dos sentidos o marcar solo los huecos ocupados. También funciona con Google Calendar y calendarios ICS.",
     "question3": "¿Cuánto tarda en estar funcionando?",
-    "answer3": "Normalmente una tarde. Conectas WhatsApp, pegas la dirección de tu web para que IAEVA cargue tus servicios, revisas los horarios y el asistente empieza a atender. Tienes 7 días de prueba gratis.",
+    "answer3": "Normalmente una tarde. Conectas WhatsApp, pegas la dirección de tu web para que IAEVA cargue tus servicios, revisas los horarios y el asistente empieza a atender. Tienes 14 días de prueba gratis.",
     "question4": "¿Mis pacientes sabrán que hablan con una IA?",
     "answer4": "Sí, siempre. El primer mensaje dice que es un asistente con IA y ofrece hablar con una persona, y si el paciente pregunta, lo confirma. Es lo que exige el artículo 50 del AI Act y la clínica no puede desactivarlo.",
     "question5": "¿Qué pasa si la IA no sabe responder?",
     "answer5": "Pasa la conversación a tu equipo al momento, con todo lo que se habló hasta ahí. Recepción la ve en la bandeja y responde desde el mismo WhatsApp.",
-    "more_questions": "¿No encuentra su respuesta?",
-    "contact_button": "Probar 7 días gratis",
+    "more_questions": "¿No encuentras tu respuesta?",
+    "contact_button": "Probar 14 días gratis",
     "question6": "¿En qué países está disponible?",
     "answer6": "En España, México, Colombia, Argentina, Chile, República Dominicana, Perú, Ecuador, Guatemala, Honduras, El Salvador, Costa Rica, Panamá, Paraguay y Uruguay. En cada país se aplica su ley de protección de datos, y en España además el RGPD y el AI Act.",
     "question7": "¿Cuánto cuesta?",
@@ -287,12 +287,14 @@
     "question10": "¿Puedo gestionar la agenda sin abrir el panel?",
     "answer10": "Sí. Si lo activas en Ajustes, escribes a IAEVA desde tu WhatsApp para ver la agenda, bloquear horas, cancelar o mover citas. Antes de cambiar nada te pide confirmación, y al paciente le avisa solo.",
     "question11": "¿Voy a molestar a mis pacientes con mensajes?",
-    "answer11": "No. Los recordatorios y confirmaciones son parte del servicio. Los avisos de revisión solo llegan a quien dio permiso, respetan las horas de silencio y cualquiera puede darse de baja respondiendo BAJA."
+    "answer11": "No. Los recordatorios y confirmaciones son parte del servicio. Los avisos de revisión solo llegan a quien dio permiso, respetan las horas de silencio y cualquiera puede darse de baja respondiendo BAJA.",
+    "question12": "¿Por qué piden la tarjeta para la prueba?",
+    "answer12": "Para que tu asistente siga atendiendo sin cortes cuando termine la prueba. Durante los 14 días no se cobra nada y puedes cancelar desde tu panel cuando quieras; si cancelas antes de que termine, no pagas. Si no cancelas, se cobra el plan que elegiste, mensual o anual."
   },
   "customer_service": {
     "badge": "Servicio al cliente",
     "title": "Atención de primer nivel",
-    "description": "Soporte técnico dedicado para garantizar que su clínica nunca se detenga."
+    "description": "Soporte técnico dedicado para que tu clínica nunca se detenga."
   },
   "floating_chat": {
     "always_available": "Siempre disponible",

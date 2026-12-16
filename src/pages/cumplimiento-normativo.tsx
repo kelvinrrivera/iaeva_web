@@ -161,7 +161,7 @@ const CumplimientoNormativo = () => {
               href={SIGNUP_URL}
               className="mt-8 inline-block rounded-full bg-iaeva-blue-dark px-7 py-3 font-semibold text-white hover:bg-iaeva-blue"
             >
-              Probar 7 días gratis
+              Probar 14 días gratis
             </a>
           </div>
         </section>

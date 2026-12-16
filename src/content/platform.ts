@@ -152,8 +152,13 @@ export const COMPLIANCE_DISCLAIMER =
 
 // ── Planes ──────────────────────────────────────────────────────────────────
 
-export const TRIAL_DAYS = 7;
-export const ANNUAL_DISCOUNT_PCT = 20;
+/** Copia de la app: 14 días con tarjeta y cobro automático al terminar (D-17). */
+export const TRIAL_DAYS = 14;
+/** El anual son 10 cuotas: 2 meses gratis (`lib/billing/pricing.ts` de la app). */
+export const ANNUAL_FREE_MONTHS = 2;
+export const annualPrice = (monthlyUsd: number) => monthlyUsd * (12 - ANNUAL_FREE_MONTHS);
+export const annualMonthlyEquivalent = (monthlyUsd: number) =>
+  Math.round((annualPrice(monthlyUsd) / 12) * 100) / 100;
 export const FOUNDERS = { slots: 25, discountPct: 50 };
 
 export interface Plan {
@@ -215,4 +220,4 @@ export const PLANS: Plan[] = [
 export const DEVELOPERS_URL = 'https://app.iaeva.com/developers';
 
 /** Preguntas de la home (faq.question1..N en el locale): las usan el FAQ y su FAQPage. */
-export const FAQ_KEYS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+export const FAQ_KEYS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];

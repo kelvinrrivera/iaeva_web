@@ -55,8 +55,10 @@ del equipo. Es una decisión de producto, no una limitación técnica.
 
 ## Precios
 
-Precios en USD al mes, sin permanencia, 7 días de prueba gratis, 20 % de descuento
-en pago anual. Los mensajes de WhatsApp los factura Meta aparte.
+Precios en USD al mes, sin permanencia. 14 días de prueba gratis: se pide la tarjeta al
+empezar y el cobro es automático al terminar la prueba si no se cancela. El pago anual son
+10 cuotas (2 meses gratis): 390, 790 y 1.490 USD al año. Los mensajes de WhatsApp los
+factura Meta aparte.
 
 - Consulta: 39 USD
 - Clínica: 79 USD

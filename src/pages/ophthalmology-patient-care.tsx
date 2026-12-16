@@ -29,7 +29,7 @@ const OphthalmologyPatientCare = () => {
     },
     {
       question: "¿Se integra IAEVA con sistemas de gestión oftalmológica?",
-      answer: "IAEVA puede funcionar de forma independiente con su propio sistema de gestión de citas o, si lo prefiere, integrarse con su sistema existente. Cada caso se evalúa individualmente para garantizar la máxima seguridad de datos y confidencialidad según las normativas sanitarias."
+      answer: "IAEVA puede funcionar de forma independiente con tu propio sistema de gestión de citas o, si lo prefieres, integrarse con tu sistema existente. Cada caso se evalúa individualmente para garantizar la máxima seguridad de datos y confidencialidad según las normativas sanitarias."
     }
   ]);
   
@@ -43,7 +43,7 @@ const OphthalmologyPatientCare = () => {
     <PageLayout>
       <SEOHead 
         title="👁️ Atención oftalmológica al paciente | IAEVA"
-        description="🤖 Optimice su clínica oftalmológica con nuestro asistente virtual. Reduzca ausencias, automatice seguimientos post-cirugía y mejore la experiencia del paciente."
+        description="🤖 Optimiza tu clínica oftalmológica con nuestro asistente virtual. Reduce ausencias, automatiza seguimientos post-cirugía y mejora la experiencia del paciente."
         canonicalUrl="/ophthalmology-patient-care"
         keywords="gestión clínica oftalmológica, software oftalmología, asistente virtual oftalmología, reducción ausencias pacientes, seguimiento post-cirugía ocular, recordatorios colirios, gestión citas oftalmólogo"
         structuredData={[organizationSchema, faqData]}
@@ -62,8 +62,8 @@ const OphthalmologyPatientCare = () => {
               Atención oftalmológica al paciente
             </h1>
             <p className="text-xl text-gray-600 mb-8">
-              Optimice la gestión de su clínica oftalmológica, reduzca las ausencias y 
-              mejore el seguimiento post-tratamiento con nuestro asistente virtual especializado.
+              Optimiza la gestión de tu clínica oftalmológica, reduce las ausencias y 
+              mejora el seguimiento post-tratamiento con nuestro asistente virtual especializado.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <CTAButton 
@@ -243,7 +243,7 @@ const OphthalmologyPatientCare = () => {
             <h2 className="text-3xl font-bold mb-6">Flexibilidad en la gestión de citas</h2>
             <p className="text-lg text-gray-600">
               IAEVA ofrece una solución flexible que puede funcionar de forma independiente 
-              o adaptarse a su sistema actual, garantizando siempre la máxima seguridad de datos.
+              o adaptarse a tu sistema actual, garantizando siempre la máxima seguridad de datos.
             </p>
           </div>
           
@@ -256,7 +256,7 @@ const OphthalmologyPatientCare = () => {
               </p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-sm">
-              <h3 className="font-semibold text-lg mb-3">Integración con su sistema actual</h3>
+              <h3 className="font-semibold text-lg mb-3">Integración con tu sistema actual</h3>
               <p className="text-gray-600">
                 Para centros con sistemas propios, evaluamos caso por caso las posibilidades
                 de integración, priorizando la confidencialidad y seguridad de datos de pacientes.
@@ -273,7 +273,7 @@ const OphthalmologyPatientCare = () => {
             <div className="md:flex">
               <div className="md:w-1/2 bg-gradient-to-br from-blue-600 to-purple-600 p-12 text-white">
                 <div className="text-2xl font-bold mb-4">Análisis del sector</div>
-                <h3 className="text-3xl font-bold mb-6">Su clínica oftalmológica con IAEVA</h3>
+                <h3 className="text-3xl font-bold mb-6">Tu clínica oftalmológica con IAEVA</h3>
                 <ul className="space-y-4">
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
@@ -316,9 +316,9 @@ const OphthalmologyPatientCare = () => {
       {/* CTA Final */}
       <section className="py-16 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-6">Eleve su clínica oftalmológica al siguiente nivel</h2>
+          <h2 className="text-3xl font-bold mb-6">Lleva tu clínica oftalmológica al siguiente nivel</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Descubra cómo IAEVA puede transformar la gestión de su centro oftalmológico, 
+            Descubre cómo IAEVA puede transformar la gestión de tu centro oftalmológico, 
             reducir ausencias y mejorar la adherencia a los tratamientos.
           </p>
           <CTAButton 

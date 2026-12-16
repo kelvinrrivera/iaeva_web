@@ -49,7 +49,7 @@ export const post: Post = {
 </ul>
 
 <h2 id="iaeva">IAEVA</h2>
-<p>IAEVA es un asistente virtual con IA para el WhatsApp de clínicas: da citas, envía recordatorios, gestiona la lista de espera y pasa a tu equipo lo que necesita una persona. Disponible en España, México, Colombia, Argentina, Chile y República Dominicana. <a href="https://app.iaeva.com/signup">Pruébalo 7 días gratis</a>.</p>
+<p>IAEVA es un asistente virtual con IA para el WhatsApp de clínicas: da citas, envía recordatorios, gestiona la lista de espera y pasa a tu equipo lo que necesita una persona. Disponible en 15 países de habla hispana. <a href="https://app.iaeva.com/signup">Pruébalo 14 días gratis</a>.</p>
 `,
   faqs: [
     {

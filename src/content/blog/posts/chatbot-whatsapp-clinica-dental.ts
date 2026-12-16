@@ -55,7 +55,7 @@ export const post: Post = {
   <li>Huecos de cancelación recuperados con la lista de espera.</li>
   <li>Conversaciones que terminan en una persona, y por qué.</li>
 </ul>
-<p>IAEVA es un asistente de WhatsApp para clínicas que hace todo lo anterior. Puedes verlo aplicado a odontología en la página de <a href="/dental-clinic-assistant">asistente para clínicas dentales</a> o <a href="https://app.iaeva.com/signup">probarlo 7 días gratis</a>.</p>
+<p>IAEVA es un asistente de WhatsApp para clínicas que hace todo lo anterior. Puedes verlo aplicado a odontología en la página de <a href="/dental-clinic-assistant">asistente para clínicas dentales</a> o <a href="https://app.iaeva.com/signup">probarlo 14 días gratis</a>.</p>
 `,
   faqs: [
     {

@@ -105,7 +105,7 @@ const GuiaEficienciaClinica = () => {
                     <ul className="list-disc pl-5 space-y-2 text-sm">
                         <li>¿Dónde se alojan físicamente los datos y bajo qué jurisdicción?</li>
                         <li>¿Cómo garantizan el cumplimiento RGPD/LOPD con documentación?</li>
-                        <li>¿Quién tiene acceso a los datos dentro de su organización?</li>
+                        <li>¿Quién tiene acceso a los datos dentro de tu organización?</li>
                     </ul>
                 </div>
             </section>

@@ -29,7 +29,7 @@ const MedicalTools = () => {
     },
     {
       question: "¿Puedo integrar estas herramientas médicas en mi sitio web o aplicación?",
-      answer: "Sí, IAEVA ofrece opciones de integración para clínicas, hospitales y profesionales sanitarios que deseen incluir estas herramientas en sus propias plataformas digitales. Contacte con nuestro equipo para obtener información sobre API, widgets y opciones de personalización disponibles."
+      answer: "Sí, IAEVA ofrece opciones de integración para clínicas, hospitales y profesionales sanitarios que deseen incluir estas herramientas en sus propias plataformas digitales. Escribe a nuestro equipo para obtener información sobre API, widgets y opciones de personalización disponibles."
     }
   ]);
   
@@ -194,7 +194,7 @@ const MedicalTools = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Calculadora de dosis</h3>
               <p className="text-gray-600 mb-4">
-                Calcule dosis de medicamentos según peso, edad y parámetros clínicos 
+                Calcula dosis de medicamentos según peso, edad y parámetros clínicos 
                 del paciente. Especialmente útil para pediatría y geriatría.
               </p>
               <CTAButton 
@@ -284,7 +284,7 @@ const MedicalTools = () => {
             <h2 className="text-3xl font-bold text-center mb-6">Para profesionales y centros sanitarios</h2>
             <p className="text-xl text-center text-gray-600 mb-10">
               Ofrecemos soluciones de integración para incorporar nuestras herramientas 
-              en sus plataformas digitales y sistemas sanitarios.
+              en tus plataformas digitales y sistemas sanitarios.
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -298,7 +298,7 @@ const MedicalTools = () => {
                 <h3 className="text-xl font-semibold mb-3">Integración en sitios web</h3>
                 <p className="text-gray-600 mb-4">
                   Widgets personalizables para incluir nuestras calculadoras y herramientas 
-                  en su página web o portal del paciente, manteniendo su imagen corporativa.
+                  en tu página web o portal del paciente, manteniendo tu imagen corporativa.
                 </p>
               </motion.div>
               
@@ -311,7 +311,7 @@ const MedicalTools = () => {
               >
                 <h3 className="text-xl font-semibold mb-3">API para software médico</h3>
                 <p className="text-gray-600 mb-4">
-                  Conecte su sistema de gestión sanitaria directamente con nuestras 
+                  Conecta tu sistema de gestión sanitaria directamente con nuestras 
                   herramientas a través de nuestra API segura y documentada.
                 </p>
               </motion.div>
@@ -326,7 +326,7 @@ const MedicalTools = () => {
                 <h3 className="text-xl font-semibold mb-3">Personalización avanzada</h3>
                 <p className="text-gray-600 mb-4">
                   Desarrollo de herramientas a medida según las necesidades específicas 
-                  de su especialidad médica o centro sanitario.
+                  de tu especialidad médica o centro sanitario.
                 </p>
               </motion.div>
               
@@ -340,7 +340,7 @@ const MedicalTools = () => {
                 <h3 className="text-xl font-semibold mb-3">Soporte especializado</h3>
                 <p className="text-gray-600 mb-4">
                   Asesoramiento técnico y médico para la implementación y uso óptimo 
-                  de nuestras herramientas en su entorno profesional.
+                  de nuestras herramientas en tu entorno profesional.
                 </p>
               </motion.div>
             </div>

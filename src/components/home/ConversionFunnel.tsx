@@ -1,4 +1,5 @@
 // Nuevo archivo: src/components/home/ConversionFunnel.tsx
+import { TRIAL_DAYS } from '@/content/platform';
 import React from 'react';
 import { SIGNUP_URL } from '@/config/app-urls';
 import CTAButton from '@/components/shared/CTAButton';
@@ -104,10 +105,10 @@ const ConversionFunnel = () => {
 
         <div className="text-center">
           <p className="text-gray-600 dark:text-gray-300 mb-6">
-            Más de 200 centros médicos ya han mejorado su atención al paciente con IAEVA
+            Pruébalo con el WhatsApp de tu clínica: {TRIAL_DAYS} días gratis, sin permanencia.
           </p>
           <CTAButton
-            text="Solicita tu demo personalizada"
+            text={`Probar ${TRIAL_DAYS} días gratis`}
             path={SIGNUP_URL}
             variant="primary"
             className="px-8 py-4 text-lg"

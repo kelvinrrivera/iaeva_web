@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { SIGNUP_URL } from '@/config/app-urls';
+import { PLANS, annualPrice } from '@/content/platform';
 import { ArrowRight, Calculator, BarChart3, DollarSign, Clock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -146,37 +147,11 @@ const ROICalculator = () => {
       const reducedNoShows = currentNoShows * improvementFactors.noShowReduction;
       const noShowSavings = reducedNoShows * formData.appointmentValue;
       
-      // Estimación de costo anual de IAEVA (basado en tipo de establecimiento)
-      let annualCost = 0;
-      switch(formData.establishmentType) {
-        case 'clinic':
-          annualCost = 5000 + (formData.providerCount * 500);
-          break;
-        case 'hospital':
-          annualCost = 10000 + (formData.providerCount * 400);
-          break;
-        case 'laboratory':
-          annualCost = 4000 + (formData.providerCount * 450);
-          break;
-        case 'dental':
-          annualCost = 4500 + (formData.providerCount * 475);
-          break;
-        case 'oncology':
-          annualCost = 8000 + (formData.providerCount * 550);
-          break;
-        case 'surgery':
-          annualCost = 6000 + (formData.providerCount * 525);
-          break;
-        case 'rehabilitation':
-          annualCost = 4200 + (formData.providerCount * 460);
-          break;
-        case 'imaging':
-          annualCost = 7000 + (formData.providerCount * 500);
-          break;
-        default:
-          annualCost = 4500 + (formData.providerCount * 475);
-      }
-      
+      // Coste anual de IAEVA con los precios reales, pagando el año (10 cuotas): el plan
+      // depende del número de profesionales (Consulta 1, Clínica hasta 5, Centro más).
+      const plan = formData.providerCount <= 1 ? PLANS[0] : formData.providerCount <= 5 ? PLANS[1] : PLANS[2];
+      const annualCost = annualPrice(plan.usd);
+
       // Cálculo de ROI
       const totalSavings = timeSavingsValue + noShowSavings;
       const netSavings = totalSavings - annualCost;
@@ -539,7 +514,7 @@ const ROICalculator = () => {
                       </div>
                       <div className="md:col-span-2">
                         <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
-                          {t('lead_form.organization', 'Nombre de su')} {getEstablishmentTitle()}
+                          {t('lead_form.organization', 'Nombre de tu')} {getEstablishmentTitle()}
                         </label>
                         <input
                           type="text"
@@ -589,11 +564,11 @@ const ROICalculator = () => {
               <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg text-sm text-gray-600 dark:text-gray-400">
                 <p className="mb-2 font-medium">{t('disclaimer.title', 'Descargo de responsabilidad:')}</p>
                 <p>
-                  {t('disclaimer.text1', 'Esta calculadora de ROI proporciona una estimación basada en promedios del sector y resultados típicos observados en organizaciones de salud similares. Los resultados reales pueden variar dependiendo de su implementación específica, procesos organizativos y otros factores.')}
+                  {t('disclaimer.text1', 'Esta calculadora de ROI proporciona una estimación basada en promedios del sector y resultados típicos observados en organizaciones de salud similares. Los resultados reales pueden variar dependiendo de tu implementación concreta, procesos organizativos y otros factores.')}
                 </p>
                 <p className="mt-2">
-                  {t('disclaimer.text2', 'Para un análisis de ROI personalizado adaptado a su situación única, por favor')}{' '}
-                  <a href={SIGNUP_URL} className="text-iaeva-blue hover:underline">{t('disclaimer.contact_us', 'contáctenos')}</a>{' '}
+                  {t('disclaimer.text2', 'Para un análisis de ROI personalizado adaptado a tu caso,')}{' '}
+                  <a href={SIGNUP_URL} className="text-iaeva-blue hover:underline">{t('disclaimer.contact_us', 'escríbenos')}</a>{' '}
                   {t('disclaimer.text3', 'para una consulta con uno de nuestros expertos en eficiencia sanitaria.')}
                 </p>
               </div>

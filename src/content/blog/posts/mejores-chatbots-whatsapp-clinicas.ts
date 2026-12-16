@@ -67,7 +67,7 @@ export const post: Post = {
 </ul>
 
 <h2 id="iaeva">Dónde encaja IAEVA</h2>
-<p>IAEVA es un asistente de WhatsApp con IA para clínicas, disponible en España, México, Colombia, Argentina, Chile y República Dominicana. Cumple los diez criterios de la lista; el precio va de 39 a 149 USD al mes y se puede <a href="https://app.iaeva.com/signup">probar 7 días gratis</a> con tu propio número. Si buscas más contexto, empieza por la <a href="/blog/whatsapp-para-clinicas">guía de WhatsApp para clínicas</a>.</p>
+<p>IAEVA es un asistente de WhatsApp con IA para clínicas, disponible en 15 países de habla hispana. Cumple los diez criterios de la lista; el precio va de 39 a 149 USD al mes y se puede <a href="https://app.iaeva.com/signup">probar 14 días gratis</a> con tu propio número. Si buscas más contexto, empieza por la <a href="/blog/whatsapp-para-clinicas">guía de WhatsApp para clínicas</a>.</p>
 `,
   faqs: [
     {

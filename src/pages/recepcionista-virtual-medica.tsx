@@ -30,7 +30,7 @@ const RecepcionistaVirtualMedica = () => {
         },
         {
             question: "¿Tengo que pagar permanencia?",
-            answer: "No. Tienes 7 días de prueba gratis y después puedes cancelar cuando quieras."
+            answer: "No. Tienes 14 días de prueba gratis y después puedes cancelar cuando quieras."
         }
     ];
 
@@ -95,7 +95,7 @@ const RecepcionistaVirtualMedica = () => {
                             <div className="flex flex-col sm:flex-row gap-4 pt-4">
                                 <a href={SIGNUP_URL}>
                                     <Button size="lg" className="button-primary h-14 text-lg w-full sm:w-auto shadow-button">
-                                        Probar 7 días gratis
+                                        Probar 14 días gratis
                                     </Button>
                                 </a>
                                 <Link to="/calculadora-roi">
@@ -219,7 +219,7 @@ const RecepcionistaVirtualMedica = () => {
                             <div className="text-gray-400 font-medium">España y Latinoamérica</div>
                         </div>
                         <div className="p-4">
-                            <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-iaeva-blue to-iaeva-teal mb-2">7 días</div>
+                            <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-iaeva-blue to-iaeva-teal mb-2">14 días</div>
                             <div className="text-gray-400 font-medium">De prueba gratis</div>
                         </div>
                         <div className="p-4">
@@ -241,7 +241,7 @@ const RecepcionistaVirtualMedica = () => {
                         <div className="relative z-10 max-w-2xl mx-auto space-y-8">
                             <h2 className="text-3xl md:text-4xl font-bold text-white">¿Listo para transformar tu recepción?</h2>
                             <p className="text-white/90 text-lg">
-                                Conecta tu WhatsApp y pruébalo 7 días gratis, sin permanencia.
+                                Conecta tu WhatsApp y pruébalo 14 días gratis, sin permanencia.
                             </p>
                             <div className="flex flex-col sm:flex-row justify-center gap-4">
                                 <a href={SIGNUP_URL}>

@@ -744,7 +744,7 @@ const UnitConverter = () => {
           <div className="flex items-start">
             <Info className="h-5 w-5 text-blue-500 flex-shrink-0 mr-2 mt-0.5" />
             <p className="text-sm text-blue-700">
-              {t('unit_converter.helper_text', 'Seleccione primero una categoría y subcategoría para ver las unidades disponibles para conversión. Las unidades mostradas siempre son compatibles para la conversión.')}
+              {t('unit_converter.helper_text', 'Selecciona primero una categoría y subcategoría para ver las unidades disponibles para conversión. Las unidades mostradas siempre son compatibles para la conversión.')}
             </p>
           </div>
         </div>
