@@ -6,7 +6,7 @@ import { Phone, Check, Clock, ShieldCheck, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/shared/SEOHead";
 import { organizationSchema, socialProfiles } from "@/lib/schema";
-import { PLANS } from "@/content/platform";
+import { PLANS, MARKETS } from "@/content/platform";
 import { motion } from "framer-motion";
 import FAQSection from "@/components/shared/FAQSection";
 
@@ -215,7 +215,7 @@ const RecepcionistaVirtualMedica = () => {
                 <div className="container mx-auto px-4 relative z-10">
                     <div className="grid md:grid-cols-3 gap-12 text-center divide-y md:divide-y-0 md:divide-x divide-white/10">
                         <div className="p-4">
-                            <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-iaeva-blue to-iaeva-teal mb-2">6 países</div>
+                            <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-iaeva-blue to-iaeva-teal mb-2">{MARKETS.length} países</div>
                             <div className="text-gray-400 font-medium">España y Latinoamérica</div>
                         </div>
                         <div className="p-4">

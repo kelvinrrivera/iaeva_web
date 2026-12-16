@@ -9,10 +9,10 @@
  * Regla: nada de «certificado» ni «100 % conforme». La revisión jurídica por país está
  * pendiente; lo que se publica es cómo está diseñado el producto.
  *
- * Revisado: 2026-12-13.
+ * Revisado: 2026-12-16.
  */
 
-export const LAST_REVIEWED = '2026-12-13';
+export const LAST_REVIEWED = '2026-12-16';
 
 export interface Market {
   code: string;
@@ -60,6 +60,54 @@ export const MARKETS: Market[] = [
     code: 'DO',
     name: 'República Dominicana',
     laws: ['Ley 172-13 de Protección de Datos de Carácter Personal'],
+  },
+  {
+    code: 'PE',
+    name: 'Perú',
+    laws: ['Ley 29733 de Protección de Datos Personales'],
+  },
+  {
+    code: 'EC',
+    name: 'Ecuador',
+    laws: ['Ley Orgánica de Protección de Datos Personales (2021)'],
+  },
+  {
+    code: 'GT',
+    name: 'Guatemala',
+    laws: ['Constitución Política de la República de Guatemala'],
+    note: 'Aún sin ley general de protección de datos: IAEVA aplica las mismas garantías que en el resto de países.',
+  },
+  {
+    code: 'HN',
+    name: 'Honduras',
+    laws: ['Constitución de la República de Honduras'],
+    note: 'Aún sin ley general de protección de datos: IAEVA aplica las mismas garantías que en el resto de países.',
+  },
+  {
+    code: 'SV',
+    name: 'El Salvador',
+    laws: ['Ley para la Protección de Datos Personales (2024)'],
+  },
+  {
+    code: 'CR',
+    name: 'Costa Rica',
+    laws: ['Ley 8968 de Protección de la Persona frente al Tratamiento de sus Datos Personales'],
+  },
+  {
+    code: 'PA',
+    name: 'Panamá',
+    laws: ['Ley 81 de 2019 sobre Protección de Datos Personales'],
+  },
+  {
+    code: 'PY',
+    name: 'Paraguay',
+    laws: ['Ley 7593/2025 de Protección de Datos Personales'],
+    note: 'La ley está en periodo de adaptación hasta su plena vigencia, prevista para finales de 2027.',
+  },
+  {
+    code: 'UY',
+    name: 'Uruguay',
+    laws: ['Ley 18.331 de Protección de Datos Personales'],
   },
 ];
 

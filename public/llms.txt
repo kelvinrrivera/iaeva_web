@@ -3,7 +3,8 @@
 > Asistente de WhatsApp con inteligencia artificial para clínicas y centros de salud.
 > Da, cambia y cancela citas 24/7, envía recordatorios, gestiona la lista de espera
 > y pasa la conversación a una persona del equipo cuando hace falta. Disponible en
-> España, México, Colombia, Argentina, Chile y República Dominicana.
+> España, México, Colombia, Argentina, Chile, República Dominicana, Perú, Ecuador,
+> Guatemala, Honduras, El Salvador, Costa Rica, Panamá, Paraguay y Uruguay.
 
 IAEVA gestiona **agenda y recepción**. No diagnostica, no prescribe ni hace triaje:
 ante una consulta clínica o una posible urgencia pasa la conversación a una persona
@@ -45,7 +46,10 @@ del equipo. Es una decisión de producto, no una limitación técnica.
 - La clínica es responsable del tratamiento; IAEVA actúa como encargado.
 - Leyes por país: RGPD y LOPDGDD (España); LFPDPPP de 2025 (México); Ley 1581 de 2012
   (Colombia); Ley 25.326 (Argentina); Ley 19.628, con preparación para la Ley 21.719
-  (Chile); Ley 172-13 (República Dominicana).
+  (Chile); Ley 172-13 (República Dominicana); Ley 29733 (Perú); LOPDP de 2021 (Ecuador);
+  Ley para la Protección de Datos Personales de 2024 (El Salvador); Ley 8968 (Costa Rica);
+  Ley 81 de 2019 (Panamá); Ley 7593/2025 (Paraguay); Ley 18.331 (Uruguay). Guatemala y
+  Honduras aún no tienen ley general de protección de datos.
 - Detalle: https://iaeva.com/cumplimiento-normativo
 - La información es descriptiva y no constituye asesoramiento jurídico.
 
