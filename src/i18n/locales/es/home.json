@@ -1,19 +1,19 @@
 {
   "meta": {
-    "title": "IAEVA · Asistente de WhatsApp con IA para clínicas",
-    "description": "Asistente de WhatsApp con IA para clínicas: da citas 24/7, envía recordatorios, avisa de que es una IA y pasa la conversación a tu equipo cuando hace falta.",
+    "title": "IAEVA · El asistente de WhatsApp que llena la agenda de tu clínica",
+    "description": "IAEVA responde el WhatsApp de tu clínica al instante, reserva citas, confirma a quien podría faltar y rellena los horarios cancelados. 7 días gratis, sin tarjeta.",
     "siteName": "IAEVA",
-    "tagline": "Agenda, recordatorios y lista de espera por WhatsApp, con una persona siempre disponible.",
-    "benefits": "Disponible en España, México, Colombia, Argentina, Chile y República Dominicana.",
+    "tagline": "Responde, reserva, confirma y rellena tu agenda por WhatsApp, con tu equipo siempre al mando.",
+    "benefits": "Disponible en 15 países de habla hispana.",
     "keywords": "asistente whatsapp clínica, agenda citas whatsapp, recordatorios pacientes whatsapp, reducir ausencias clínica, chatbot clínica dental, recepcionista virtual, AI Act chatbot clínica"
   },
   "hero": {
     "badge": "Nueva Generación",
-    "title": "Asistente virtual IA para automatizar citas médicas sin perder el control humano",
-    "description": "Tu WhatsApp agenda citas, confirma y recuerda, sin que nadie del equipo tenga que estar pendiente. Tú supervisas desde una bandeja compartida y tomas el control cuando quieras.",
+    "title": "Cada mensaje sin responder es una cita que se va a otra clínica",
+    "description": "IAEVA contesta tu WhatsApp al instante, a cualquier hora, y convierte esas conversaciones en citas. Pide confirmación a quien podría faltar, rellena los horarios que se cancelan y cada lunes te dice cuánto te ha hecho ganar.",
     "cta_primary": "Probar 7 días gratis",
-    "cta_secondary": "Calcular lo que te ahorra",
-    "trust_line": "7 días gratis, sin tarjeta. Se conecta a tu WhatsApp Business en unos minutos.",
+    "cta_secondary": "Calcula cuánto estás perdiendo",
+    "trust_line": "7 días gratis, sin tarjeta y sin permanencia. Se conecta a tu WhatsApp Business en unos minutos.",
     "attention": "Atención",
     "attention_subtitle": "24/7"
   },
@@ -41,35 +41,42 @@
     }
   },
   "features": {
-    "badge": "Gestión Integral",
-    "heading": "Lo que hace por tu clínica",
-    "description": "Tu WhatsApp pasa a ocuparse de la agenda, y tu equipo ve todo lo que ocurre.",
+    "badge": "Cómo lo arregla IAEVA",
+    "heading": "IAEVA cierra cada fuga mientras tú atiendes",
+    "description": "No es un chatbot que contesta preguntas. Es un asistente que trabaja tu agenda de principio a fin y deja a tu equipo al mando.",
     "items": {
       "ai": {
-        "title": "Agenda por WhatsApp",
-        "description": "El asistente responde, propone huecos reales de tu calendario y agenda la cita. Siempre dice que es un asistente, nunca se hace pasar por una persona."
+        "pain": "Mensajes fuera de horario",
+        "title": "Responde en segundos, de día y de noche",
+        "description": "Entiende qué necesita el paciente, le ofrece horarios reales de tu agenda y deja la cita reservada. Siempre dice que es un asistente y pasa a tu equipo lo que no le toca."
       },
       "appointments": {
-        "title": "Recordatorios y confirmaciones",
-        "description": "Avisos antes de cada cita, con el horario que tú marques y respetando las horas de silencio. Quien confirma o cancela lo hace desde el mismo chat."
+        "pain": "Cancelaciones de última hora",
+        "title": "Rellena solo los horarios que se liberan",
+        "description": "En cuanto alguien cancela, ofrece ese horario a quien estaba en lista de espera o quería adelantar su cita. El primero que acepta se lo queda, sin que tu equipo haga una sola llamada."
       },
       "omnichannel": {
-        "title": "Bandeja compartida",
-        "description": "Recepción ve todas las conversaciones, toma el control cuando hace falta y se lo devuelve al asistente al terminar. Con notas internas que el paciente no ve."
+        "pain": "Pacientes que no se presentan",
+        "title": "Ve venir las ausencias",
+        "description": "Detecta qué citas tienen más riesgo de quedarse vacías, por el historial del paciente y la antelación de la reserva, y le pide confirmación el día antes con un botón. Tú ves el aviso en la agenda."
       },
       "analytics": {
-        "title": "Lista de espera",
-        "description": "Cuando alguien cancela, el hueco se ofrece a quien lo estaba esperando, solo en las franjas que esa persona aceptó."
+        "pain": "Revisiones que nadie recuerda",
+        "title": "Trae de vuelta a quien le toca volver",
+        "description": "Cuando un paciente debe repetir su revisión, IAEVA se lo recuerda por WhatsApp, solo si dio permiso, y le deja reservar en ese mismo momento."
       },
       "integration": {
-        "title": "Seguimientos que no se olvidan",
-        "description": "Una reserva a medias o una ausencia abren una gestión pendiente, con su responsable y su fecha. Nada se queda en «ya lo llamaré»."
+        "pain": "Recepción desbordada",
+        "title": "Tu agenda, desde tu propio WhatsApp",
+        "description": "Escríbele «¿qué tengo mañana?», «bloquea el viernes por la tarde» o «pasa a Laura al jueves». IAEVA lo hace y avisa al paciente, pero antes de tocar nada te pide confirmación."
       },
       "security": {
-        "title": "Resultados a la vista",
-        "description": "Cuántas citas se pidieron, cuántas se agendaron y a cuántas acudieron. Números descriptivos, sin atribuirse méritos que no se pueden demostrar."
+        "pain": "No saber si compensa",
+        "title": "Cada lunes, lo que te ha hecho ganar",
+        "description": "Un resumen en tu WhatsApp con las citas reservadas, las que llegaron con la clínica cerrada y los horarios cancelados que se volvieron a ocupar, con su valor en tu moneda."
       }
-    }
+    },
+    "cta": "Empezar mis 7 días gratis"
   },
   "vapi_voice": {
     "badge": "Voz IA · próximamente",
@@ -123,8 +130,8 @@
   },
   "whatsapp_demo": {
     "badge": "IAEVA en WhatsApp",
-    "heading": "Gestión de citas por chat",
-    "description": "Tus pacientes reservan, cambian y cancelan por el canal que ya usan. El asistente responde al momento y avisa siempre de que es una IA.",
+    "heading": "Así atiende mientras tu recepción descansa",
+    "description": "Tus pacientes reservan, cambian y cancelan por el canal que ya usan cada día. El asistente responde al momento y siempre avisa de que es una IA.",
     "chat_simulation": {
       "online": "En línea",
       "today": "HOY",
@@ -151,14 +158,14 @@
     "step4_description": "Confirma la cita antes de la visita y, si se libera un hueco, avisa a la lista de espera.",
     "benefits_title": "Beneficios clave",
     "benefits": {
-      "benefit1_title": "Respuesta inmediata",
-      "benefit1_description": "0 espera para tus pacientes.",
-      "benefit2_title": "24/7 Activo",
-      "benefit2_description": "Captura pacientes fuera de horario.",
-      "benefit3_title": "Menos absentismo",
-      "benefit3_description": "Recordatorios efectivos que reducen faltas.",
-      "benefit4_title": "Una persona cuando hace falta",
-      "benefit4_description": "Tu equipo toma la conversación desde la bandeja."
+      "benefit1_title": "Respuesta al momento",
+      "benefit1_description": "El paciente no espera a que abráis.",
+      "benefit2_title": "Abierto 24/7",
+      "benefit2_description": "Recoge las citas que llegan de noche y en fin de semana.",
+      "benefit3_title": "Menos sillas vacías",
+      "benefit3_description": "Confirmación el día antes para las citas con más riesgo.",
+      "benefit4_title": "Tu equipo, al mando",
+      "benefit4_description": "Cualquiera toma la conversación desde la bandeja compartida."
     },
     "cta_title": "Pruébalo con tu propio WhatsApp",
     "cta_description": "7 días gratis, sin permanencia.",
@@ -171,20 +178,20 @@
   },
   "how_it_works": {
     "badge": "Proceso simplificado",
-    "heading": "En marcha en una tarde",
-    "description": "Tres pasos, sin instalaciones ni consultoría.",
+    "heading": "Funcionando hoy, no dentro de un mes",
+    "description": "Sin instalaciones, sin consultores y sin formar a nadie.",
     "steps": {
       "step_1": {
         "title": "Conecta tu WhatsApp",
-        "description": "Vinculas el número de la clínica desde el panel y, si quieres, tu Google Calendar o tu programa de gestión."
+        "description": "Vinculas el número de la clínica desde el panel. Si usas Google Calendar o un programa de gestión, también se conecta."
       },
       "step_2": {
-        "title": "Configura servicios y horarios",
-        "description": "Indicas tratamientos, duración, precios, horarios y profesionales. El asistente solo responde con esos datos."
+        "title": "Pega la dirección de tu web",
+        "description": "IAEVA lee tus servicios, duraciones y precios y te los deja preparados. Tú los revisas y añades tus horarios."
       },
       "step_3": {
-        "title": "Empieza a recibir citas",
-        "description": "Los pacientes reservan, cambian o cancelan por WhatsApp. Tu equipo lo ve todo en la bandeja y entra cuando quiere."
+        "title": "Empieza a llenar la agenda",
+        "description": "Desde ese momento responde, reserva, recuerda y recupera horarios. Tu equipo lo ve todo en la bandeja y entra cuando quiere."
       }
     }
   },
@@ -217,11 +224,12 @@
   },
   "cta": {
     "badge": "Empieza hoy",
-    "title": "¿Listo para dejar de perder citas?",
-    "description": "Conecta tu WhatsApp y empieza a agendar hoy mismo. Sin instalaciones, sin formación previa y sin permanencia.",
+    "title": "Mañana alguien escribirá a tu clínica a las 23:40. ¿Quién le va a responder?",
+    "description": "Conecta tu WhatsApp hoy y deja que IAEVA conteste, reserve y rellene tu agenda desde esta misma noche. Tienes 7 días para comprobarlo con tus propios números.",
     "primary_button": "Probar 7 días gratis",
-    "secondary_button": "Calcular lo que te ahorra",
-    "guarantee": "Sin tarjeta. Cancelas cuando quieras."
+    "secondary_button": "Calcula cuánto estás perdiendo",
+    "guarantee": "Sin tarjeta y sin permanencia. Si no te convence, no pagas nada.",
+    "founders": "Las primeras {{slots}} clínicas tienen un {{pct}} % de descuento de por vida."
   },
   "footer": {
     "description": "Transformando la gestión médica con Inteligencia Artificial. Eficiencia para tu clínica, mejor atención para tus pacientes.",
@@ -261,7 +269,7 @@
     "question2": "¿Se conecta con mi programa de gestión?",
     "answer2": "Sí. IAEVA tiene una API pública y webhooks: tu proveedor de software puede sincronizar citas en los dos sentidos o marcar solo los huecos ocupados. También funciona con Google Calendar y calendarios ICS.",
     "question3": "¿Cuánto tarda en estar funcionando?",
-    "answer3": "Normalmente una tarde: conectas WhatsApp, cargas servicios y horarios y el asistente empieza a atender. Tienes 7 días de prueba gratis.",
+    "answer3": "Normalmente una tarde. Conectas WhatsApp, pegas la dirección de tu web para que IAEVA cargue tus servicios, revisas los horarios y el asistente empieza a atender. Tienes 7 días de prueba gratis.",
     "question4": "¿Mis pacientes sabrán que hablan con una IA?",
     "answer4": "Sí, siempre. El primer mensaje dice que es un asistente con IA y ofrece hablar con una persona, y si el paciente pregunta, lo confirma. Es lo que exige el artículo 50 del AI Act y la clínica no puede desactivarlo.",
     "question5": "¿Qué pasa si la IA no sabe responder?",
@@ -269,13 +277,17 @@
     "more_questions": "¿No encuentra su respuesta?",
     "contact_button": "Probar 7 días gratis",
     "question6": "¿En qué países está disponible?",
-    "answer6": "En España, México, Colombia, Argentina, Chile y República Dominicana. En cada país se aplica su ley de protección de datos, y en España además el RGPD y el AI Act.",
+    "answer6": "En España, México, Colombia, Argentina, Chile, República Dominicana, Perú, Ecuador, Guatemala, Honduras, El Salvador, Costa Rica, Panamá, Paraguay y Uruguay. En cada país se aplica su ley de protección de datos, y en España además el RGPD y el AI Act.",
     "question7": "¿Cuánto cuesta?",
     "answer7": "Hay tres planes: Consulta, 39 USD al mes; Clínica, 79 USD; y Centro, 149 USD. Sin permanencia, con 20 % de descuento en el pago anual. Los mensajes de WhatsApp los factura Meta aparte.",
     "question8": "¿La IA da consejos médicos?",
     "answer8": "No. Gestiona citas, horarios y precios. No diagnostica, no recomienda tratamientos ni valora la urgencia: ante cualquier consulta clínica pasa la conversación a tu equipo.",
     "question9": "¿Dónde se guardan los datos de mis pacientes?",
-    "answer9": "En servidores de la Unión Europea, en Irlanda. IAEVA no guarda historia clínica y borra las notas de voz en 24 horas como máximo."
+    "answer9": "En servidores de la Unión Europea, en Irlanda. IAEVA no guarda historia clínica y borra las notas de voz en 24 horas como máximo.",
+    "question10": "¿Puedo gestionar la agenda sin abrir el panel?",
+    "answer10": "Sí. Si lo activas en Ajustes, escribes a IAEVA desde tu WhatsApp para ver la agenda, bloquear horas, cancelar o mover citas. Antes de cambiar nada te pide confirmación, y al paciente le avisa solo.",
+    "question11": "¿Voy a molestar a mis pacientes con mensajes?",
+    "answer11": "No. Los recordatorios y confirmaciones son parte del servicio. Los avisos de revisión solo llegan a quien dio permiso, respetan las horas de silencio y cualquiera puede darse de baja respondiendo BAJA."
   },
   "customer_service": {
     "badge": "Servicio al cliente",
@@ -325,6 +337,60 @@
     "appointment": {
       "date": "Mañana",
       "time": "10:00 AM"
+    }
+  },
+  "pain": {
+    "heading": "Así se vacía una agenda sin que nadie se dé cuenta",
+    "description": "No te faltan pacientes. Los pierdes en lo que pasa entre que alguien te escribe y alguien le contesta.",
+    "items": {
+      "night": {
+        "title": "Te escriben a las 23:40",
+        "text": "Tu recepción ya se fue a casa. El paciente pregunta, nadie responde y por la mañana ya ha reservado en otro sitio."
+      },
+      "cancel": {
+        "title": "Cancelan a última hora",
+        "text": "El horario queda vacío. Llamar uno por uno a la lista de espera lleva más tiempo del que tiene tu equipo, así que se pierde."
+      },
+      "noshow": {
+        "title": "No vienen y no avisan",
+        "text": "El profesional espera, la silla sigue vacía y ese tiempo ya no se recupera."
+      },
+      "recall": {
+        "title": "No vuelven a su revisión",
+        "text": "Nadie les recordó que les tocaba. No se fueron a la competencia: simplemente se les olvidó."
+      }
+    },
+    "closing": "Cada una de estas fugas tiene arreglo. Y ninguno exige contratar a nadie más."
+  },
+  "value_proof": {
+    "heading": "No te pedimos que confíes. Te enseñamos las cuentas.",
+    "description": "Cada cita que entra por WhatsApp o por tu web, cada una que llega con la clínica cerrada y cada horario cancelado que vuelve a llenarse queda contado, y valorado con los precios de tus servicios.",
+    "points": {
+      "weekly": "Cada lunes, el resumen de la semana en tu WhatsApp.",
+      "panel": "En el panel, lo conseguido en los últimos 30 días.",
+      "risk": "En la portada, las citas con riesgo de quedarse vacías, para actuar a tiempo."
+    },
+    "example_label": "Ejemplo de resumen semanal",
+    "example_sender": "IAEVA",
+    "example_message": "Tu semana con IAEVA: 23 citas agendadas por valor de 1.840 €, 7 de ellas fuera de tu horario, y 3 horarios cancelados que se volvieron a ocupar. Tienes el detalle en IAEVA.",
+    "example_note": "Cifras de ejemplo. Las tuyas salen de tu propia agenda."
+  },
+  "book_everywhere": {
+    "heading": "Que te reserven por donde ya están",
+    "description": "WhatsApp es solo el principio. IAEVA te da una página de reservas propia, un calendario para tu web y un conector para asistentes de IA. Todo cae en la misma agenda, con la misma confirmación por WhatsApp.",
+    "items": {
+      "page": {
+        "title": "Tu página de reservas",
+        "text": "Un enlace propio para tu Instagram, tu ficha de Google o tu estado de WhatsApp. El paciente elige servicio, día y hora, y reserva sin llamar."
+      },
+      "widget": {
+        "title": "En tu web, con dos líneas de código",
+        "text": "Pegas el código y aparece el calendario o un botón de «Reservar cita». Funciona en WordPress, Wix, Squarespace o cualquier web donde puedas pegar HTML."
+      },
+      "ai": {
+        "title": "Desde ChatGPT, Claude y otros asistentes",
+        "text": "Tu clínica tiene su propio conector para asistentes de IA compatibles con MCP: quien lo añada puede consultar tus horarios libres y reservar contigo, con tus mismas reglas."
+      }
     }
   }
 }

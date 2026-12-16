@@ -52,7 +52,7 @@ const CumplimientoNormativo = () => {
     <PageLayout>
       <SEOHead
         title="Cumplimiento normativo: AI Act, RGPD y leyes de datos por país | IAEVA"
-        description="Cómo cumple IAEVA el AI Act, el RGPD y las leyes de protección de datos de México, Colombia, Argentina, Chile y República Dominicana: aviso de IA, sin diagnóstico, supervisión humana y datos en la UE."
+        description="Cómo cumple IAEVA el AI Act, el RGPD y las leyes de protección de datos de los 15 países donde opera: aviso de IA, sin diagnóstico, supervisión humana y datos en la UE."
         canonicalUrl="/cumplimiento-normativo"
         keywords="AI Act clínicas, cumplimiento RGPD asistente IA, chatbot WhatsApp protección de datos, ley 1581 chatbot, LFPDPPP asistente virtual, artículo 50 AI Act"
         structuredData={[organizationSchema, createFAQSchema(FAQS)]}

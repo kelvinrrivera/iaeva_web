@@ -14,6 +14,10 @@ const Pricing = () => (
           {TRIAL_DAYS} días gratis, sin tarjeta. Precios en dólares al mes; al darte de alta ves el equivalente
           aproximado en tu moneda. Pagando el año completo ahorras un {ANNUAL_DISCOUNT_PCT}&nbsp;%.
         </p>
+        <p className="mt-4 text-lg text-gray-900 font-medium leading-relaxed">
+          Haz la cuenta al revés: si IAEVA te salva una sola cita al mes que valga más que tu plan, ya se ha pagado.
+          Todo lo demás es ganancia.
+        </p>
       </div>
 
       <div className="mt-12 grid md:grid-cols-3 gap-6">
@@ -60,8 +64,10 @@ const Pricing = () => (
       </div>
 
       <p className="mt-8 text-sm text-gray-600">
-        Todos los planes incluyen la bandeja compartida, la lista de espera y la API para conectar tu programa de
-        gestión. Las primeras {FOUNDERS.slots} clínicas tienen un {FOUNDERS.discountPct}&nbsp;% de descuento de por vida.
+        Todos los planes incluyen la bandeja compartida, la lista de espera con relleno automático de horarios, la
+        confirmación de citas con riesgo de ausencia, los avisos de revisión, la gestión de la agenda desde tu
+        WhatsApp, el resumen semanal, la página de reservas con su widget, el conector para asistentes de IA y la API
+        para conectar tu programa de gestión. Las primeras {FOUNDERS.slots} clínicas tienen un {FOUNDERS.discountPct}&nbsp;% de descuento de por vida.
         Disponible en {MARKET_NAMES.slice(0, -1).join(', ')} y {MARKET_NAMES.at(-1)}. Los mensajes de WhatsApp los
         factura Meta directamente a tu cuenta.
       </p>

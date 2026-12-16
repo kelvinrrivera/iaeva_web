@@ -1,11 +1,13 @@
 import { Check, Clock, Calendar, MessageSquare, Brain, Users, ChevronRight, ArrowRight, TrendingUp, Puzzle, Shield } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { SIGNUP_URL } from '@/config/app-urls';
 import { useTranslation } from 'react-i18next';
 import { cn } from '@/lib/utils';
 
 interface FeatureCardProps {
   icon: React.ReactNode;
+  /** La fuga que resuelve, en una línea: enlaza con la sección de problemas. */
+  pain?: string;
   title: string;
   description: string;
   color: string;
@@ -13,7 +15,7 @@ interface FeatureCardProps {
   className?: string;
 }
 
-const FeatureCard = ({ icon, title, description, color, delay = "0s", className }: FeatureCardProps) => {
+const FeatureCard = ({ icon, pain, title, description, color, delay = "0s", className }: FeatureCardProps) => {
   const cardRef = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -51,6 +53,7 @@ const FeatureCard = ({ icon, title, description, color, delay = "0s", className 
       <div className={`w-14 h-14 rounded-xl ${color} flex items-center justify-center mb-5`}>
         {icon}
       </div>
+      {pain && <p className="text-sm font-medium text-red-600 mb-1">{pain}</p>}
       <h3 className="text-xl font-semibold mb-3">{title}</h3>
       <p className="text-gray-600">{description}</p>
     </div>
@@ -85,7 +88,8 @@ const Features = () => {
 
   const features = [
     {
-      icon: <Brain className="h-7 w-7 text-white" />,
+      icon: <MessageSquare className="h-7 w-7 text-white" />,
+      pain: t('features.items.ai.pain'),
       title: t('features.items.ai.title'),
       description: t('features.items.ai.description'),
       color: "bg-iaeva-blue",
@@ -93,34 +97,39 @@ const Features = () => {
     },
     {
       icon: <Calendar className="h-7 w-7 text-white" />,
+      pain: t('features.items.appointments.pain'),
       title: t('features.items.appointments.title'),
       description: t('features.items.appointments.description'),
       color: "bg-iaeva-purple",
       delay: "0.2s"
     },
     {
-      icon: <MessageSquare className="h-7 w-7 text-white" />,
+      icon: <Shield className="h-7 w-7 text-white" />,
+      pain: t('features.items.omnichannel.pain'),
       title: t('features.items.omnichannel.title'),
       description: t('features.items.omnichannel.description'),
       color: "bg-iaeva-teal",
       delay: "0.3s"
     },
     {
-      icon: <TrendingUp className="h-7 w-7 text-white" />,
+      icon: <Clock className="h-7 w-7 text-white" />,
+      pain: t('features.items.analytics.pain'),
       title: t('features.items.analytics.title'),
       description: t('features.items.analytics.description'),
       color: "bg-iaeva-blue",
       delay: "0.4s"
     },
     {
-      icon: <Puzzle className="h-7 w-7 text-white" />,
+      icon: <Users className="h-7 w-7 text-white" />,
+      pain: t('features.items.integration.pain'),
       title: t('features.items.integration.title'),
       description: t('features.items.integration.description'),
       color: "bg-iaeva-purple",
       delay: "0.5s"
     },
     {
-      icon: <Shield className="h-7 w-7 text-white" />,
+      icon: <TrendingUp className="h-7 w-7 text-white" />,
+      pain: t('features.items.security.pain'),
       title: t('features.items.security.title'),
       description: t('features.items.security.description'),
       color: "bg-iaeva-teal",
@@ -151,6 +160,7 @@ const Features = () => {
             <FeatureCard
               key={index}
               icon={feature.icon}
+              pain={feature.pain}
               title={feature.title}
               description={feature.description}
               color={feature.color}
@@ -160,13 +170,13 @@ const Features = () => {
         </div>
 
         <div className="mt-12 text-center">
-          <Link
-            to="/patient-management-solutions"
+          <a
+            href={SIGNUP_URL}
             className="inline-flex items-center text-white bg-gradient-to-r from-iaeva-blue to-iaeva-purple transition-colors font-medium px-6 py-3 rounded-full"
           >
-            Ver soluciones completas
+            {t('features.cta')}
             <ArrowRight size={16} className="ml-2" />
-          </Link>
+          </a>
         </div>
       </div>
     </section>

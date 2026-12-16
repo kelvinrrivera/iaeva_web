@@ -215,4 +215,4 @@ export const PLANS: Plan[] = [
 export const DEVELOPERS_URL = 'https://app.iaeva.com/developers';
 
 /** Preguntas de la home (faq.question1..N en el locale): las usan el FAQ y su FAQPage. */
-export const FAQ_KEYS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+export const FAQ_KEYS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];

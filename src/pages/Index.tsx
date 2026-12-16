@@ -4,13 +4,14 @@ import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import Hero from '@/components/home/Hero';
 import Features from '@/components/home/Features';
+import PainPoints from '@/components/home/PainPoints';
+import ValueProof from '@/components/home/ValueProof';
+import BookEverywhere from '@/components/home/BookEverywhere';
 import HowItWorks from '@/components/home/HowItWorks';
 import CTASection from '@/components/home/CTASection';
 import IAEVAWhatsApp from '@/components/home/IAEVAWhatsApp';
-import CustomerServiceHub from '@/components/home/CustomerServiceHub';
 import FAQ from '@/components/home/FAQ';
 import TrustBadges from '@/components/home/TrustBadges';
-import GuidePromotion from '@/components/home/GuidePromotion';
 import Integrations from '@/components/home/Integrations';
 import Pricing from '@/components/home/Pricing';
 import Compliance from '@/components/home/Compliance';
@@ -101,9 +102,11 @@ const Index = () => {
       <div>
         <Hero />
         <TrustBadges />
+        <PainPoints />
         <Features />
-        <GuidePromotion />
         <IAEVAWhatsApp />
+        <ValueProof />
+        <BookEverywhere />
         <HowItWorks />
         {/*
           Sección de llamadas por voz retirada (2026-09-23, T28).
@@ -119,7 +122,8 @@ const Index = () => {
           El componente se conserva en `components/home/VapiVoice.tsx` para cuando la voz
           entre en fase 2, con sus textos revisados.
         */}
-        <CustomerServiceHub />
+        {/* Fuera de la home (2026-12-16): la guía y el «soporte de primer nivel» sacaban al
+            visitante del recorrido de compra sin aportar una razón para probar. */}
         <Integrations />
         <Compliance />
         <Pricing />

@@ -1,19 +1,19 @@
 {
   "meta": {
-    "title": "IAEVA | Assistant virtuel IA pour centres médicaux",
-    "description": "IAEVA optimise la gestion des rendez-vous médicaux avec l'IA, réduisant les absences de 60% et améliorant l'expérience patient 24/7.",
+    "title": "IAEVA · L'assistant WhatsApp qui remplit l'agenda de votre clinique",
+    "description": "IAEVA répond au WhatsApp de votre clinique en quelques secondes, prend les rendez-vous, fait confirmer ceux qui risquent de ne pas venir et remplit les créneaux annulés. 7 jours gratuits, sans carte.",
     "siteName": "IAEVA",
-    "tagline": "Agenda, rappels et accueil par WhatsApp, sans perdre le contact humain.",
-    "benefits": "Moins d'absences, moins d'appels manqués et un agenda qui se remplit seul.",
+    "tagline": "Répond, réserve, confirme et remplit votre agenda sur WhatsApp, avec votre équipe toujours aux commandes.",
+    "benefits": "Disponible dans 15 pays hispanophones.",
     "keywords": "assistant virtuel cliniques, prise de rendez-vous whatsapp, rappels patients, réduire absentéisme clinique, chatbot cabinet dentaire"
   },
   "hero": {
     "badge": "Nouvelle Génération",
-    "title": "Assistant virtuel IA pour automatiser les rendez-vous médicaux sans perdre le contrôle humain",
-    "description": "Gérez les rendez-vous et le service patient 24/7 depuis WhatsApp, le Web et par téléphone, pendant que votre équipe se concentre sur les soins cliniques.",
+    "title": "Chaque message sans réponse, c'est un rendez-vous qui part chez un concurrent",
+    "description": "IAEVA répond à votre WhatsApp tout de suite, à toute heure, et transforme ces conversations en rendez-vous. Il fait confirmer ceux qui risquent de ne pas venir, remplit les créneaux annulés et vous dit chaque lundi ce qu'il vous a rapporté.",
     "cta_primary": "Voir comment ça marche",
-    "cta_secondary": "Lire le guide stratégique",
-    "trust_line": "Solution de nouvelle génération, lancée récemment et conçue pour s'intégrer en toute sécurité dans des environnements de santé réels.",
+    "cta_secondary": "Calculez ce que vous perdez",
+    "trust_line": "7 jours gratuits, sans carte et sans engagement. Se connecte à votre WhatsApp Business en quelques minutes.",
     "attention": "Service",
     "attention_subtitle": "continu"
   },
@@ -55,35 +55,42 @@
     }
   },
   "features": {
-    "badge": "Gestion Intégrale",
-    "heading": "Tout ce dont votre clinique a besoin pour démarrer",
-    "description": "Des outils conçus pour maximiser l'efficacité dès le premier jour.",
+    "badge": "Comment IAEVA y remédie",
+    "heading": "IAEVA colmate chaque fuite pendant que vous soignez",
+    "description": "Ce n'est pas un chatbot qui répond aux questions. C'est un assistant qui gère votre agenda de bout en bout et laisse votre équipe aux commandes.",
     "items": {
       "ai": {
-        "title": "Assistant vocal humain",
-        "description": "Répond aux appels naturellement, planifie les rendez-vous et résout les doutes sous supervision."
+        "pain": "Messages hors des heures d'ouverture",
+        "title": "Répond en quelques secondes, de jour comme de nuit",
+        "description": "Il comprend ce dont le patient a besoin, propose de vrais créneaux de votre agenda et réserve le rendez-vous. Il dit toujours qu'il est un assistant et transmet à votre équipe ce qui ne relève pas de lui."
       },
       "appointments": {
-        "title": "Système de rendez-vous",
-        "description": "Synchronisation en temps réel. Reprogramme, confirme et envoie des rappels automatiquement."
+        "pain": "Annulations de dernière minute",
+        "title": "Remplit tout seul les créneaux libérés",
+        "description": "Dès qu'un patient annule, il propose ce créneau à ceux qui étaient sur liste d'attente ou voulaient avancer leur rendez-vous. Le premier qui accepte le prend, sans que votre équipe passe un seul appel."
       },
       "omnichannel": {
-        "title": "Omnicanalité réelle",
-        "description": "Communication fluide via WhatsApp, Web et téléphone. Tout est centralisé."
+        "pain": "Patients qui ne se présentent pas",
+        "title": "Voit venir les absences",
+        "description": "Il repère les rendez-vous qui risquent le plus de rester vides, selon l'historique du patient et le délai de réservation, et demande une confirmation la veille avec un bouton. Vous voyez l'alerte dans l'agenda."
       },
       "analytics": {
-        "title": "Analyses patients",
-        "description": "Obtenez des insights précieux sur les besoins de vos patients."
+        "pain": "Contrôles que personne ne rappelle",
+        "title": "Fait revenir ceux dont c'est le tour",
+        "description": "Quand un patient doit refaire son contrôle, IAEVA le lui rappelle sur WhatsApp, seulement s'il a donné son accord, et lui permet de réserver aussitôt."
       },
       "integration": {
-        "title": "Intégration CRM/EHR",
-        "description": "Connexion transparente avec vos outils existants. Compatible avec les plateformes majeures."
+        "pain": "Accueil débordé",
+        "title": "Votre agenda, depuis votre propre WhatsApp",
+        "description": "Écrivez-lui « qu'est-ce que j'ai demain ? », « bloque vendredi après-midi » ou « déplace Laura à jeudi ». IAEVA s'en charge et prévient le patient, mais vous demande confirmation avant de toucher à quoi que ce soit."
       },
       "security": {
-        "title": "Sécurité et Contrôle",
-        "description": "Conçu selon les principes de confidentialité par défaut. Vos données restent sous votre contrôle."
+        "pain": "Ne pas savoir si ça vaut le coup",
+        "title": "Chaque lundi, ce qu'il vous a rapporté",
+        "description": "Un résumé sur votre WhatsApp avec les rendez-vous pris, ceux arrivés clinique fermée et les créneaux annulés qui ont été repris, avec leur valeur dans votre devise."
       }
-    }
+    },
+    "cta": "Commencer mes 7 jours gratuits"
   },
   "vapi_voice": {
     "badge": "Assistant vocal",
@@ -137,8 +144,8 @@
   },
   "whatsapp_demo": {
     "badge": "IAEVA sur WhatsApp",
-    "heading": "Gestion de rendez-vous par chat",
-    "description": "Automatisez la communication sur le canal préféré de vos patients. Confirmations, reprogrammations et questions résolues instantanément.",
+    "heading": "Voilà comment il répond pendant que votre accueil se repose",
+    "description": "Vos patients réservent, déplacent et annulent sur le canal qu'ils utilisent tous les jours. L'assistant répond tout de suite et prévient toujours qu'il est une IA.",
     "chat_simulation": {
       "online": "En ligne",
       "today": "AUJOURD'HUI",
@@ -166,13 +173,13 @@
     "benefits_title": "Avantages clés",
     "benefits": {
       "benefit1_title": "Réponse immédiate",
-      "benefit1_description": "0 attente pour vos patients.",
-      "benefit2_title": "Actif 24/7",
-      "benefit2_description": "Capturez des patients en dehors des heures d'ouverture.",
-      "benefit3_title": "Moins d'absentéisme",
-      "benefit3_description": "Rappels efficaces qui réduisent les absences.",
-      "benefit4_title": "Multilingue",
-      "benefit4_description": "Sert dans la langue du patient."
+      "benefit1_description": "Le patient n'attend pas l'ouverture.",
+      "benefit2_title": "Ouvert 24 h/24, 7 j/7",
+      "benefit2_description": "Il recueille les rendez-vous de la nuit et du week-end.",
+      "benefit3_title": "Moins de fauteuils vides",
+      "benefit3_description": "Confirmation la veille pour les rendez-vous les plus à risque.",
+      "benefit4_title": "Votre équipe aux commandes",
+      "benefit4_description": "N'importe qui reprend la conversation depuis la boîte partagée."
     },
     "cta_title": "Boostez votre WhatsApp",
     "cta_description": "Transformez votre WhatsApp en une machine de gestion de rendez-vous.",
@@ -185,20 +192,20 @@
   },
   "how_it_works": {
     "badge": "Processus simplifié",
-    "heading": "Implémentation sans friction",
-    "description": "Nous intégrons IAEVA dans votre flux de travail en 3 étapes simples.",
+    "heading": "Opérationnel aujourd'hui, pas dans un mois",
+    "description": "Sans installation, sans consultant et sans formation.",
     "steps": {
       "step_1": {
-        "title": "Connexion",
-        "description": "Nous lions IAEVA à votre système de gestion (CRM/EHR) et votre calendrier."
+        "title": "Connectez votre WhatsApp",
+        "description": "Vous reliez le numéro de la clinique depuis le tableau de bord. Si vous utilisez Google Agenda ou un logiciel de gestion, il se connecte aussi."
       },
       "step_2": {
-        "title": "Configuration",
-        "description": "Nous personnalisons les scripts de conversation et les règles métier."
+        "title": "Collez l'adresse de votre site",
+        "description": "IAEVA lit vos prestations, durées et tarifs et vous les prépare. Vous les vérifiez et ajoutez vos horaires."
       },
       "step_3": {
-        "title": "Lancement",
-        "description": "Nous activons les canaux et commençons à gérer vos rendez-vous automatiquement."
+        "title": "Commencez à remplir l'agenda",
+        "description": "Dès lors, il répond, réserve, rappelle et récupère les créneaux. Votre équipe voit tout dans la boîte partagée et intervient quand elle veut."
       }
     }
   },
@@ -238,11 +245,12 @@
   },
   "cta": {
     "badge": "Commencez aujourd'hui",
-    "title": "Prêt à automatiser votre clinique ?",
-    "description": "Rejoignez les cliniques qui mènent l'avenir des soins médicaux. Planifiez une démo personnalisée et découvrez le potentiel d'IAEVA.",
-    "primary_button": "Demander une démo gratuite",
-    "secondary_button": "Contacter les ventes",
-    "guarantee": "Sans engagement. Essai pilote disponible."
+    "title": "Demain, quelqu'un écrira à votre clinique à 23 h 40. Qui va lui répondre ?",
+    "description": "Connectez votre WhatsApp aujourd'hui et laissez IAEVA répondre, réserver et remplir votre agenda dès ce soir. Vous avez 7 jours pour le vérifier avec vos propres chiffres.",
+    "primary_button": "Essayer 7 jours gratuitement",
+    "secondary_button": "Calculez ce que vous perdez",
+    "guarantee": "Sans carte et sans engagement. S'il ne vous convainc pas, vous ne payez rien.",
+    "founders": "Les {{slots}} premières cliniques bénéficient de {{pct}} % de réduction à vie."
   },
   "footer": {
     "description": "Transformer la gestion médicale avec l'Intelligence Artificielle. Efficacité pour votre clinique, meilleurs soins pour vos patients.",
@@ -282,13 +290,18 @@
     "question2": "Est-ce compatible avec mon logiciel actuel ?",
     "answer2": "Oui, IAEVA s'intègre aux principaux logiciels de gestion clinique (EHR/CRM) du marché. Notre équipe technique s'occupe de tout.",
     "question3": "Combien de temps prend la mise en œuvre ?",
-    "answer3": "La plupart des cliniques sont opérationnelles rapidement après la configuration initiale.",
+    "answer3": "En général, un après-midi. Vous connectez WhatsApp, collez l'adresse de votre site pour qu'IAEVA charge vos prestations, vérifiez les horaires et l'assistant commence à répondre. Vous avez 7 jours d'essai gratuit.",
     "question4": "Mes patients sauront-ils qu'ils parlent à une IA ?",
     "answer4": "IAEVA est très naturel, mais nous croyons en la transparence. Nous recommandons toujours d'informer qu'il s'agit d'un assistant virtuel.",
     "question5": "Que se passe-t-il si l'IA ne sait pas répondre ?",
     "answer5": "Si IAEVA rencontre une situation complexe, il transfère immédiatement l'appel ou le chat à un humain, avec tout le contexte.",
     "more_questions": "Vous ne trouvez pas votre réponse ?",
-    "contact_button": "Contacter le support"
+    "contact_button": "Contacter le support",
+    "answer6": "En Espagne, au Mexique, en Colombie, en Argentine, au Chili, en République dominicaine, au Pérou, en Équateur, au Guatemala, au Honduras, au Salvador, au Costa Rica, au Panama, au Paraguay et en Uruguay. Dans chaque pays s'applique sa loi sur la protection des données, et en Espagne également le RGPD et l'AI Act.",
+    "question10": "Puis-je gérer l'agenda sans ouvrir le tableau de bord ?",
+    "answer10": "Oui. Si vous l'activez dans les réglages, vous écrivez à IAEVA depuis votre WhatsApp pour consulter l'agenda, bloquer des heures, annuler ou déplacer des rendez-vous. Il vous demande confirmation avant tout changement et prévient le patient lui-même.",
+    "question11": "Vais-je déranger mes patients avec des messages ?",
+    "answer11": "Non. Les rappels et confirmations font partie du service. Les rappels de contrôle ne sont envoyés qu'à ceux qui ont donné leur accord, respectent les heures de silence, et chacun peut se désinscrire en répondant STOP."
   },
   "implementation": {
     "badge": "Implémentation",
@@ -473,6 +486,60 @@
     "appointment": {
       "date": "Demain",
       "time": "10:00"
+    }
+  },
+  "pain": {
+    "heading": "Comment un agenda se vide sans que personne ne s'en rende compte",
+    "description": "Ce ne sont pas les patients qui manquent. Vous les perdez entre le moment où ils écrivent et celui où quelqu'un leur répond.",
+    "items": {
+      "night": {
+        "title": "Ils écrivent à 23 h 40",
+        "text": "Votre accueil est déjà rentré. Le patient pose sa question, personne ne répond, et le matin il a déjà réservé ailleurs."
+      },
+      "cancel": {
+        "title": "Ils annulent à la dernière minute",
+        "text": "Le créneau reste vide. Appeler la liste d'attente un par un prend plus de temps que votre équipe n'en a, alors il est perdu."
+      },
+      "noshow": {
+        "title": "Ils ne viennent pas et ne préviennent pas",
+        "text": "Le praticien attend, le fauteuil reste vide et ce temps-là ne se rattrape pas."
+      },
+      "recall": {
+        "title": "Ils ne reviennent pas à leur contrôle",
+        "text": "Personne ne leur a rappelé que c'était le moment. Ils ne sont pas partis chez un concurrent : ils ont simplement oublié."
+      }
+    },
+    "closing": "Chacune de ces fuites a une solution. Et aucune n'oblige à embaucher."
+  },
+  "value_proof": {
+    "heading": "On ne vous demande pas de nous croire. On vous montre les comptes.",
+    "description": "Chaque rendez-vous pris par WhatsApp ou sur votre site, chaque demande arrivée clinique fermée et chaque créneau annulé qui se remplit à nouveau est compté, et valorisé au prix de vos prestations.",
+    "points": {
+      "weekly": "Chaque lundi, le résumé de la semaine sur votre WhatsApp.",
+      "panel": "Dans le tableau de bord, les résultats des 30 derniers jours.",
+      "risk": "En page d'accueil, les rendez-vous à risque, pour agir à temps."
+    },
+    "example_label": "Exemple de résumé hebdomadaire",
+    "example_sender": "IAEVA",
+    "example_message": "Votre semaine avec IAEVA : 23 rendez-vous pris pour une valeur de 1 840 €, dont 7 en dehors de vos horaires, et 3 créneaux annulés qui ont été repris. Le détail est dans IAEVA.",
+    "example_note": "Chiffres d'exemple. Les vôtres viennent de votre propre agenda."
+  },
+  "book_everywhere": {
+    "heading": "Qu'on puisse réserver là où les patients se trouvent déjà",
+    "description": "WhatsApp n'est que le début. IAEVA vous donne votre propre page de réservation, un calendrier pour votre site et un connecteur pour les assistants d'IA. Tout arrive dans le même agenda, avec la même confirmation sur WhatsApp.",
+    "items": {
+      "page": {
+        "title": "Votre page de réservation",
+        "text": "Un lien à vous pour Instagram, votre fiche Google ou votre statut WhatsApp. Le patient choisit la prestation, le jour et l'heure, et réserve sans appeler."
+      },
+      "widget": {
+        "title": "Sur votre site, en deux lignes de code",
+        "text": "Vous collez le code et le calendrier ou un bouton « Prendre rendez-vous » apparaît. Fonctionne sur WordPress, Wix, Squarespace ou tout site où l'on peut coller du HTML."
+      },
+      "ai": {
+        "title": "Depuis ChatGPT, Claude et d'autres assistants",
+        "text": "Votre clinique a son propre connecteur pour les assistants d'IA compatibles MCP : quiconque l'ajoute peut consulter vos créneaux libres et réserver chez vous, avec vos propres règles."
+      }
     }
   }
 }

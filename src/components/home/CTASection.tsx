@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import CTAButton from '@/components/shared/CTAButton';
+import { FOUNDERS } from '@/content/platform';
 
 const CTASection = () => {
   const { t } = useTranslation('home');
@@ -67,6 +68,10 @@ const CTASection = () => {
                 <ArrowRight size={16} />
               </Link>
             </div>
+            <p className="mt-6 text-white/90 font-medium">{t('cta.guarantee')}</p>
+            <p className="mt-2 text-white/80 text-sm">
+              {t('cta.founders', { slots: FOUNDERS.slots, pct: FOUNDERS.discountPct })}
+            </p>
           </div>
         </div>
       </div>

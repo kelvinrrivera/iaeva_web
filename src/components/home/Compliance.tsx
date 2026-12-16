@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ShieldCheck, Bot, Stethoscope, UserRoundCheck, MailCheck, Database, KeyRound, ArrowRight } from 'lucide-react';
-import { MARKETS, MEASURES, COMPLIANCE_DISCLAIMER } from '@/content/platform';
+import { MARKETS, MARKET_NAMES, MEASURES, COMPLIANCE_DISCLAIMER } from '@/content/platform';
 
 const ICONS = [Bot, Stethoscope, UserRoundCheck, MailCheck, Database, KeyRound];
 
@@ -21,7 +21,7 @@ const Compliance = () => (
             Preparado para las leyes de cada país donde opera
           </h2>
           <p className="mt-5 text-lg text-gray-600 leading-relaxed">
-            IAEVA está disponible en España, México, Colombia, Argentina, Chile y República Dominicana. Está
+            IAEVA está disponible en {MARKET_NAMES.slice(0, -1).join(', ')} y {MARKET_NAMES.at(-1)}. Está
             diseñado para la ley de protección de datos de cada uno y, en España, para el Reglamento europeo de
             Inteligencia Artificial (AI Act).
           </p>
