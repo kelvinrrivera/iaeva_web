@@ -130,7 +130,7 @@
   },
   "whatsapp_demo": {
     "badge": "IAEVA en WhatsApp",
-    "heading": "Así atiende mientras tu recepción descansa",
+    "heading": "Tu recepción atiende a quien está en la sala. IAEVA responde el WhatsApp",
     "description": "Tus pacientes reservan, cambian y cancelan por el canal que ya usan cada día. El asistente responde al momento y siempre avisa de que es una IA.",
     "chat_simulation": {
       "online": "En línea",
@@ -265,7 +265,7 @@
     "title": "Resolvemos sus dudas",
     "description": "Lo que más nos preguntan las clínicas antes de empezar.",
     "question1": "¿IAEVA sustituye a mi recepcionista?",
-    "answer1": "No, IAEVA está diseñado para potenciar a su equipo, no para reemplazarlo. Al automatizar tareas repetitivas, su recepcionista puede centrarse en la atención presencial.",
+    "answer1": "No. IAEVA se encarga del WhatsApp para que tu recepción dedique toda su atención a los pacientes que están en la clínica. Lo que necesita a una persona se lo pasa a tu equipo al momento.",
     "question2": "¿Se conecta con mi programa de gestión?",
     "answer2": "Sí. IAEVA tiene una API pública y webhooks: tu proveedor de software puede sincronizar citas en los dos sentidos o marcar solo los huecos ocupados. También funciona con Google Calendar y calendarios ICS.",
     "question3": "¿Cuánto tarda en estar funcionando?",
