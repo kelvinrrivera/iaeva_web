@@ -71,7 +71,6 @@ IAEVA ofrece una serie de herramientas gratuitas para profesionales de la salud 
 ## Estructura del sitio web
 
 - **Inicio**: Visión general de IAEVA y beneficios [https://iaeva.com](https://iaeva.com)
-- **Casos de uso**: Escenarios de aplicación por especialidad [https://iaeva.com/casos-de-uso](https://iaeva.com/casos-de-uso)
 - **Calculadora ROI**: Herramienta para calcular beneficios económicos [https://iaeva.com/calculadora-roi](https://iaeva.com/calculadora-roi)
 - **Recursos**: Herramientas médicas gratuitas [https://iaeva.com/recursos](https://iaeva.com/recursos)
 - **Blog**: Artículos especializados sobre IA en salud [https://iaeva.com/blog](https://iaeva.com/blog)

@@ -12,7 +12,7 @@ const IAParaClinicasFR = () => {
     const faqData = [
         {
             question: "Comment IAEVA aide-t-il à réduire l'absentéisme des patients ?",
-            answer: "Notre système envoie des rappels intelligents par WhatsApp et SMS nécessitant une confirmation. Si un patient annule, IAEVA contacte automatiquement les patients sur liste d'attente pour combler ce créneau immédiatement, récupérant jusqu'à 40% des revenus perdus."
+            answer: "Notre système envoie des rappels intelligents par WhatsApp nécessitant une confirmation. Si un patient annule, IAEVA contacte automatiquement les patients sur liste d'attente pour combler ce créneau immédiatement."
         },
         {
             question: "Est-ce difficile à utiliser pour mon personnel administratif ?",
@@ -20,7 +20,7 @@ const IAParaClinicasFR = () => {
         },
         {
             question: "Combien de temps faut-il pour le mettre en œuvre dans ma clinique ?",
-            answer: "La configuration de base est prête en 48 heures. L'intégration approfondie avec votre CRM dépend du fournisseur, mais prend généralement entre 5 et 10 jours ouvrables."
+            answer: "La configuration de base se fait en un après-midi. La connexion avec votre logiciel de gestion dépend de votre éditeur, qui l'effectue avec notre API publique."
         },
         {
             question: "Qu'en est-il de la gestion des paiements ?",
@@ -70,9 +70,9 @@ const IAParaClinicasFR = () => {
         <PageLayout>
             <SEOHead
                 title="IA pour Cliniques et Centres Médicaux | Automatisation Totale"
-                description="Centralisez la gestion de votre clinique avec l'Intelligence Artificielle. WhatsApp, Rendez-vous, Rappels et Paiements sur une seule plateforme."
+                description="Centralisez la gestion de votre clinique avec l'Intelligence Artificielle. WhatsApp, rendez-vous, rappels et liste d'attente sur une seule plateforme."
                 canonicalUrl="/fr/ia-para-clinicas"
-                keywords="ia pour cliniques, logiciel gestion clinique, automatisation whatsapp clinique, crm médical ia"
+                keywords="ia pour cliniques, logiciel gestion clinique, automatisation whatsapp clinique, assistant whatsapp clinique"
                 structuredData={[structuredData]}
                 hreflang={hreflang}
             />

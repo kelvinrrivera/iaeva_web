@@ -1,34 +1,36 @@
 import React from "react";
+import { SIGNUP_URL } from '@/config/app-urls';
 import PageLayout from "@/components/layout/PageLayout";
 import { Button } from "@/components/ui/button";
 import { Phone, Check, Clock, ShieldCheck, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
-// import { Helmet } from "react-helmet-async"; // Removed Helmet
-import SEOHead from "@/components/shared/SEOHead"; // Added SEOHead
+import SEOHead from "@/components/shared/SEOHead";
+import { organizationSchema, socialProfiles } from "@/lib/schema";
+import { PLANS, MARKETS } from "@/content/platform";
 import { motion } from "framer-motion";
 import FAQSection from "@/components/shared/FAQSection";
 
 const RecepcionistaVirtualMedicaFR = () => {
     const faqData = [
         {
-            question: "Comment IAEVA s'intègre-t-il à mon logiciel de gestion actuel ?",
-            answer: "IAEVA se connecte via API ou webhook avec les principaux CRM médicaux du marché (ClinicCloud, Doctoralia, etc.). Si votre logiciel n'a pas d'API ouverte, nous pouvons le configurer pour envoyer les données par e-mail ou WhatsApp sécurisé en temps réel."
+            question: "Comment IAEVA s'intègre-t-il à mon logiciel de gestion ?",
+            answer: "IAEVA dispose d'une API publique et de webhooks. L'éditeur de votre logiciel de gestion peut synchroniser les rendez-vous dans les deux sens ou ne signaler que les créneaux occupés. IAEVA fonctionne aussi avec Google Agenda et les calendriers ICS."
         },
         {
-            question: "Que se passe-t-il si deux patients appellent en même temps ?",
-            answer: "Contrairement à une réceptionniste humaine qui ne peut gérer qu'un seul appel, IAEVA s'adapte automatiquement et peut traiter jusqu'à 100 appels simultanés sans que personne n'entende la tonalité d'occupation."
+            question: "Que se passe-t-il si plusieurs patients écrivent en même temps ?",
+            answer: "IAEVA répond à toutes les conversations WhatsApp en parallèle, à toute heure. Personne n'attend que l'accueil ait fini avec un autre patient."
         },
         {
-            question: "Le système peut-il distinguer une véritable urgence médicale ?",
-            answer: "Oui. Nous configurons des protocoles de triage personnalisés. Si le patient mentionne une urgence (selon vos mots-clés), le système peut transférer l'appel immédiatement à un mobile de garde ou inviter le patient à appeler les urgences."
+            question: "Que fait IAEVA si un patient décrit une urgence ?",
+            answer: "IAEVA ne fait pas de triage et n'évalue pas la gravité. Devant toute question clinique ou urgence possible, il transmet la conversation à votre équipe et, si besoin, rappelle au patient le numéro des urgences."
         },
         {
-            question: "Est-ce sécurisé et conforme au RGPD ?",
-            answer: "Absolument. Toutes les données sont cryptées selon les normes bancaires. Nous signons un accord de confidentialité et de traitement des données (DPA) pour garantir que votre clinique est 100% conforme à la réglementation européenne sur la protection des données."
+            question: "Est-ce compatible avec le RGPD et l'AI Act ?",
+            answer: "IAEVA est conçu pour cela : il annonce toujours qu'il est une IA (article 50 de l'AI Act), conserve les données dans l'Union européenne, ne stocke pas de dossier médical et agit comme sous-traitant de la clinique."
         },
         {
-            question: "Dois-je payer un engagement ?",
-            answer: "Non. Nous croyons en notre produit. Vous pouvez annuler à tout moment si vous estimez qu'il ne vous apporte pas de valeur. Sans petits caractères ni contrats d'engagement abusifs."
+            question: "Y a-t-il un engagement ?",
+            answer: "Non. Vous avez 14 jours d'essai gratuit, puis vous pouvez résilier quand vous voulez."
         }
     ];
 
@@ -39,13 +41,9 @@ const RecepcionistaVirtualMedicaFR = () => {
                 "@type": "SoftwareApplication",
                 "name": "IAEVA Réceptionniste Virtuelle Médicale",
                 "applicationCategory": "BusinessApplication",
-                "operatingSystem": "Cloud",
-                "offers": {
-                    "@type": "Offer",
-                    "price": "99.00",
-                    "priceCurrency": "EUR"
-                },
-                "description": "Réceptionniste virtuelle avec Intelligence Artificielle spécialisée dans les cliniques et centres médicaux. Répond 24/7, prend des rendez-vous et gère les patients automatiquement."
+                "operatingSystem": "Web",
+                "offers": PLANS.map((p) => ({ "@type": "Offer", "name": p.name, "price": String(p.usd), "priceCurrency": "USD" })),
+                "description": "Réceptionniste virtuelle IA pour le WhatsApp des cliniques et centres médicaux. Répond 24/7, prend les rendez-vous et transmet à une personne ce qui le nécessite."
             },
             {
                 "@type": "FAQPage",
@@ -61,20 +59,15 @@ const RecepcionistaVirtualMedicaFR = () => {
         ]
     };
 
-    const hreflang = [
-        { lang: "es", url: "/recepcionista-virtual-medica" },
-        { lang: "fr", url: "/fr/recepcionista-virtual-medica" }
-    ];
-
     return (
         <PageLayout>
             <SEOHead
-                title="Réceptionniste Virtuelle Médicale IA | Répond 24/7"
-                description="Automatisez l'accueil téléphonique de votre clinique. Notre IA prend les rendez-vous, répond aux questions et filtre les urgences médico-administratives sans intervention humaine."
+                title="Réceptionniste virtuelle pour cliniques sur WhatsApp | IAEVA"
+                description="Réceptionniste virtuelle IA qui répond au WhatsApp de votre clinique 24/7 : prend les rendez-vous, répond aux questions d'horaires et de tarifs et transmet à votre équipe ce qui demande une personne."
                 canonicalUrl="/fr/recepcionista-virtual-medica"
-                keywords="réceptionniste virtuelle médicale, ia pour rendez-vous médicaux, répondeur automatique clinique, prise de rendez-vous automatique"
-                structuredData={[structuredData]}
-                hreflang={hreflang}
+                hreflang={[{ lang: "es", url: "/recepcionista-virtual-medica" }, { lang: "fr", url: "/fr/recepcionista-virtual-medica" }]}
+                structuredData={[organizationSchema, structuredData]}
+                socialProfiles={socialProfiles}
             />
 
             {/* Hero Section */}
@@ -88,7 +81,7 @@ const RecepcionistaVirtualMedicaFR = () => {
                                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-iaeva-blue opacity-75"></span>
                                     <span className="relative inline-flex rounded-full h-2 w-2 bg-iaeva-blue"></span>
                                 </span>
-                                Disponible 24/7 sans pause
+                                Disponible 24/7
                             </div>
 
                             <h1 className="text-5xl md:text-6xl font-display font-extrabold leading-tight text-gray-900 tracking-tight">
@@ -97,18 +90,18 @@ const RecepcionistaVirtualMedicaFR = () => {
                             </h1>
 
                             <p className="text-xl text-gray-600 leading-relaxed max-w-lg">
-                                Oubliez les appels manqués. IAEVA répond au téléphone, gère votre agenda et priorise les urgences pendant que vous vous concentrez sur vos patients.
+                                IAEVA répond tout de suite au WhatsApp de votre clinique, prend les rendez-vous dans votre agenda réel et vous transmet les conversations qui demandent une personne.
                             </p>
 
                             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                                <Link to="/fr/contact">
+                                <a href={SIGNUP_URL}>
                                     <Button size="lg" className="button-primary h-14 text-lg w-full sm:w-auto shadow-button">
-                                        Demander une Démo Personnalisée
+                                        Essayer 14 jours gratuits
                                     </Button>
-                                </Link>
+                                </a>
                                 <Link to="/fr/calculatrice-roi">
                                     <Button variant="outline" size="lg" className="h-14 text-lg border-2 border-gray-200 text-gray-700 hover:border-iaeva-blue hover:text-iaeva-blue bg-transparent w-full sm:w-auto">
-                                        Calculer l'Économie
+                                        Calculer les économies
                                     </Button>
                                 </Link>
                             </div>
@@ -116,7 +109,7 @@ const RecepcionistaVirtualMedicaFR = () => {
                             <div className="flex items-center gap-4 text-sm text-gray-500 pt-4">
                                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-iaeva-blue/5 text-iaeva-blue text-xs font-bold border border-iaeva-blue/10">
                                     <Check className="w-3 h-3" />
-                                    Optimisé pour le Secteur de la Santé
+                                    Conçu pour le secteur de la santé
                                 </div>
                             </div>
                         </div>
@@ -129,7 +122,7 @@ const RecepcionistaVirtualMedicaFR = () => {
                                         <div>
                                             <p className="font-bold text-gray-900">Assistant IAEVA</p>
                                             <p className="text-xs text-iaeva-teal flex items-center gap-1">
-                                                <span className="h-1.5 w-1.5 bg-iaeva-teal rounded-full"></span> En ligne maintenant
+                                                <span className="h-1.5 w-1.5 bg-iaeva-teal rounded-full"></span> En ligne
                                             </p>
                                         </div>
                                     </div>
@@ -138,17 +131,17 @@ const RecepcionistaVirtualMedicaFR = () => {
 
                                 <div className="space-y-4 font-mono text-sm leading-relaxed">
                                     <div className="bg-gray-50 p-3 rounded-lg rounded-tl-none border border-gray-100">
-                                        <p className="text-gray-600">Clinique Santé, bonjour. L'assistant virtuel à votre écoute. En quoi puis-je vous aider ?</p>
+                                        <p className="text-gray-600">Vous échangez avec l'assistant IA de la Clinique Santé 🤖. Si vous préférez parler à une personne de l'équipe, dites-le-moi. Comment puis-je vous aider ?</p>
                                     </div>
                                     <div className="bg-iaeva-blue/5 p-3 rounded-lg rounded-tr-none border border-iaeva-blue/10 ml-auto max-w-[90%]">
-                                        <p className="text-gray-800">Bonjour, je voulais un rendez-vous avec le dermatologue pour mardi.</p>
+                                        <p className="text-gray-800">Bonjour, je voudrais un rendez-vous avec le dermatologue mardi.</p>
                                     </div>
                                     <div className="bg-gray-50 p-3 rounded-lg rounded-tl-none border border-gray-100">
                                         <div className="flex items-center gap-2 mb-2">
                                             <span className="h-2 w-2 bg-iaeva-purple rounded-full animate-pulse"></span>
-                                            <span className="text-xs font-bold text-iaeva-purple uppercase">Consultation Agenda...</span>
+                                            <span className="text-xs font-bold text-iaeva-purple uppercase">Consultation de l'agenda...</span>
                                         </div>
-                                        <p className="text-gray-600">Le Dr. Pérez a un créneau ce mardi à 11h30 ou à 16h00. Lequel préférez-vous ?</p>
+                                        <p className="text-gray-600">Le Dr Martin a un créneau ce mardi à 11h30 ou à 16h00. Lequel préférez-vous ?</p>
                                     </div>
                                 </div>
 
@@ -158,7 +151,7 @@ const RecepcionistaVirtualMedicaFR = () => {
                                         <span className="h-2 w-2 rounded-full bg-yellow-400"></span>
                                         <span className="h-2 w-2 rounded-full bg-green-400"></span>
                                     </div>
-                                    <span className="text-xs font-medium text-gray-400">IAEVA Voice Engine™</span>
+                                    <span className="text-xs font-medium text-gray-400">WhatsApp</span>
                                 </div>
                             </div>
 
@@ -173,28 +166,28 @@ const RecepcionistaVirtualMedicaFR = () => {
             <section className="py-24 bg-white relative">
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                        <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900">Plus qu'un simple répondeur</h2>
-                        <p className="text-xl text-gray-600">Technologie conçue spécifiquement pour le secteur sanitaire.</p>
+                        <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900">Plus qu'un répondeur automatique</h2>
+                        <p className="text-xl text-gray-600">Conçu pour les cliniques et centres médicaux.</p>
                     </div>
 
                     <div className="grid md:grid-cols-3 gap-8">
                         {[
                             {
                                 icon: <Clock className="h-6 w-6 text-white" />,
-                                title: "Agenda Intelligent",
-                                desc: "Se connecte directement à votre CRM médical pour voir les créneaux réels et planifier sans conflits.",
+                                title: "Agenda intelligent",
+                                desc: "Utilise votre agenda réel, et par API celui de votre logiciel de gestion, pour ne proposer que des créneaux libres.",
                                 color: "bg-iaeva-blue"
                             },
                             {
                                 icon: <ShieldCheck className="h-6 w-6 text-white" />,
-                                title: "Triage Basique",
-                                desc: "Distingue entre une 'ordonnance', une 'urgence' ou un 'rendez-vous de routine' et dirige l'appel selon vos protocoles.",
+                                title: "Transfert à votre équipe",
+                                desc: "Ce qui n'est pas un rendez-vous (une question clinique, une réclamation, une urgence) passe à une personne depuis la boîte partagée.",
                                 color: "bg-iaeva-purple"
                             },
                             {
                                 icon: <Phone className="h-6 w-6 text-white" />,
-                                title: "Zéro Appel Manqué",
-                                desc: "Gère plusieurs appels simultanés. Vous n'entendrez plus jamais la tonalité d'occupation à votre réception.",
+                                title: "Aucun message sans réponse",
+                                desc: "Répond à toutes les conversations en même temps, y compris la nuit et le week-end.",
                                 color: "bg-iaeva-teal"
                             }
                         ].map((feature, idx) => (
@@ -223,12 +216,12 @@ const RecepcionistaVirtualMedicaFR = () => {
                 <div className="container mx-auto px-4 relative z-10">
                     <div className="grid md:grid-cols-3 gap-12 text-center divide-y md:divide-y-0 md:divide-x divide-white/10">
                         <div className="p-4">
-                            <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-iaeva-blue to-iaeva-teal mb-2">40%</div>
-                            <div className="text-gray-400 font-medium">Réduction de l'Absentéisme</div>
+                            <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-iaeva-blue to-iaeva-teal mb-2">{MARKETS.length} pays</div>
+                            <div className="text-gray-400 font-medium">Hispanophones : Espagne et Amérique latine</div>
                         </div>
                         <div className="p-4">
-                            <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-iaeva-blue to-iaeva-teal mb-2">+25hrs</div>
-                            <div className="text-gray-400 font-medium">Économisées par semaine</div>
+                            <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-iaeva-blue to-iaeva-teal mb-2">14 jours</div>
+                            <div className="text-gray-400 font-medium">D'essai gratuit</div>
                         </div>
                         <div className="p-4">
                             <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-iaeva-blue to-iaeva-teal mb-2">24/7</div>
@@ -239,7 +232,7 @@ const RecepcionistaVirtualMedicaFR = () => {
             </section>
 
             {/* FAQ Section */}
-            <FAQSection items={faqData} title="Questions Fréquentes sur la Réceptionniste Virtuelle" />
+            <FAQSection items={faqData} title="Questions fréquentes sur la réceptionniste virtuelle" />
 
             {/* CTA */}
             <section className="py-24 bg-white">
@@ -247,16 +240,16 @@ const RecepcionistaVirtualMedicaFR = () => {
                     <div className="relative rounded-3xl bg-gradient-to-r from-iaeva-blue to-iaeva-purple p-12 overflow-hidden text-center shadow-xl">
                         <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]"></div>
                         <div className="relative z-10 max-w-2xl mx-auto space-y-8">
-                            <h2 className="text-3xl md:text-4xl font-bold text-white">Prêt à transformer votre réception ?</h2>
+                            <h2 className="text-3xl md:text-4xl font-bold text-white">Prêt à soulager votre accueil ?</h2>
                             <p className="text-white/90 text-lg">
-                                Essayez la démo interactive et écoutez à quoi ressemble l'avenir de votre clinique.
+                                Connectez votre WhatsApp et essayez 14 jours gratuits, sans engagement.
                             </p>
                             <div className="flex flex-col sm:flex-row justify-center gap-4">
-                                <Link to="/fr/contact">
+                                <a href={SIGNUP_URL}>
                                     <Button size="lg" className="bg-white text-iaeva-purple hover:bg-gray-50 border-0 h-14 px-8 rounded-full text-lg font-semibold shadow-lg">
-                                        Écouter Démo Vocale
+                                        Commencer l'essai
                                     </Button>
-                                </Link>
+                                </a>
                                 <Link to="/fr/calculatrice-roi">
                                     <Button variant="outline" size="lg" className="bg-transparent border-2 border-white text-white hover:bg-white/10 h-14 px-8 rounded-full text-lg">
                                         Calculer le ROI

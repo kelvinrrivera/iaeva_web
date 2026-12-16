@@ -30,7 +30,7 @@ const ReduccionAbsentismoFR = () => {
         <PageLayout>
             <SEOHead
                 title="Réduire l'absentéisme des patients en clinique | IAEVA"
-                description="Réduisez les rendez-vous manqués jusqu'à 60% avec des rappels automatiques via WhatsApp. La solution IA pour cliniques médicales et dentaires."
+                description="Réduisez les rendez-vous manqués avec des rappels automatiques via WhatsApp. La solution IA pour cliniques médicales et dentaires."
                 canonicalUrl="/fr/reduccion-absentismo"
                 keywords="réduire absentéisme patients, rappels rendez-vous whatsapp, no-show clinique, confirmer rendez-vous automatiquement, gestion rendez-vous médicaux ia"
                 structuredData={[organizationSchema]}
@@ -89,7 +89,7 @@ const ReduccionAbsentismoFR = () => {
                                     </li>
                                     <li className="flex gap-3">
                                         <span className="text-red-400">✕</span>
-                                        Votre réceptionniste perd 15 heures/semaine à appeler pour confirmer.
+                                        Votre accueil passe des heures chaque semaine à appeler pour confirmer.
                                     </li>
                                     <li className="flex gap-3">
                                         <span className="text-red-400">✕</span>
@@ -156,16 +156,16 @@ const ReduccionAbsentismoFR = () => {
                     <h2 className="text-3xl font-bold mb-12">Résultats prouvés</h2>
                     <div className="grid md:grid-cols-3 gap-8 text-center">
                         <div>
-                            <div className="text-5xl font-bold mb-2">-60%</div>
-                            <div className="text-blue-200">De taux d'absentéisme</div>
+                            <div className="text-5xl font-bold mb-2">-34 %</div>
+                            <div className="text-blue-200">Absences avec rappels : moyenne de 29 études</div>
                         </div>
                         <div>
-                            <div className="text-5xl font-bold mb-2">+24%</div>
-                            <div className="text-blue-200">Revenus récupérés</div>
+                            <div className="text-5xl font-bold mb-2">24/7</div>
+                            <div className="text-blue-200">Réponse même en dehors des horaires</div>
                         </div>
                         <div>
-                            <div className="text-5xl font-bold mb-2">0h</div>
-                            <div className="text-blue-200">Temps dédié à la confirmation</div>
+                            <div className="text-5xl font-bold mb-2">Automatique</div>
+                            <div className="text-blue-200">Rappel et confirmation sans appeler un par un</div>
                         </div>
                     </div>
                 </div>

@@ -7,11 +7,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://iaeva.com/casos-de-uso</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://iaeva.com/calculadora-roi</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

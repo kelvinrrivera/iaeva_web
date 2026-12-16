@@ -14,7 +14,7 @@ const IAParaClinicas = () => {
     const faqData = [
         {
             question: "¿Cómo ayuda IAEVA a reducir el absentismo de pacientes?",
-            answer: "Nuestro sistema envía recordatorios inteligentes por WhatsApp que piden confirmación. Si un paciente cancela, IAEVA contacta automáticamente a los pacientes en lista de espera para cubrir ese hueco inmediatamente, recuperando hasta un 40% de ingresos perdidos."
+            answer: "Nuestro sistema envía recordatorios inteligentes por WhatsApp que piden confirmación. Si un paciente cancela, IAEVA contacta automáticamente a los pacientes en lista de espera para cubrir ese hueco inmediatamente."
         },
         {
             question: "¿Es difícil de usar para mi personal administrativo?",

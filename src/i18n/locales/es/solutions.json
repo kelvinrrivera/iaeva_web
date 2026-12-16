@@ -3,12 +3,12 @@
     "title": "Asistente virtual para clínicas dentales",
     "description": "Optimiza la gestión de pacientes, reduce las ausencias y mejora la experiencia en tu clínica dental con nuestro asistente virtual especializado en odontología.",
     "stats": {
-      "reduction": "Menos ausencias",
-      "reduction_text": "Reducción de ausencias en clínicas dentales que usan IAEVA",
-      "satisfaction": "+hasta un 30%",
-      "satisfaction_text": "Aumento en satisfacción de pacientes dentales",
-      "time_saving": "5h",
-      "time_saving_text": "Ahorro semanal en gestión de citas para el personal"
+      "reduction": "-34 %",
+      "reduction_text": "Ausencias con recordatorios: media de 29 estudios",
+      "satisfaction": "24/7",
+      "satisfaction_text": "Responde a tus pacientes también fuera de horario",
+      "time_saving": "14 días",
+      "time_saving_text": "De prueba para verlo con tus pacientes"
     },
     "features_title": "Funcionalidades para clínicas dentales",
     "features": {
@@ -53,15 +53,15 @@
       "title": "Análisis del sector",
       "subtitle": "Tu clínica dental con IAEVA",
       "benefits": [
-        "Reducción de hasta 60% en ausencias de pacientes",
-        "Ahorro estimado de 42 horas mensuales en gestión administrativa",
-        "Aumento proyectado de 24% en satisfacción de pacientes",
-        "Incremento potencial de 15% en ingresos mensuales"
+        "Responde el WhatsApp de la clínica a cualquier hora: precios, horarios y ubicación",
+        "Da, cambia y cancela citas en tu agenda sin que tu equipo tenga que intervenir",
+        "Recuerda la cita el día antes y el paciente confirma o la cambia en el mismo chat",
+        "Si alguien cancela, ofrece ese horario a quien esperaba uno antes"
       ],
-      "quote_title": "Basado en un estudio de mercado",
-      "quote": "Nuestro análisis del sector dental muestra que las clínicas que implementan sistemas de gestión automatizada de pacientes experimentan una reducción significativa en ausencias y un aumento en la eficiencia operativa. IAEVA ha sido específicamente diseñado para abordar estos desafíos en clínicas dentales, con resultados potenciales que transformarán tu funcionamiento diario.",
-      "quote_author": "Equipo de análisis de IAEVA",
-      "quote_position": "Basado en investigación de mercado y mejores prácticas del sector"
+      "quote_title": "Qué dice la evidencia",
+      "quote": "Una revisión de 29 estudios encontró que los recordatorios reducen las ausencias un 34 % de media, y la revisión Cochrane de 2013 vio que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. No hay estudios equivalentes con WhatsApp, así que no prometemos una cifra para tu clínica: en la prueba ves tus propios datos.",
+      "quote_author": "Hasvold y Wootton (2011); Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revisiones publicadas sobre recordatorios de citas"
     },
     "cta": {
       "title": "Optimiza la gestión de tu clínica dental",
@@ -81,12 +81,12 @@
     "title": "Gestión de prácticas de fisioterapia",
     "description": "Optimiza la gestión de tu clínica de fisioterapia, reduce ausencias y mejora el seguimiento de tratamientos con nuestro asistente virtual especializado.",
     "stats": {
-      "reduction": "-hasta un 55%",
-      "reduction_text": "Reducción de ausencias en clínicas de fisioterapia",
-      "adherence": "+hasta un 40%",
-      "adherence_text": "Mejora en adherencia a ejercicios terapéuticos",
-      "time_saving": "6h",
-      "time_saving_text": "Ahorro semanal en gestión administrativa"
+      "reduction": "-34 %",
+      "reduction_text": "Ausencias con recordatorios: media de 29 estudios",
+      "adherence": "24/7",
+      "adherence_text": "Responde a tus pacientes también fuera de horario",
+      "time_saving": "14 días",
+      "time_saving_text": "De prueba para verlo con tus pacientes"
     },
     "features_title": "Funcionalidades para clínicas de fisioterapia",
     "features": {
@@ -131,15 +131,15 @@
       "title": "Análisis del sector",
       "subtitle": "Tu clínica de fisioterapia con IAEVA",
       "benefits": [
-        "Reducción de hasta 55% en ausencias a sesiones de fisioterapia",
-        "Aumento proyectado de 40% en adherencia a ejercicios domiciliarios",
-        "Optimización estimada de 25% en tiempo de ocupación de salas",
-        "Incremento potencial de 18% en ingresos mensuales"
+        "Responde el WhatsApp de la clínica a cualquier hora: precios, horarios y ubicación",
+        "Da, cambia y cancela citas en tu agenda sin que tu equipo tenga que intervenir",
+        "Recuerda la cita el día antes y el paciente confirma o la cambia en el mismo chat",
+        "Si alguien cancela, ofrece ese horario a quien esperaba uno antes"
       ],
-      "quote_title": "Basado en un estudio de mercado",
-      "quote": "La investigación en el sector de fisioterapia indica que las clínicas que implementan sistemas de seguimiento de ejercicios y gestión automatizada de citas logran mejoras significativas en la adherencia al tratamiento y reducción de ausencias. IAEVA ha sido específicamente diseñado para abordar estos desafíos en centros de fisioterapia, con el potencial de transformar tanto los resultados clínicos como operativos.",
-      "quote_author": "Equipo de análisis de IAEVA",
-      "quote_position": "Basado en tendencias del sector y mejores prácticas clínicas"
+      "quote_title": "Qué dice la evidencia",
+      "quote": "Una revisión de 29 estudios encontró que los recordatorios reducen las ausencias un 34 % de media, y la revisión Cochrane de 2013 vio que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. No hay estudios equivalentes con WhatsApp, así que no prometemos una cifra para tu clínica: en la prueba ves tus propios datos.",
+      "quote_author": "Hasvold y Wootton (2011); Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revisiones publicadas sobre recordatorios de citas"
     },
     "cta": {
       "title": "Eleva tu clínica de fisioterapia al siguiente nivel",
@@ -151,12 +151,12 @@
     "title": "Cuidado de pacientes en oftalmología",
     "description": "Optimiza la gestión de tu clínica oftalmológica, reduce ausencias y mejora el seguimiento post-tratamiento con nuestro asistente virtual especializado.",
     "stats": {
-      "reduction": "-hasta un 58%",
-      "reduction_text": "Reducción de ausencias en clínicas oftalmológicas",
-      "adherence": "+hasta un 45%",
-      "adherence_text": "Mejora en adherencia post-tratamiento",
-      "time_saving": "7h",
-      "time_saving_text": "Ahorro semanal en gestión administrativa"
+      "reduction": "-34 %",
+      "reduction_text": "Ausencias con recordatorios: media de 29 estudios",
+      "adherence": "24/7",
+      "adherence_text": "Responde a tus pacientes también fuera de horario",
+      "time_saving": "14 días",
+      "time_saving_text": "De prueba para verlo con tus pacientes"
     },
     "features_title": "Funcionalidades para clínicas oftalmológicas",
     "features": {
@@ -201,15 +201,15 @@
       "title": "Análisis del sector",
       "subtitle": "Tu clínica oftalmológica con IAEVA",
       "benefits": [
-        "Reducción de hasta 58% en ausencias a consultas",
-        "Aumento proyectado de 45% en adherencia a tratamientos post-cirugía",
-        "Optimización estimada de 22% en ocupación de quirófanos",
-        "Incremento potencial de 20% en ingresos mensuales"
+        "Responde el WhatsApp de la clínica a cualquier hora: precios, horarios y ubicación",
+        "Da, cambia y cancela citas en tu agenda sin que tu equipo tenga que intervenir",
+        "Recuerda la cita el día antes y el paciente confirma o la cambia en el mismo chat",
+        "Si alguien cancela, ofrece ese horario a quien esperaba uno antes"
       ],
-      "quote_title": "Basado en un estudio de mercado",
-      "quote": "Los datos del sector oftalmológico muestran que las clínicas que implementan sistemas de gestión automatizada de seguimiento post-quirúrgico y recordatorios personalizados logran mejoras significativas en la adherencia al tratamiento y una notable reducción de ausencias. IAEVA está específicamente diseñado para resolver estos desafíos en centros oftalmológicos, con el potencial de transformar tanto la experiencia del paciente como la eficiencia operativa.",
-      "quote_author": "Equipo de análisis de IAEVA",
-      "quote_position": "Basado en investigación clínica y tendencias del sector oftalmológico"
+      "quote_title": "Qué dice la evidencia",
+      "quote": "Una revisión de 29 estudios encontró que los recordatorios reducen las ausencias un 34 % de media, y la revisión Cochrane de 2013 vio que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. No hay estudios equivalentes con WhatsApp, así que no prometemos una cifra para tu clínica: en la prueba ves tus propios datos.",
+      "quote_author": "Hasvold y Wootton (2011); Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revisiones publicadas sobre recordatorios de citas"
     },
     "cta": {
       "title": "Eleva tu clínica oftalmológica al siguiente nivel",
@@ -221,12 +221,12 @@
     "title": "Eficiencia de centros médicos",
     "description": "Optimiza el funcionamiento de tu centro médico, coordina múltiples especialistas y mejora la experiencia del paciente con nuestro asistente virtual inteligente.",
     "stats": {
-      "reduction": "-hasta un 62%",
-      "reduction_text": "Reducción de ausencias en centros médicos",
-      "efficiency": "+hasta un 38%",
-      "efficiency_text": "Aumento en eficiencia administrativa",
-      "satisfaction": "+hasta un 25%",
-      "satisfaction_text": "Mejora en satisfacción del paciente"
+      "reduction": "-34 %",
+      "reduction_text": "Ausencias con recordatorios: media de 29 estudios",
+      "efficiency": "24/7",
+      "efficiency_text": "Responde a tus pacientes también fuera de horario",
+      "satisfaction": "14 días",
+      "satisfaction_text": "De prueba para verlo con tus pacientes"
     },
     "features_title": "Soluciones para centros médicos",
     "features": {
@@ -271,15 +271,15 @@
       "title": "Análisis del sector",
       "subtitle": "Tu centro médico con IAEVA",
       "benefits": [
-        "Reducción de hasta 62% en ausencias a consultas",
-        "Aumento proyectado de 38% en eficiencia administrativa",
-        "Optimización estimada de 28% en ocupación de especialistas",
-        "Incremento potencial de 22% en facturación mensual"
+        "Responde el WhatsApp de la clínica a cualquier hora: precios, horarios y ubicación",
+        "Da, cambia y cancela citas en tu agenda sin que tu equipo tenga que intervenir",
+        "Recuerda la cita el día antes y el paciente confirma o la cambia en el mismo chat",
+        "Si alguien cancela, ofrece ese horario a quien esperaba uno antes"
       ],
-      "quote_title": "Basado en un estudio de mercado",
-      "quote": "Los estudios del sector sanitario muestran que los centros médicos que implementan soluciones de automatización en la gestión de citas y coordinación entre especialistas logran mejoras significativas en su eficiencia operativa. IAEVA ha sido específicamente diseñado para abordar los principales desafíos de coordinación y comunicación en centros de salud multidisciplinares, con el potencial de transformar la experiencia tanto de pacientes como de profesionales.",
-      "quote_author": "Equipo de análisis de IAEVA",
-      "quote_position": "Basado en estudios del sector y estándares de eficiencia hospitalaria"
+      "quote_title": "Qué dice la evidencia",
+      "quote": "Una revisión de 29 estudios encontró que los recordatorios reducen las ausencias un 34 % de media, y la revisión Cochrane de 2013 vio que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. No hay estudios equivalentes con WhatsApp, así que no prometemos una cifra para tu clínica: en la prueba ves tus propios datos.",
+      "quote_author": "Hasvold y Wootton (2011); Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revisiones publicadas sobre recordatorios de citas"
     },
     "cta": {
       "title": "Eleva la eficiencia de tu centro médico",
@@ -292,12 +292,12 @@
     "title": "Soluciones de gestión de pacientes",
     "description": "Transforma la comunicación con tus pacientes, optimiza la gestión de citas y mejora la eficiencia operativa de tu centro médico con nuestro asistente virtual inteligente.",
     "stats": {
-      "reduction": "Menos ausencias",
-      "reduction_text": "Reducción de ausencias de pacientes",
-      "efficiency": "+hasta un 35%",
-      "efficiency_text": "Aumento en eficiencia administrativa",
-      "availability": "24/7",
-      "availability_text": "Atención automatizada a pacientes"
+      "reduction": "-34 %",
+      "reduction_text": "Ausencias con recordatorios: media de 29 estudios",
+      "efficiency": "24/7",
+      "efficiency_text": "Responde a tus pacientes también fuera de horario",
+      "availability": "14 días",
+      "availability_text": "De prueba para verlo con tus pacientes"
     },
     "features_title": "Soluciones completas para la gestión de pacientes",
     "features": {
@@ -358,20 +358,20 @@
       "title": "Análisis del sector sanitario",
       "subtitle": "Tu centro con asistencia virtual",
       "benefits": [
-        "Reducción de hasta 60% en ausencias de pacientes",
-        "Aumento proyectado de 35% en eficiencia administrativa",
-        "Atención automatizada 24/7 a consultas de pacientes",
-        "Integración flexible con tus sistemas actuales"
+        "Responde el WhatsApp de la clínica a cualquier hora: precios, horarios y ubicación",
+        "Da, cambia y cancela citas en tu agenda sin que tu equipo tenga que intervenir",
+        "Recuerda la cita el día antes y el paciente confirma o la cambia en el mismo chat",
+        "Si alguien cancela, ofrece ese horario a quien esperaba uno antes"
       ],
-      "quote_title": "Investigación del sector sanitario",
-      "quote": "Según estudios recientes del sector sanitario, la implementación de asistentes virtuales especializados puede reducir significativamente la carga administrativa del personal médico, permitiéndoles enfocarse en la atención al paciente. Los centros de salud que automatizan la comunicación y gestión de citas mejoran tanto sus resultados operativos como la experiencia del paciente, logrando un aumento significativo en la retención y satisfacción.",
-      "quote_author": "Equipo de investigación de IAEVA",
-      "quote_position": "Basado en análisis de múltiples sectores sanitarios",
+      "quote_title": "Qué dice la evidencia",
+      "quote": "Una revisión de 29 estudios encontró que los recordatorios reducen las ausencias un 34 % de media, y la revisión Cochrane de 2013 vio que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. No hay estudios equivalentes con WhatsApp, así que no prometemos una cifra para tu clínica: en la prueba ves tus propios datos.",
+      "quote_author": "Hasvold y Wootton (2011); Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revisiones publicadas sobre recordatorios de citas",
       "stats": {
-        "patients_prefer": "hasta un 78%",
-        "patients_prefer_text": "de pacientes prefieren recordatorios automatizados",
-        "confirmation_accuracy": "hasta un 92%",
-        "confirmation_accuracy_text": "mayor precisión en las confirmaciones"
+        "patients_prefer": "-34 %",
+        "patients_prefer_text": "Ausencias con recordatorios: media de 29 estudios",
+        "confirmation_accuracy": "67,8 → 78,6 %",
+        "confirmation_accuracy_text": "Asistencia sin y con recordatorio (Cochrane, 2013)"
       }
     },
     "cta": {

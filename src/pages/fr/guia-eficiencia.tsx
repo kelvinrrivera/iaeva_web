@@ -198,7 +198,7 @@ const GuiaEficienciaClinicaFR = () => {
                     type="stat"
                     data={[
                         { value: "24/7", label: "Disponibilité réelle de l'agenda" },
-                        { value: "-40%", label: "Réduction typique de l'absentéisme" },
+                        { value: "-34 %", label: "Absences avec rappels : moyenne de 29 études" },
                         { value: "100%", label: "Automatisation des rappels" }
                     ]}
                 />

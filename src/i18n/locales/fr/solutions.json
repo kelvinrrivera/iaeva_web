@@ -3,12 +3,12 @@
     "title": "Assistant virtuel pour cabinets dentaires",
     "description": "Optimisez la gestion des patients, réduisez les absences et améliorez l'expérience dans votre cabinet dentaire avec notre assistant virtuel spécialisé en odontologie.",
     "stats": {
-      "reduction": "-60%",
-      "reduction_text": "Réduction des absences dans les cabinets dentaires utilisant IAEVA",
-      "satisfaction": "+30%",
-      "satisfaction_text": "Augmentation de la satisfaction des patients dentaires",
-      "time_saving": "5h",
-      "time_saving_text": "Économie hebdomadaire dans la gestion des rendez-vous pour le personnel"
+      "reduction": "-34 %",
+      "reduction_text": "Absences avec rappels : moyenne de 29 études",
+      "satisfaction": "24/7",
+      "satisfaction_text": "Répond à vos patients même en dehors des horaires",
+      "time_saving": "14 jours",
+      "time_saving_text": "D'essai pour le voir avec vos patients"
     },
     "features_title": "Fonctionnalités pour cabinets dentaires",
     "features": {
@@ -18,7 +18,7 @@
       },
       "multichannel": {
         "title": "Communication multicanal",
-        "description": "Interaction avec les patients via WhatsApp, email et SMS pour les confirmations, rappels et instructions pré et post-traitement, s'adaptant aux préférences de chaque patient."
+        "description": "Interaction avec les patients via WhatsApp pour les confirmations, rappels et instructions pré et post-traitement, s'adaptant aux préférences de chaque patient."
       },
       "absence_prevention": {
         "title": "Prévention des absences",
@@ -53,15 +53,15 @@
       "title": "Analyse du secteur",
       "subtitle": "Votre cabinet dentaire avec IAEVA",
       "benefits": [
-        "Réduction jusqu'à 60% des absences de patients",
-        "Économie estimée de 42 heures mensuelles en gestion administrative",
-        "Augmentation projetée de 24% de la satisfaction des patients",
-        "Augmentation potentielle de 15% des revenus mensuels"
+        "Répond au WhatsApp de la clinique à toute heure : tarifs, horaires et adresse",
+        "Prend, déplace et annule les rendez-vous dans votre agenda sans intervention de votre équipe",
+        "Rappelle le rendez-vous la veille et le patient confirme ou le déplace dans la même conversation",
+        "Si quelqu'un annule, propose ce créneau à un patient qui attendait une place plus tôt"
       ],
-      "quote_title": "Basé sur une étude de marché",
-      "quote": "Notre analyse du secteur dentaire montre que les cabinets qui mettent en œuvre des systèmes de gestion automatisée des patients connaissent une réduction significative des absences et une augmentation de l'efficacité opérationnelle. IAEVA a été spécifiquement conçu pour répondre à ces défis dans les cabinets dentaires, avec des résultats potentiels qui transformeront votre fonctionnement quotidien.",
-      "quote_author": "Équipe d'analyse d'IAEVA",
-      "quote_position": "Basé sur la recherche de marché et les meilleures pratiques du secteur"
+      "quote_title": "Ce que disent les études",
+      "quote": "Une revue de 29 études a montré que les rappels réduisent les absences de 34 % en moyenne, et la revue Cochrane de 2013 a vu la présence passer de 67,8 % à 78,6 % avec des rappels par message sur mobile. Il n'existe pas d'études équivalentes sur WhatsApp : nous ne promettons donc pas de chiffre pour votre clinique, l'essai vous montre vos propres données.",
+      "quote_author": "Hasvold et Wootton (2011) ; Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revues publiées sur les rappels de rendez-vous"
     },
     "cta": {
       "title": "Optimisez la gestion de votre cabinet dentaire",
@@ -70,7 +70,7 @@
     },
     "faq": {
       "question1": "Comment IAEVA aide-t-il les cabinets dentaires à réduire les absences ?",
-      "answer1": "IAEVA réduit les absences dans les cabinets dentaires jusqu'à 60% grâce à des rappels automatisés personnalisés envoyés par WhatsApp, SMS ou email, une confirmation simplifiée des rendez-vous, et des algorithmes prédictifs qui identifient les patients à haut risque d'absence pour appliquer des protocoles de rappel spécifiques.",
+      "answer1": "IAEVA réduit les absences dans les cabinets dentaires grâce à des rappels automatisés personnalisés envoyés par WhatsApp, une confirmation simplifiée des rendez-vous, et des algorithmes prédictifs qui identifient les patients à haut risque d'absence pour appliquer des protocoles de rappel spécifiques.",
       "question2": "IAEVA peut-il s'intégrer au logiciel de gestion de mon cabinet dentaire ?",
       "answer2": "IAEVA peut fonctionner de manière indépendante avec son propre système de gestion de rendez-vous ou, si vous préférez, on peut évaluer la possibilité d'intégration avec votre système existant. Chaque cas est étudié individuellement, en donnant toujours la priorité à la sécurité des données et à l'intégrité de votre infrastructure.",
       "question3": "Quels types de communications IAEVA automatise-t-il dans un cabinet dentaire ?",
@@ -81,12 +81,12 @@
     "title": "Gestion des pratiques de physiothérapie",
     "description": "Optimisez la gestion de votre clinique de physiothérapie, réduisez les absences et améliorez le suivi des traitements avec notre assistant virtuel spécialisé.",
     "stats": {
-      "reduction": "-55%",
-      "reduction_text": "Réduction des absences dans les cliniques de physiothérapie",
-      "adherence": "+40%",
-      "adherence_text": "Amélioration de l'adhérence aux exercices thérapeutiques",
-      "time_saving": "6h",
-      "time_saving_text": "Économie hebdomadaire en gestion administrative"
+      "reduction": "-34 %",
+      "reduction_text": "Absences avec rappels : moyenne de 29 études",
+      "adherence": "24/7",
+      "adherence_text": "Répond à vos patients même en dehors des horaires",
+      "time_saving": "14 jours",
+      "time_saving_text": "D'essai pour le voir avec vos patients"
     },
     "features_title": "Fonctionnalités pour cliniques de physiothérapie",
     "features": {
@@ -108,7 +108,7 @@
       },
       "multichannel": {
         "title": "Communication multicanal",
-        "description": "Interaction avec les patients via WhatsApp, email et SMS pour confirmer les rendez-vous, envoyer des instructions d'exercices et résoudre des questions sur les traitements."
+        "description": "Interaction avec les patients via WhatsApp pour confirmer les rendez-vous, envoyer des instructions d'exercices et résoudre des questions sur les traitements."
       },
       "analytics": {
         "title": "Analytique des résultats",
@@ -131,15 +131,15 @@
       "title": "Analyse du secteur",
       "subtitle": "Votre clinique de physiothérapie avec IAEVA",
       "benefits": [
-        "Réduction jusqu'à 55% des absences aux séances de physiothérapie",
-        "Augmentation projetée de 40% de l'adhérence aux exercices domiciliaires",
-        "Optimisation estimée de 25% du temps d'occupation des salles",
-        "Augmentation potentielle de 18% des revenus mensuels"
+        "Répond au WhatsApp de la clinique à toute heure : tarifs, horaires et adresse",
+        "Prend, déplace et annule les rendez-vous dans votre agenda sans intervention de votre équipe",
+        "Rappelle le rendez-vous la veille et le patient confirme ou le déplace dans la même conversation",
+        "Si quelqu'un annule, propose ce créneau à un patient qui attendait une place plus tôt"
       ],
-      "quote_title": "Basé sur une étude de marché",
-      "quote": "La recherche dans le secteur de la physiothérapie indique que les cliniques qui mettent en œuvre des systèmes de suivi d'exercices et de gestion automatisée des rendez-vous obtiennent des améliorations significatives dans l'adhérence au traitement et la réduction des absences. IAEVA a été spécifiquement conçu pour relever ces défis dans les centres de physiothérapie, avec le potentiel de transformer à la fois les résultats cliniques et opérationnels.",
-      "quote_author": "Équipe d'analyse d'IAEVA",
-      "quote_position": "Basé sur les tendances du secteur et les meilleures pratiques cliniques"
+      "quote_title": "Ce que disent les études",
+      "quote": "Une revue de 29 études a montré que les rappels réduisent les absences de 34 % en moyenne, et la revue Cochrane de 2013 a vu la présence passer de 67,8 % à 78,6 % avec des rappels par message sur mobile. Il n'existe pas d'études équivalentes sur WhatsApp : nous ne promettons donc pas de chiffre pour votre clinique, l'essai vous montre vos propres données.",
+      "quote_author": "Hasvold et Wootton (2011) ; Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revues publiées sur les rappels de rendez-vous"
     },
     "cta": {
       "title": "Élevez votre clinique de physiothérapie au niveau supérieur",
@@ -151,12 +151,12 @@
     "title": "Soins aux patients en ophtalmologie",
     "description": "Optimisez la gestion de votre clinique ophtalmologique, réduisez les absences et améliorez le suivi post-traitement avec notre assistant virtuel spécialisé.",
     "stats": {
-      "reduction": "-58%",
-      "reduction_text": "Réduction des absences dans les cliniques ophtalmologiques",
-      "adherence": "+45%",
-      "adherence_text": "Amélioration de l'adhérence post-traitement",
-      "time_saving": "7h",
-      "time_saving_text": "Économie hebdomadaire en gestion administrative"
+      "reduction": "-34 %",
+      "reduction_text": "Absences avec rappels : moyenne de 29 études",
+      "adherence": "24/7",
+      "adherence_text": "Répond à vos patients même en dehors des horaires",
+      "time_saving": "14 jours",
+      "time_saving_text": "D'essai pour le voir avec vos patients"
     },
     "features_title": "Fonctionnalités pour cliniques ophtalmologiques",
     "features": {
@@ -178,7 +178,7 @@
       },
       "multichannel": {
         "title": "Communication multicanal",
-        "description": "Interaction avec les patients via WhatsApp, email et SMS pour confirmer les rendez-vous, envoyer des instructions pré et post-consultation, et résoudre des questions fréquentes."
+        "description": "Interaction avec les patients via WhatsApp pour confirmer les rendez-vous, envoyer des instructions pré et post-consultation, et résoudre des questions fréquentes."
       },
       "analytics": {
         "title": "Analytique clinique",
@@ -201,15 +201,15 @@
       "title": "Analyse du secteur",
       "subtitle": "Votre clinique ophtalmologique avec IAEVA",
       "benefits": [
-        "Réduction jusqu'à 58% des absences aux consultations",
-        "Augmentation projetée de 45% de l'adhérence aux traitements post-chirurgie",
-        "Optimisation estimée de 22% de l'occupation des blocs opératoires",
-        "Augmentation potentielle de 20% des revenus mensuels"
+        "Répond au WhatsApp de la clinique à toute heure : tarifs, horaires et adresse",
+        "Prend, déplace et annule les rendez-vous dans votre agenda sans intervention de votre équipe",
+        "Rappelle le rendez-vous la veille et le patient confirme ou le déplace dans la même conversation",
+        "Si quelqu'un annule, propose ce créneau à un patient qui attendait une place plus tôt"
       ],
-      "quote_title": "Basé sur une étude de marché",
-      "quote": "Les données du secteur ophtalmologique montrent que les cliniques qui mettent en œuvre des systèmes de gestion automatisée de suivi post-chirurgical et des rappels personnalisés obtiennent des améliorations significatives dans l'adhérence au traitement et une réduction notable des absences. IAEVA est spécifiquement conçu pour résoudre ces défis dans les centres ophtalmologiques, avec le potentiel de transformer à la fois l'expérience du patient et l'efficacité opérationnelle.",
-      "quote_author": "Équipe d'analyse d'IAEVA",
-      "quote_position": "Basé sur la recherche clinique et les tendances du secteur ophtalmologique"
+      "quote_title": "Ce que disent les études",
+      "quote": "Une revue de 29 études a montré que les rappels réduisent les absences de 34 % en moyenne, et la revue Cochrane de 2013 a vu la présence passer de 67,8 % à 78,6 % avec des rappels par message sur mobile. Il n'existe pas d'études équivalentes sur WhatsApp : nous ne promettons donc pas de chiffre pour votre clinique, l'essai vous montre vos propres données.",
+      "quote_author": "Hasvold et Wootton (2011) ; Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revues publiées sur les rappels de rendez-vous"
     },
     "cta": {
       "title": "Élevez votre clinique ophtalmologique au niveau supérieur",
@@ -221,12 +221,12 @@
     "title": "Efficacité des centres médicaux",
     "description": "Optimisez le fonctionnement de votre centre médical, coordonnez plusieurs spécialistes et améliorez l'expérience patient avec notre assistant virtuel intelligent.",
     "stats": {
-      "reduction": "-62%",
-      "reduction_text": "Réduction des absences dans les centres médicaux",
-      "efficiency": "+38%",
-      "efficiency_text": "Augmentation de l'efficacité administrative",
-      "satisfaction": "+25%",
-      "satisfaction_text": "Amélioration de la satisfaction patient"
+      "reduction": "-34 %",
+      "reduction_text": "Absences avec rappels : moyenne de 29 études",
+      "efficiency": "24/7",
+      "efficiency_text": "Répond à vos patients même en dehors des horaires",
+      "satisfaction": "14 jours",
+      "satisfaction_text": "D'essai pour le voir avec vos patients"
     },
     "features_title": "Solutions pour centres médicaux",
     "features": {
@@ -248,7 +248,7 @@
       },
       "multichannel": {
         "title": "Communication multicanal",
-        "description": "Interaction personnalisée avec les patients via WhatsApp, email et SMS pour les confirmations, instructions pré-consultation et résolution de questions."
+        "description": "Interaction personnalisée avec les patients via WhatsApp pour les confirmations, instructions pré-consultation et résolution de questions."
       },
       "analytics": {
         "title": "Analytique opérationnelle",
@@ -271,15 +271,15 @@
       "title": "Analyse du secteur",
       "subtitle": "Votre centre médical avec IAEVA",
       "benefits": [
-        "Réduction jusqu'à 62% des absences aux consultations",
-        "Augmentation projetée de 38% de l'efficacité administrative",
-        "Optimisation estimée de 28% de l'occupation des spécialistes",
-        "Augmentation potentielle de 22% de la facturation mensuelle"
+        "Répond au WhatsApp de la clinique à toute heure : tarifs, horaires et adresse",
+        "Prend, déplace et annule les rendez-vous dans votre agenda sans intervention de votre équipe",
+        "Rappelle le rendez-vous la veille et le patient confirme ou le déplace dans la même conversation",
+        "Si quelqu'un annule, propose ce créneau à un patient qui attendait une place plus tôt"
       ],
-      "quote_title": "Basé sur une étude de marché",
-      "quote": "Les études du secteur sanitaire montrent que les centres médicaux qui mettent en œuvre des solutions d'automatisation dans la gestion des rendez-vous et la coordination entre spécialistes obtiennent des améliorations significatives dans leur efficacité opérationnelle. IAEVA a été spécifiquement conçu pour aborder les principaux défis de coordination et communication dans les centres de santé multidisciplinaires, avec le potentiel de transformer l'expérience des patients comme des professionnels.",
-      "quote_author": "Équipe d'analyse d'IAEVA",
-      "quote_position": "Basé sur des études du secteur et des standards d'efficacité hospitalière"
+      "quote_title": "Ce que disent les études",
+      "quote": "Une revue de 29 études a montré que les rappels réduisent les absences de 34 % en moyenne, et la revue Cochrane de 2013 a vu la présence passer de 67,8 % à 78,6 % avec des rappels par message sur mobile. Il n'existe pas d'études équivalentes sur WhatsApp : nous ne promettons donc pas de chiffre pour votre clinique, l'essai vous montre vos propres données.",
+      "quote_author": "Hasvold et Wootton (2011) ; Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revues publiées sur les rappels de rendez-vous"
     },
     "cta": {
       "title": "Élevez l'efficacité de votre centre médical",
@@ -292,18 +292,18 @@
     "title": "Solutions de gestion des patients",
     "description": "Transformez la communication avec vos patients, optimisez la gestion des rendez-vous et améliorez l'efficacité opérationnelle de votre centre médical avec notre assistant virtuel intelligent.",
     "stats": {
-      "reduction": "-60%",
-      "reduction_text": "Réduction des absences de patients",
-      "efficiency": "+35%",
-      "efficiency_text": "Augmentation de l'efficacité administrative",
-      "availability": "24/7",
-      "availability_text": "Attention automatisée aux patients"
+      "reduction": "-34 %",
+      "reduction_text": "Absences avec rappels : moyenne de 29 études",
+      "efficiency": "24/7",
+      "efficiency_text": "Répond à vos patients même en dehors des horaires",
+      "availability": "14 jours",
+      "availability_text": "D'essai pour le voir avec vos patients"
     },
     "features_title": "Solutions complètes pour la gestion des patients",
     "features": {
       "virtual_assistant": {
         "title": "Assistant virtuel multicanal",
-        "description": "Communication automatisée avec les patients via WhatsApp, email, SMS et appels pour la gestion des rendez-vous, rappels et résolution de consultations fréquentes."
+        "description": "Communication automatisée avec les patients via WhatsApp pour la gestion des rendez-vous, rappels et résolution de consultations fréquentes."
       },
       "appointment_management": {
         "title": "Gestion intelligente des rendez-vous",
@@ -358,20 +358,20 @@
       "title": "Analyse du secteur sanitaire",
       "subtitle": "Votre centre avec assistance virtuelle",
       "benefits": [
-        "Réduction jusqu'à 60% des absences de patients",
-        "Augmentation projetée de 35% de l'efficacité administrative",
-        "Attention automatisée 24/7 aux consultations des patients",
-        "Intégration flexible avec vos systèmes actuels"
+        "Répond au WhatsApp de la clinique à toute heure : tarifs, horaires et adresse",
+        "Prend, déplace et annule les rendez-vous dans votre agenda sans intervention de votre équipe",
+        "Rappelle le rendez-vous la veille et le patient confirme ou le déplace dans la même conversation",
+        "Si quelqu'un annule, propose ce créneau à un patient qui attendait une place plus tôt"
       ],
-      "quote_title": "Recherche du secteur sanitaire",
-      "quote": "Selon des études récentes du secteur sanitaire, l'implémentation d'assistants virtuels spécialisés peut réduire significativement la charge administrative du personnel médical, leur permettant de se concentrer sur l'attention au patient. Les centres de santé qui automatisent la communication et la gestion des rendez-vous améliorent tant leurs résultats opérationnels que l'expérience du patient, obtenant une augmentation significative de la rétention et la satisfaction.",
-      "quote_author": "Équipe de recherche d'IAEVA",
-      "quote_position": "Basé sur l'analyse de multiples secteurs sanitaires",
+      "quote_title": "Ce que disent les études",
+      "quote": "Une revue de 29 études a montré que les rappels réduisent les absences de 34 % en moyenne, et la revue Cochrane de 2013 a vu la présence passer de 67,8 % à 78,6 % avec des rappels par message sur mobile. Il n'existe pas d'études équivalentes sur WhatsApp : nous ne promettons donc pas de chiffre pour votre clinique, l'essai vous montre vos propres données.",
+      "quote_author": "Hasvold et Wootton (2011) ; Gurol-Urganci et al., Cochrane (2013)",
+      "quote_position": "Revues publiées sur les rappels de rendez-vous",
       "stats": {
-        "patients_prefer": "78%",
-        "patients_prefer_text": "des patients préfèrent des rappels automatisés",
-        "confirmation_accuracy": "92%",
-        "confirmation_accuracy_text": "plus grande précision dans les confirmations"
+        "patients_prefer": "-34 %",
+        "patients_prefer_text": "Absences avec rappels : moyenne de 29 études",
+        "confirmation_accuracy": "67,8 → 78,6 %",
+        "confirmation_accuracy_text": "Présence sans et avec rappel (Cochrane, 2013)"
       }
     },
     "cta": {
@@ -387,4 +387,4 @@
       "calculate_roi": "Calculer le ROI"
     }
   }
-} 
+}

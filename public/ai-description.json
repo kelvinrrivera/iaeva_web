@@ -93,11 +93,6 @@
       "description": "Calcula el retorno de inversión al implementar soluciones IAEVA en tu centro médico"
     },
     {
-      "type": "Casos de uso",
-      "url": "https://iaeva.com/casos-de-uso",
-      "description": "Explora diferentes escenarios de aplicación de IAEVA en entornos sanitarios"
-    },
-    {
       "type": "Blog",
       "url": "https://iaeva.com/blog",
       "description": "Artículos especializados sobre IA en salud y optimización de procesos clínicos"

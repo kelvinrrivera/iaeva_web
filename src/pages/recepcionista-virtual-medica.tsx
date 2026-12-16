@@ -140,7 +140,7 @@ const RecepcionistaVirtualMedica = () => {
                                             <span className="h-2 w-2 bg-iaeva-purple rounded-full animate-pulse"></span>
                                             <span className="text-xs font-bold text-iaeva-purple uppercase">Consultando Agenda...</span>
                                         </div>
-                                        <p className="text-gray-600">El Dr. Pérez tiene un hueco este martes a las 11:30 o a las 16:00. ¿Cuál prefiere?</p>
+                                        <p className="text-gray-600">El Dr. Pérez tiene horario este martes a las 11:30 o a las 16:00. ¿Cuál prefieres?</p>
                                     </div>
                                 </div>
 

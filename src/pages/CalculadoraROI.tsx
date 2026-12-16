@@ -3,7 +3,6 @@ import { useTranslation } from 'react-i18next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import ROICalculator from '@/components/tools/ROICalculator';
-import Testimonials from '@/components/home/Testimonials';
 import { ArrowRight, Calculator, DollarSign, CheckCircle } from 'lucide-react';
 import ConversionFunnel from '@/components/home/ConversionFunnel';
 import SEOHead from '@/components/shared/SEOHead';
@@ -103,7 +102,6 @@ const CalculadoraROI = () => {
           <ROICalculator />
 
           {/* Testimonios */}
-          {/* <Testimonials /> */}
           <ConversionFunnel />
         </main>
         <Footer />

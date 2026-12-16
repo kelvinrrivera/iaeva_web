@@ -107,14 +107,14 @@ const PoliticaDeCookies = () => {
               Si tienes alguna pregunta sobre nuestra Política de Cookies, escríbenos a:
             </p>
             <p className="mb-8">
-              <strong>KelvinScale</strong><br />
+              <strong>Rivera Digital Media S.R.L.</strong><br />
               Email: <a href="mailto:contacto@kelvinscale.net" className="text-iaeva-blue hover:underline">contacto@kelvinscale.net</a><br />
             </p>
             
             <hr className="my-12 border-gray-300" />
             
             <p className="text-sm text-gray-500">
-              © {new Date().getFullYear()} KelvinScale - Todos los derechos reservados.
+              © {new Date().getFullYear()} Rivera Digital Media S.R.L. - Todos los derechos reservados.
             </p>
           </div>
         </div>

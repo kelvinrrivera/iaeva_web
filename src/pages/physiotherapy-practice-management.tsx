@@ -21,7 +21,7 @@ const PhysiotherapyPracticeManagement = () => {
   const faqData = createFAQSchema([
     {
       question: "¿Cómo ayuda IAEVA a las clínicas de fisioterapia a gestionar pacientes?",
-      answer: "IAEVA optimiza la gestión de pacientes en fisioterapia automatizando recordatorios de citas, enviando instrucciones de ejercicios personalizados, gestionando el seguimiento de tratamientos prolongados, y reduciendo las ausencias hasta un 60% mediante recordatorios por WhatsApp."
+      answer: "IAEVA optimiza la gestión de pacientes en fisioterapia automatizando recordatorios de citas, enviando instrucciones de ejercicios personalizados, gestionando el seguimiento de tratamientos prolongados y recordando las citas por WhatsApp para que haya menos ausencias."
     },
     {
       question: "¿Puede IAEVA gestionar planes de tratamiento fisioterapéuticos?",
@@ -94,8 +94,8 @@ const PhysiotherapyPracticeManagement = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
             >
-              <h3 className="text-4xl font-bold text-iaeva-blue mb-2">-55%</h3>
-              <p className="text-gray-700">Reducción de ausencias en clínicas de fisioterapia</p>
+              <h3 className="text-4xl font-bold text-iaeva-blue mb-2">-34 %</h3>
+              <p className="text-gray-700">Ausencias con recordatorios: media de 29 estudios</p>
             </motion.div>
             
             <motion.div 
@@ -105,8 +105,8 @@ const PhysiotherapyPracticeManagement = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              <h3 className="text-4xl font-bold text-indigo-600 mb-2">+40%</h3>
-              <p className="text-gray-700">Mejora en adherencia a ejercicios terapéuticos</p>
+              <h3 className="text-4xl font-bold text-indigo-600 mb-2">24/7</h3>
+              <p className="text-gray-700">Responde a tus pacientes también fuera de horario</p>
             </motion.div>
             
             <motion.div 
@@ -116,8 +116,8 @@ const PhysiotherapyPracticeManagement = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
-              <h3 className="text-4xl font-bold text-sky-600 mb-2">6h</h3>
-              <p className="text-gray-700">Ahorro semanal en gestión administrativa</p>
+              <h3 className="text-4xl font-bold text-sky-600 mb-2">14 días</h3>
+              <p className="text-gray-700">De prueba para verlo con tus pacientes</p>
             </motion.div>
           </div>
         </div>
@@ -264,46 +264,48 @@ const PhysiotherapyPracticeManagement = () => {
         </div>
       </section>
       
-      {/* Estudio de caso */}
+      {/* Qué hace IAEVA y qué dice la evidencia */}
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
             <div className="md:flex">
-              <div className="md:w-1/2 bg-gradient-to-br from-sky-600 to-indigo-600 p-12 text-white">
-                <div className="text-2xl font-bold mb-4">Análisis del sector</div>
-                <h3 className="text-3xl font-bold mb-6">Tu clínica de fisioterapia con IAEVA</h3>
+              <div className="md:w-1/2 bg-gradient-to-br from-iaeva-blue to-iaeva-purple p-12 text-white">
+                <h3 className="text-3xl font-bold mb-6">Qué hace IAEVA en tu clínica de fisioterapia</h3>
                 <ul className="space-y-4">
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
-                    <span>Reducción de hasta 55% en ausencias a sesiones de fisioterapia</span>
+                    <span>Responde el WhatsApp de la clínica a cualquier hora: precios, horarios y ubicación</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
-                    <span>Aumento proyectado del 40% en adherencia a ejercicios domiciliarios</span>
+                    <span>Da, cambia y cancela citas en tu agenda sin que tu equipo tenga que intervenir</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
-                    <span>Optimización estimada del 25% en el tiempo de ocupación de salas</span>
+                    <span>Recuerda la cita el día antes y el paciente confirma o la cambia en el mismo chat</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
-                    <span>Potencial incremento del 18% en los ingresos mensuales</span>
+                    <span>Si alguien cancela, ofrece ese horario a quien esperaba uno antes</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 mt-1">→</span>
+                    <span>Ante cualquier consulta clínica, pasa la conversación a tu equipo</span>
                   </li>
                 </ul>
               </div>
               <div className="md:w-1/2 p-12">
-                <h3 className="text-xl font-bold mb-4">Basado en investigación de mercado</h3>
-                <blockquote className="italic text-gray-600 mb-6">
-                  "La investigación del sector de fisioterapia indica que las clínicas que 
-                  implementan sistemas de seguimiento de ejercicios y gestión automatizada de citas 
-                  logran mejoras significativas en la adherencia al tratamiento y reducción de ausencias. 
-                  IAEVA ha sido diseñado específicamente para abordar estos desafíos en centros de 
-                  fisioterapia, con el potencial de transformar tanto los resultados clínicos como operativos."
-                </blockquote>
-                <div>
-                  <p className="font-bold">Equipo de análisis de IAEVA</p>
-                  <p className="text-gray-500">Basado en tendencias del sector y mejores prácticas clínicas</p>
-                </div>
+                <h3 className="text-xl font-bold mb-6">Qué dice la evidencia</h3>
+                <p className="text-gray-700 mb-4">
+                  Una revisión de 29 estudios encontró que los recordatorios reducen las ausencias un 34 % de media
+                  (Hasvold y Wootton, 2011). La revisión Cochrane de 2013 vio que la asistencia pasaba del 67,8 % al
+                  78,6 % con recordatorios por mensaje al móvil.
+                </p>
+                <p className="text-gray-700 mb-6">
+                  No hay estudios equivalentes hechos con WhatsApp, así que no te prometemos una cifra para tu clínica:
+                  en la prueba de 14 días ves tus propios datos.
+                </p>
+                <a href="/blog/automatizacion-reduce-ausencias-clinicas" className="text-iaeva-blue font-semibold underline">Leer el resumen de los estudios</a>
               </div>
             </div>
           </div>

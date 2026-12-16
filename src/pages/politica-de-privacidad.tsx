@@ -45,7 +45,7 @@ const PrivacyPolicy = () => {
               <p>En IAEVA, respetamos tu privacidad y nos comprometemos a proteger tus datos personales. Esta política de privacidad te explica cómo cuidamos tus datos personales cuando visitas nuestro sitio web o utilizas nuestros servicios, cuáles son tus derechos de privacidad y cómo te protege la ley.</p>
               
               <h2>1. Información importante y quiénes somos</h2>
-              <p>Esta política de privacidad se aplica a todos los datos personales procesados por IAEVA Technologies S.L. a través de nuestro sitio web, aplicaciones, herramientas y servicios.</p>
+              <p>Esta política de privacidad se aplica a todos los datos personales procesados por Rivera Digital Media S.R.L. (RNC 014-0016893-4, Santo Domingo, República Dominicana), titular de IAEVA, a través de nuestro sitio web, aplicaciones, herramientas y servicios.</p>
               
               <h2>2. Los datos que recopilamos sobre ti</h2>
               <p>Podemos recopilar, utilizar, almacenar y transferir diferentes tipos de datos personales sobre ti:</p>

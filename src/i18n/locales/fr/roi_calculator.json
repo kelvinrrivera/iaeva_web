@@ -86,28 +86,23 @@
   },
   "disclaimer": {
     "title": "Avis de non-responsabilité :",
-    "text1": "Ce calculateur de ROI fournit une estimation basée sur les moyennes du secteur et les résultats typiques observés dans des organisations de santé similaires. Les résultats réels peuvent varier en fonction de votre implémentation spécifique, des processus organisationnels et d'autres facteurs.",
+    "text1": "C'est une estimation. Elle suppose que les absences baissent de 34 %, la moyenne de 29 études sur les rappels (Hasvold et Wootton, 2011), qu'IAEVA envoie tous les rappels et qu'il traite la moitié des rendez-vous et des questions, le reste arrivant par téléphone ou en personne. Vos résultats peuvent différer : l'essai de 14 jours vous montre vos propres données.",
     "text2": "Pour une analyse de ROI personnalisée adaptée à votre situation unique, veuillez",
     "contact_us": "nous contacter",
-    "text3": "pour une consultation avec l'un de nos experts en efficacité des soins de santé."
+    "text3": "et nous l'examinerons avec vos données."
   },
   "benefits": {
     "title": "Avantages au-delà des économies directes",
     "reduction_title": "Réduction des absences",
-    "reduction_description": "Diminution jusqu'à 60% des rendez-vous manqués grâce aux rappels intelligents.",
+    "reduction_description": "Des rappels que le patient confirme sur WhatsApp. Dans 29 études, les rappels ont réduit les absences de 34 % en moyenne.",
     "optimization_title": "Optimisation des ressources",
-    "optimization_description": "Réduction de 40% du temps consacré aux tâches administratives répétitives.",
+    "optimization_description": "Moins d'appels répétitifs pour votre accueil : IAEVA répond aux questions fréquentes et gère les rendez-vous.",
     "roi_title": "Retour sur investissement rapide",
-    "roi_description": "La plupart des centres médicaux récupèrent leur investissement en moins de 6 mois."
-  },
-  "testimonial": {
-    "quote": "L'implémentation d'IAEVA nous a permis de réduire les absences de 63% et d'optimiser de 40% le temps de notre personnel d'accueil. Le retour sur investissement a été évident en moins de 3 mois.",
-    "author": "Dr. Charles Martin",
-    "role": "Directeur, Polyclinique Dumont"
+    "roi_description": "Avec le calculateur, voyez en combien de temps vous récupéreriez le coût du plan, avec vos propres chiffres."
   },
   "cta": {
     "title": "Vous souhaitez une analyse personnalisée pour votre centre ?",
     "description": "Nos spécialistes peuvent réaliser une étude détaillée adaptée aux caractéristiques spécifiques de votre centre médical.",
     "button": "Demander une consultation gratuite"
   }
-} 
+}

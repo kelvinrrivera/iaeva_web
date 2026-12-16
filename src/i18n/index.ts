@@ -7,7 +7,6 @@ import { DEFAULT_LANGUAGE, LANGUAGES } from './languages';
 import commonES from './locales/es/common.json';
 import contactES from './locales/es/contact.json';
 import homeES from './locales/es/home.json';
-import useCasesES from './locales/es/use_cases.json';
 import roiCalculatorES from './locales/es/roi_calculator.json';
 import notFoundES from './locales/es/not_found.json';
 import chatES from './locales/es/chat.json';
@@ -19,7 +18,6 @@ import metaES from './locales/es/meta.json';
 import commonFR from './locales/fr/common.json';
 import contactFR from './locales/fr/contact.json';
 import homeFR from './locales/fr/home.json';
-import useCasesFR from './locales/fr/use_cases.json';
 import roiCalculatorFR from './locales/fr/roi_calculator.json';
 import notFoundFR from './locales/fr/not_found.json';
 import chatFR from './locales/fr/chat.json';
@@ -34,7 +32,6 @@ const resources = {
     common: commonES,
     contact: contactES,
     home: homeES,
-    use_cases: useCasesES,
     roi_calculator: roiCalculatorES,
     not_found: notFoundES,
     chat: chatES,
@@ -47,7 +44,6 @@ const resources = {
     common: commonFR,
     contact: contactFR,
     home: homeFR,
-    use_cases: useCasesFR,
     roi_calculator: roiCalculatorFR,
     not_found: notFoundFR,
     chat: chatFR,

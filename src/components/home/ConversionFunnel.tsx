@@ -30,11 +30,11 @@ const ConversionFunnel = () => {
             </div>
             <h4 className="text-xl font-semibold mb-3">Conoce IAEVA</h4>
             <p className="text-gray-600 dark:text-gray-300 mb-4">
-              Descubre cómo nuestro asistente virtual IA revoluciona la atención médica y mejora la experiencia del paciente.
+              Mira cómo IAEVA responde el WhatsApp de tu clínica, da citas y las recuerda.
             </p>
             <CTAButton
-              text="Ver casos de uso"
-              path="/casos-de-uso"
+              text="Ver cómo funciona"
+              path="/recepcionista-virtual-medica"
               variant="secondary"
               icon={false}
               className="text-sm px-4 py-2"
@@ -48,13 +48,13 @@ const ConversionFunnel = () => {
             <div className="mb-4">
               <Calendar className="h-8 w-8 text-iaeva-blue" />
             </div>
-            <h4 className="text-xl font-semibold mb-3">Explora casos de uso</h4>
+            <h4 className="text-xl font-semibold mb-3">Elige tu especialidad</h4>
             <p className="text-gray-600 dark:text-gray-300 mb-4">
-              Conoce cómo otros centros médicos están optimizando sus procesos y mejorando resultados con IAEVA.
+              Dental, fisioterapia, oftalmología o centro médico: qué hace IAEVA en cada caso.
             </p>
             <CTAButton
-              text="Casos de éxito"
-              path="/casos-de-uso"
+              text="Ver especialidades"
+              path="/ia-para-clinicas"
               variant="secondary"
               icon={false}
               className="text-sm px-4 py-2"

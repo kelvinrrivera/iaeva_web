@@ -85,7 +85,7 @@ const ReduccionAbsentismo = () => {
                                     </li>
                                     <li className="flex gap-3">
                                         <span className="text-red-400">✕</span>
-                                        Tu recepcionista pierde 15 horas/semana llamando para confirmar.
+                                        Tu recepción pasa horas cada semana llamando para confirmar.
                                     </li>
                                     <li className="flex gap-3">
                                         <span className="text-red-400">✕</span>
@@ -152,16 +152,16 @@ const ReduccionAbsentismo = () => {
                     <h2 className="text-3xl font-bold mb-12">Resultados probados</h2>
                     <div className="grid md:grid-cols-3 gap-8 text-center">
                         <div>
-                            <div className="text-5xl font-bold mb-2">-60%</div>
-                            <div className="text-blue-200">En tasa de absentismo</div>
+                            <div className="text-5xl font-bold mb-2">-34 %</div>
+                            <div className="text-blue-200">Ausencias con recordatorios: media de 29 estudios</div>
                         </div>
                         <div>
-                            <div className="text-5xl font-bold mb-2">+24%</div>
-                            <div className="text-blue-200">Ingresos recuperados</div>
+                            <div className="text-5xl font-bold mb-2">24/7</div>
+                            <div className="text-blue-200">Respuesta también fuera de horario</div>
                         </div>
                         <div>
-                            <div className="text-5xl font-bold mb-2">0h</div>
-                            <div className="text-blue-200">Tiempo dedicado a confirmar</div>
+                            <div className="text-5xl font-bold mb-2">Automático</div>
+                            <div className="text-blue-200">Recordatorio y confirmación sin llamar uno a uno</div>
                         </div>
                     </div>
                 </div>

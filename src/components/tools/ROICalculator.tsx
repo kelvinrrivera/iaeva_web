@@ -124,12 +124,17 @@ const ROICalculator = () => {
     
     // Simular breve carga
     setTimeout(() => {
-      // Factores de mejora según investigación y datos de clientes existentes
+      // Supuestos de la estimación, explicados en el descargo de responsabilidad.
+      // - Ausencias: −34 %, la reducción relativa media de 29 estudios sobre recordatorios
+      //   (Hasvold y Wootton, 2011). No hay estudios equivalentes con WhatsApp.
+      // - Tiempo: IAEVA hace todos los recordatorios, así que se cuenta todo ese tiempo. De
+      //   citas y preguntas solo se cuenta la mitad, porque parte llega por teléfono o en
+      //   persona, que IAEVA no atiende. Es un supuesto, no un dato medido.
       const improvementFactors = {
-        noShowReduction: 0.60, // 60% reducción en ausencias
-        schedulingEfficiency: 0.75, // 75% reducción en tiempo de programación
-        reminderEfficiency: 0.90, // 90% reducción en tiempo de recordatorios
-        inquiryEfficiency: 0.70, // 70% reducción en tiempo de consultas
+        noShowReduction: 0.34,
+        schedulingEfficiency: 0.5,
+        reminderEfficiency: 1,
+        inquiryEfficiency: 0.5,
       };
       
       // Cálculos de tiempo ahorrado
@@ -564,12 +569,12 @@ const ROICalculator = () => {
               <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg text-sm text-gray-600 dark:text-gray-400">
                 <p className="mb-2 font-medium">{t('disclaimer.title', 'Descargo de responsabilidad:')}</p>
                 <p>
-                  {t('disclaimer.text1', 'Esta calculadora de ROI proporciona una estimación basada en promedios del sector y resultados típicos observados en organizaciones de salud similares. Los resultados reales pueden variar dependiendo de tu implementación concreta, procesos organizativos y otros factores.')}
+                  {t('disclaimer.text1', 'Es una estimación. Supone que las ausencias bajan un 34 %, la media de 29 estudios sobre recordatorios (Hasvold y Wootton, 2011), que IAEVA hace todos los recordatorios y que atiende la mitad de las citas y preguntas, porque el resto llega por teléfono o en persona. Tus resultados pueden ser otros: en la prueba de 14 días ves tus propios datos.')}
                 </p>
                 <p className="mt-2">
                   {t('disclaimer.text2', 'Para un análisis de ROI personalizado adaptado a tu caso,')}{' '}
                   <a href={SIGNUP_URL} className="text-iaeva-blue hover:underline">{t('disclaimer.contact_us', 'escríbenos')}</a>{' '}
-                  {t('disclaimer.text3', 'para una consulta con uno de nuestros expertos en eficiencia sanitaria.')}
+                  {t('disclaimer.text3', 'y lo vemos con tus datos.')}
                 </p>
               </div>
             </div>

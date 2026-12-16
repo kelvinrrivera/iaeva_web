@@ -13,7 +13,6 @@ import IdealWeightPage from "./pages/recursos/calculadora-peso-ideal";
 import IdealWeightPageFR from "./pages/fr/calculatrice-poids-ideal";
 
 // Carga diferida de componentes no críticos
-const CasosDeUso = lazy(() => import("./pages/CasosDeUso"));
 const Contacto = lazy(() => import("./pages/Contacto"));
 const CalculadoraROI = lazy(() => import("./pages/CalculadoraROI"));
 const BlogPage = lazy(() => import("./pages/blog/index"));
@@ -61,8 +60,6 @@ const BMICalculatorPage = lazy(() => import("./pages/recursos/calculadora-imc"))
 const UnitConverterPage = lazy(() => import("./pages/recursos/conversor-unidades"));
 
 // Páginas legales
-const PoliticaDePrivacidad = lazy(() => import("./pages/PoliticaDePrivacidad"));
-const TerminosYCondiciones = lazy(() => import("./pages/TerminosYCondiciones"));
 const PoliticaDeCookies = lazy(() => import("./pages/PoliticaDeCookies"));
 const PolitiqueDeConfidentialite = lazy(() => import("./pages/PolitiqueDeConfidentialite"));
 const ConditionsUtilisation = lazy(() => import("./pages/ConditionsUtilisation"));
@@ -147,11 +144,7 @@ const App = () => {
               <LanguageRouterProvider>
                 <Routes>
                   <Route path="/" element={<Index />} />
-                  <Route path="/casos-de-uso" element={
-                    <Suspense fallback={<PageLoader />}>
-                      <CasosDeUso />
-                    </Suspense>
-                  } />
+                  <Route path="/casos-de-uso" element={<Navigate to="/" replace />} />
                   <Route path="/calculadora-roi" element={
                     <Suspense fallback={<PageLoader />}>
                       <CalculadoraROI />
@@ -294,11 +287,7 @@ const App = () => {
                       <Contacto />
                     </Suspense>
                   } />
-                  <Route path="/fr/cas-usage" element={
-                    <Suspense fallback={<PageLoader />}>
-                      <CasosDeUso />
-                    </Suspense>
-                  } />
+                  <Route path="/fr/cas-usage" element={<Navigate to="/fr" replace />} />
                   <Route path="/fr/blog" element={<Navigate to="/blog" replace />} />
                   <Route path="/fr/blog/:slug" element={<Navigate to="/blog" replace />} />
                   <Route path="/fr" element={<Index />} />

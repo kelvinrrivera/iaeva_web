@@ -23,7 +23,7 @@ const ConditionsUtilisation = () => {
             </p>
             
             <p className="mb-6">
-              Bienvenue sur IAEVA, un assistant virtuel intelligent pour le secteur médical développé par KelvinScale Networks, S.L. ("KelvinScale", "nous", "notre"). Ces Conditions d'Utilisation ("Conditions") régissent votre accès et utilisation de la plateforme IAEVA, y compris toute application, fonctionnalité, documentation et service associé (collectivement, la "Plateforme").
+              Bienvenue sur IAEVA, un assistant virtuel intelligent pour le secteur médical développé par Rivera Digital Media S.R.L. (RNC 014-0016893-4), dont le siège est à Saint-Domingue, République dominicaine ("Rivera Digital Media", "nous", "notre"). Ces Conditions d'Utilisation ("Conditions") régissent votre accès et utilisation de la plateforme IAEVA, y compris toute application, fonctionnalité, documentation et service associé (collectivement, la "Plateforme").
             </p>
             
             <p className="mb-6">
@@ -67,7 +67,7 @@ const ConditionsUtilisation = () => {
             <h2 className="text-2xl font-semibold mt-8 mb-4">4. Licences et restrictions</h2>
             <h3 className="text-xl font-semibold mt-6 mb-3">4.1 Licence d'utilisation</h3>
             <p className="mb-4">
-              Sous réserve de ces Conditions et du paiement de tous les frais applicables, KelvinScale accorde au Client une licence limitée, non exclusive, non transférable et révocable pour:
+              Sous réserve de ces Conditions et du paiement de tous les frais applicables, Rivera Digital Media accorde au Client une licence limitée, non exclusive, non transférable et révocable pour:
             </p>
             <ul className="list-disc pl-6 mb-6">
               <li>Accéder et utiliser la Plateforme pour ses opérations internes</li>
@@ -103,13 +103,13 @@ const ConditionsUtilisation = () => {
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">5. Propriété intellectuelle</h2>
             <p className="mb-4">
-              KelvinScale et ses concédants possèdent tous les droits, titres et intérêts sur la Plateforme, y compris tous les droits de propriété intellectuelle associés. Ces Conditions n'accordent au Client aucune propriété sur la Plateforme.
+              Rivera Digital Media et ses concédants possèdent tous les droits, titres et intérêts sur la Plateforme, y compris tous les droits de propriété intellectuelle associés. Ces Conditions n'accordent au Client aucune propriété sur la Plateforme.
             </p>
             <p className="mb-4">
-              Le Client conserve tous les droits, titres et intérêts sur les Données du Client. KelvinScale peut utiliser les Données du Client de manière anonyme et agrégée pour améliorer la Plateforme, à condition que cette utilisation n'identifie pas le Client ou ses patients.
+              Le Client conserve tous les droits, titres et intérêts sur les Données du Client. Rivera Digital Media peut utiliser les Données du Client de manière anonyme et agrégée pour améliorer la Plateforme, à condition que cette utilisation n'identifie pas le Client ou ses patients.
             </p>
             <p className="mb-6">
-              Le Client accorde à KelvinScale une licence mondiale, non exclusive, libre de redevances pour utiliser, modifier, reproduire et distribuer les Données du Client exclusivement pour fournir et améliorer la Plateforme.
+              Le Client accorde à Rivera Digital Media une licence mondiale, non exclusive, libre de redevances pour utiliser, modifier, reproduire et distribuer les Données du Client exclusivement pour fournir et améliorer la Plateforme.
             </p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">6. Confidentialité et sécurité des données médicales</h2>
@@ -135,7 +135,7 @@ const ConditionsUtilisation = () => {
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">8. Responsabilité professionnelle et limitations</h2>
             <p className="mb-4">
-              IAEVA est un outil d'assistance et ne peut pas remplacer le jugement professionnel dans le domaine médical. KelvinScale ne pratique pas la médecine et ne fournit pas de services médicaux.
+              IAEVA est un outil d'assistance et ne peut pas remplacer le jugement professionnel dans le domaine médical. Rivera Digital Media ne pratique pas la médecine et ne fournit pas de services médicaux.
             </p>
             <p className="mb-4">
               <strong>IAEVA N'EST PAS CONÇU POUR FOURNIR DES DIAGNOSTICS MÉDICAUX</strong>, et ne doit pas être utilisé comme seul moyen pour prendre des décisions cliniques ou de traitement.
@@ -146,39 +146,38 @@ const ConditionsUtilisation = () => {
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">9. Limitation de responsabilité</h2>
             <p className="mb-4">
-              Dans la mesure maximale autorisée par la loi, KelvinScale ne sera pas responsable des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs, y compris la perte de bénéfices, de revenus, de données ou d'utilisation, découlant de ou liés à ces Conditions ou à la Plateforme.
+              Dans la mesure maximale autorisée par la loi, Rivera Digital Media ne sera pas responsable des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs, y compris la perte de bénéfices, de revenus, de données ou d'utilisation, découlant de ou liés à ces Conditions ou à la Plateforme.
             </p>
             <p className="mb-6">
-              La responsabilité totale de KelvinScale pour les réclamations découlant de ou liées à ces Conditions ou à la Plateforme, que ce soit par contrat, délit ou toute autre théorie juridique, ne dépassera pas les frais payés par le Client au cours des 12 mois précédant l'événement donnant lieu à cette responsabilité.
+              La responsabilité totale de Rivera Digital Media pour les réclamations découlant de ou liées à ces Conditions ou à la Plateforme, que ce soit par contrat, délit ou toute autre théorie juridique, ne dépassera pas les frais payés par le Client au cours des 12 mois précédant l'événement donnant lieu à cette responsabilité.
             </p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">10. Résiliation</h2>
             <p className="mb-4">
-              Le Client peut cesser d'utiliser la Plateforme à tout moment. KelvinScale peut résilier ou suspendre l'accès du Client à la Plateforme pour violation substantielle de ces Conditions.
+              Le Client peut cesser d'utiliser la Plateforme à tout moment. Rivera Digital Media peut résilier ou suspendre l'accès du Client à la Plateforme pour violation substantielle de ces Conditions.
             </p>
             <p className="mb-6">
-              Après la résiliation, le Client doit cesser d'utiliser la Plateforme et KelvinScale peut supprimer toute Donnée du Client après la période de conservation spécifiée dans notre Politique de Confidentialité, sauf si la conservation est requise par la loi ou convenue autrement.
+              Après la résiliation, le Client doit cesser d'utiliser la Plateforme et Rivera Digital Media peut supprimer toute Donnée du Client après la période de conservation spécifiée dans notre Politique de Confidentialité, sauf si la conservation est requise par la loi ou convenue autrement.
             </p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">11. Modifications de ces conditions</h2>
             <p className="mb-6">
-              KelvinScale peut modifier ces Conditions de temps à autre. Nous vous informerons de tout changement significatif et vous donnerons l'opportunité de réviser les conditions modifiées avant leur entrée en vigueur. Votre utilisation continue de la Plateforme après la date effective de toute modification constitue votre acceptation des Conditions modifiées.
+              Rivera Digital Media peut modifier ces Conditions de temps à autre. Nous vous informerons de tout changement significatif et vous donnerons l'opportunité de réviser les conditions modifiées avant leur entrée en vigueur. Votre utilisation continue de la Plateforme après la date effective de toute modification constitue votre acceptation des Conditions modifiées.
             </p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">12. Loi applicable et résolution des litiges</h2>
             <p className="mb-4">
-              Ces Conditions seront régies et interprétées conformément aux lois d'Espagne, sans tenir compte de ses dispositions relatives aux conflits de lois.
+              Ces Conditions sont régies par les lois de la République dominicaine, sans préjudice des droits que la loi de votre pays vous reconnaît en tant que consommateur.
             </p>
             <p className="mb-6">
-              Tout litige découlant de ou en relation avec ces Conditions sera résolu définitivement par arbitrage conformément aux règles de la Cour Espagnole d'Arbitrage. Le lieu de l'arbitrage sera Séville, Espagne. La langue de l'arbitrage sera l'espagnol.
-            </p>
+              Tout litige découlant de ces Conditions est soumis aux tribunaux de Saint-Domingue, République dominicaine.</p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">13. Contact</h2>
             <p className="mb-6">
               Si vous avez des questions concernant ces Conditions, vous pouvez nous contacter à:
             </p>
             <p className="mb-8">
-              <strong>KelvinScale</strong><br />
+              <strong>Rivera Digital Media S.R.L.</strong><br />
               Attention: Délégué à la Protection des Données<br />
               Email: <a href="mailto:contacto@kelvinscale.net" className="text-iaeva-blue hover:underline">contacto@kelvinscale.net</a><br />
             </p>

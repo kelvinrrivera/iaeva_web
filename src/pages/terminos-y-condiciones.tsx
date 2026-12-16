@@ -46,7 +46,7 @@ const TermsAndConditions = () => {
               
               <h2>1. Definiciones</h2>
               <ul>
-                <li><strong>"IAEVA"</strong> se refiere a nuestro sitio web, aplicaciones, herramientas y servicios operados por IAEVA Technolgies S.L.</li>
+                <li><strong>"IAEVA"</strong> se refiere a nuestro sitio web, aplicaciones, herramientas y servicios operados por Rivera Digital Media S.R.L. (RNC 014-0016893-4), con domicilio en Santo Domingo, República Dominicana.</li>
                 <li><strong>"Usuario"</strong> se refiere a cualquier individuo o entidad que acceda o utilice IAEVA.</li>
                 <li><strong>"Contenido"</strong> se refiere a toda la información, texto, gráficos, imágenes, y otros materiales que puedan ser vistos o accedidos a través de IAEVA.</li>
               </ul>
@@ -67,25 +67,25 @@ const TermsAndConditions = () => {
               <p>Algunas funciones de IAEVA pueden requerir registro. Al crear una cuenta, aceptas proporcionar información precisa y completa. Eres responsable de mantener la confidencialidad de tu contraseña y de todas las actividades que ocurran en tu cuenta.</p>
               
               <h2>4. Propiedad intelectual</h2>
-              <p>IAEVA y su contenido son propiedad de IAEVA Technologies S.L. y están protegidos por leyes de propiedad intelectual. No se concede ningún derecho o licencia sobre nuestro contenido excepto el derecho a utilizar IAEVA de acuerdo con estos términos.</p>
+              <p>IAEVA y su contenido son propiedad de Rivera Digital Media S.R.L. y están protegidos por leyes de propiedad intelectual. No se concede ningún derecho o licencia sobre nuestro contenido excepto el derecho a utilizar IAEVA de acuerdo con estos términos.</p>
               
               <h2>5. Limitación de responsabilidad</h2>
-              <p>IAEVA se proporciona "tal cual" y "según disponibilidad". No garantizamos que IAEVA sea ininterrumpido, seguro o libre de errores. En la medida máxima permitida por la ley, IAEVA Technologies S.L. no será responsable por daños directos, indirectos, incidentales, especiales, consecuentes o punitivos relacionados con el uso o imposibilidad de uso de IAEVA.</p>
+              <p>IAEVA se proporciona "tal cual" y "según disponibilidad". No garantizamos que IAEVA sea ininterrumpido, seguro o libre de errores. En la medida máxima permitida por la ley, Rivera Digital Media S.R.L. no será responsable por daños directos, indirectos, incidentales, especiales, consecuentes o punitivos relacionados con el uso o imposibilidad de uso de IAEVA.</p>
               
               <h3>5.1 Uso médico</h3>
               <p>Las herramientas y calculadoras proporcionadas por IAEVA están diseñadas como ayudas informativas y no sustituyen el consejo, diagnóstico o tratamiento médico profesional. Consulta siempre a un profesional de la salud cualificado para cuestiones médicas.</p>
               
               <h2>6. Indemnización</h2>
-              <p>Aceptas indemnizar y mantener indemne a IAEVA Technologies S.L. y sus directores, empleados y agentes de cualquier reclamación o demanda, incluyendo honorarios razonables de abogados, hecha por terceros debido a tu incumplimiento de estos términos.</p>
+              <p>Aceptas indemnizar y mantener indemne a Rivera Digital Media S.R.L. y sus directores, empleados y agentes de cualquier reclamación o demanda, incluyendo honorarios razonables de abogados, hecha por terceros debido a tu incumplimiento de estos términos.</p>
               
               <h2>7. Enlaces a terceros</h2>
-              <p>IAEVA puede contener enlaces a sitios web o servicios de terceros. Estos enlaces se proporcionan únicamente para tu comodidad. IAEVA Technologies S.L. no respalda ni tiene control sobre el contenido de estos sitios y no será responsable de cualquier daño o pérdida relacionada con el uso que hagas de ellos.</p>
+              <p>IAEVA puede contener enlaces a sitios web o servicios de terceros. Estos enlaces se proporcionan únicamente para tu comodidad. Rivera Digital Media S.R.L. no respalda ni tiene control sobre el contenido de estos sitios y no será responsable de cualquier daño o pérdida relacionada con el uso que hagas de ellos.</p>
               
               <h2>8. Modificaciones</h2>
               <p>Nos reservamos el derecho de modificar estos términos en cualquier momento. Es tu responsabilidad revisarlos periódicamente. Si sigues usando IAEVA después de una modificación, eso supone tu aceptación de los nuevos términos.</p>
               
               <h2>9. Ley aplicable</h2>
-              <p>Estos términos se regirán e interpretarán de acuerdo con las leyes de España, sin tener en cuenta sus principios de conflicto de leyes.</p>
+              <p>Estos términos se rigen por las leyes de la República Dominicana y cualquier disputa se somete a los tribunales de Santo Domingo, sin perjuicio de los derechos que la ley de tu país te reconozca como consumidor.</p>
               
               <h2>10. Contacto</h2>
               <p>Si tienes alguna pregunta sobre estos términos, escríbenos a través de legal@iaeva.com.</p>

@@ -21,7 +21,7 @@ const DentalClinicAssistant = () => {
   const faqData = createFAQSchema([
     {
       question: "¿Cómo ayuda IAEVA a las clínicas dentales a reducir ausencias?",
-      answer: "IAEVA reduce las ausencias en clínicas dentales hasta un 60% mediante recordatorios automatizados personalizados enviados por WhatsApp, confirmación simplificada de citas, y algoritmos predictivos que identifican pacientes con alto riesgo de ausencia para aplicar protocolos específicos de recordatorio."
+      answer: "IAEVA ayuda a reducir las ausencias en clínicas dentales con recordatorios automatizados personalizados enviados por WhatsApp, confirmación simplificada de citas, y algoritmos predictivos que identifican pacientes con alto riesgo de ausencia para aplicar protocolos específicos de recordatorio."
     },
     {
       question: "¿Puede IAEVA integrarse con el software de gestión de mi clínica dental?",
@@ -94,8 +94,8 @@ const DentalClinicAssistant = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
             >
-              <h3 className="text-4xl font-bold text-iaeva-blue mb-2">-60%</h3>
-              <p className="text-gray-700">Reducción de ausencias en clínicas dentales que usan IAEVA</p>
+              <h3 className="text-4xl font-bold text-iaeva-blue mb-2">-34 %</h3>
+              <p className="text-gray-700">Ausencias con recordatorios: media de 29 estudios</p>
             </motion.div>
 
             <motion.div
@@ -105,8 +105,8 @@ const DentalClinicAssistant = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              <h3 className="text-4xl font-bold text-cyan-600 mb-2">+30%</h3>
-              <p className="text-gray-700">Aumento en la satisfacción del paciente dental</p>
+              <h3 className="text-4xl font-bold text-cyan-600 mb-2">24/7</h3>
+              <p className="text-gray-700">Responde a tus pacientes también fuera de horario</p>
             </motion.div>
 
             <motion.div
@@ -116,8 +116,8 @@ const DentalClinicAssistant = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
-              <h3 className="text-4xl font-bold text-green-600 mb-2">5h</h3>
-              <p className="text-gray-700">Ahorro semanal en gestión de citas para el personal</p>
+              <h3 className="text-4xl font-bold text-green-600 mb-2">14 días</h3>
+              <p className="text-gray-700">De prueba para verlo con tus pacientes</p>
             </motion.div>
           </div>
         </div>
@@ -270,46 +270,48 @@ const DentalClinicAssistant = () => {
         </div>
       </section>
 
-      {/* Estudio de caso */}
+      {/* Qué hace IAEVA y qué dice la evidencia */}
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
             <div className="md:flex">
               <div className="md:w-1/2 bg-gradient-to-br from-iaeva-blue to-iaeva-purple p-12 text-white">
-                <div className="text-2xl font-bold mb-4">Análisis del sector</div>
-                <h3 className="text-3xl font-bold mb-6">Tu clínica dental con IAEVA</h3>
+                <h3 className="text-3xl font-bold mb-6">Qué hace IAEVA en tu clínica dental</h3>
                 <ul className="space-y-4">
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
-                    <span>Reducción de hasta 60% en ausencias de pacientes</span>
+                    <span>Responde el WhatsApp de la clínica a cualquier hora: precios, horarios y ubicación</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
-                    <span>Ahorro estimado de 42 horas mensuales en gestión administrativa</span>
+                    <span>Da, cambia y cancela citas en tu agenda sin que tu equipo tenga que intervenir</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
-                    <span>Aumento proyectado del 24% en la satisfacción del paciente</span>
+                    <span>Recuerda la cita el día antes y el paciente confirma o la cambia en el mismo chat</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-2 mt-1">→</span>
-                    <span>Potencial incremento del 15% en los ingresos mensuales</span>
+                    <span>Si alguien cancela, ofrece ese horario a quien esperaba uno antes</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 mt-1">→</span>
+                    <span>Ante cualquier consulta clínica, pasa la conversación a tu equipo</span>
                   </li>
                 </ul>
               </div>
               <div className="md:w-1/2 p-12">
-                <h3 className="text-xl font-bold mb-4">Basado en investigación de mercado</h3>
-                <blockquote className="italic text-gray-600 mb-6">
-                  "Nuestro análisis del sector dental muestra que las clínicas que implementan
-                  sistemas de gestión automatizada de pacientes experimentan una significativa
-                  reducción en ausencias y un aumento en eficiencia operativa.
-                  IAEVA ha sido diseñado específicamente para abordar estos desafíos en clínicas
-                  dentales, con resultados potenciales que transformarán tu operación diaria."
-                </blockquote>
-                <div>
-                  <p className="font-bold">Equipo de análisis de IAEVA</p>
-                  <p className="text-gray-500">Basado en investigación de mercado y mejores prácticas del sector</p>
-                </div>
+                <h3 className="text-xl font-bold mb-6">Qué dice la evidencia</h3>
+                <p className="text-gray-700 mb-4">
+                  Una revisión de 29 estudios encontró que los recordatorios reducen las ausencias un 34 % de media
+                  (Hasvold y Wootton, 2011). La revisión Cochrane de 2013 vio que la asistencia pasaba del 67,8 % al
+                  78,6 % con recordatorios por mensaje al móvil.
+                </p>
+                <p className="text-gray-700 mb-6">
+                  No hay estudios equivalentes hechos con WhatsApp, así que no te prometemos una cifra para tu clínica:
+                  en la prueba de 14 días ves tus propios datos.
+                </p>
+                <a href="/blog/automatizacion-reduce-ausencias-clinicas" className="text-iaeva-blue font-semibold underline">Leer el resumen de los estudios</a>
               </div>
             </div>
           </div>

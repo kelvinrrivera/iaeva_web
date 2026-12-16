@@ -28,7 +28,7 @@ const AsistenteIAFisioterapiaFR = () => {
         },
         {
             question: "Est-ce rentable pour un physiothérapeute indépendant ?",
-            answer: "Absolument. Beaucoup de nos clients sont des kinés qui travaillent seuls et ne peuvent pas arrêter un massage pour répondre au téléphone. IAEVA se rentabilise en récupérant seulement 2 rendez-vous par mois."
+            answer: "C'est fait pour ce cas : si vous travaillez seul, vous ne pouvez pas arrêter une séance pour répondre aux messages. Le plan Consultation coûte 39 USD par mois : il se rentabilise en récupérant un ou deux rendez-vous par mois, selon le prix de vos séances."
         }
     ];
 

@@ -86,24 +86,19 @@
   },
   "disclaimer": {
     "title": "Descargo de responsabilidad:",
-    "text1": "Esta calculadora de ROI proporciona una estimación basada en promedios del sector y resultados típicos observados en organizaciones de salud similares. Los resultados reales pueden variar dependiendo de tu implementación concreta, procesos organizativos y otros factores.",
+    "text1": "Es una estimación. Supone que las ausencias bajan un 34 %, la media de 29 estudios sobre recordatorios (Hasvold y Wootton, 2011), que IAEVA hace todos los recordatorios y que atiende la mitad de las citas y preguntas, porque el resto llega por teléfono o en persona. Tus resultados pueden ser otros: en la prueba de 14 días ves tus propios datos.",
     "text2": "Para un análisis de ROI personalizado adaptado a tu caso,",
     "contact_us": "escríbenos",
-    "text3": "para una consulta con uno de nuestros expertos en eficiencia sanitaria."
+    "text3": "y lo vemos con tus datos."
   },
   "benefits": {
     "title": "Beneficios más allá del ahorro directo",
     "reduction_title": "Reducción de ausencias",
-    "reduction_description": "Disminución de hasta un 60% en citas perdidas gracias a recordatorios inteligentes.",
+    "reduction_description": "Recordatorios que el paciente confirma por WhatsApp. En 29 estudios, los recordatorios redujeron las ausencias un 34 % de media.",
     "optimization_title": "Optimización de recursos",
-    "optimization_description": "Reducción del hasta un 40% en tiempo dedicado a tareas administrativas repetitivas.",
+    "optimization_description": "Menos llamadas repetitivas para tu recepción: IAEVA responde las preguntas frecuentes y gestiona las citas.",
     "roi_title": "Retorno de inversión rápido",
-    "roi_description": "La mayoría de centros médicos recuperan su inversión en menos de 6 meses."
-  },
-  "testimonial": {
-    "quote": "Implementar IAEVA nos permitió reducir las inasistencias en un hasta un 63% y optimizar en un 40% el tiempo de nuestro personal de recepción. El retorno de inversión fue evidente en menos de 3 meses.",
-    "author": "Dr. Carlos Rodríguez",
-    "role": "Director, Policlínica Martínez"
+    "roi_description": "Con la calculadora ves en cuánto tiempo recuperarías el coste del plan, con tus propias cifras."
   },
   "cta": {
     "title": "¿Quieres un análisis personalizado para tu centro?",

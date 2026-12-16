@@ -30,7 +30,7 @@ const AsistenteIAFisioterapia = () => {
         },
         {
             question: "¿Es rentable para un fisioterapeuta autónomo?",
-            answer: "Totalmente. Muchos de nuestros clientes son fisios que trabajan solos y no pueden parar una sesión para contestar mensajes. IAEVA se paga sola con recuperar solo 2 citas al mes."
+            answer: "Está pensado para ese caso: si trabajas solo, no puedes parar una sesión para contestar mensajes. El plan Consulta cuesta 39 USD al mes, así que se paga con recuperar una o dos citas al mes, según lo que cobres por sesión."
         }
     ];
 

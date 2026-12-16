@@ -189,7 +189,7 @@ const GuiaEficienciaClinica = () => {
                     type="stat"
                     data={[
                         { value: "24/7", label: "Disponibilidad real de agenda" },
-                        { value: "-40%", label: "Reducción típica de absentismo" },
+                        { value: "-34 %", label: "Ausencias con recordatorios: media de 29 estudios" },
                         { value: "100%", label: "Automatización de recordatorios" }
                     ]}
                 />

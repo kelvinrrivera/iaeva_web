@@ -14,12 +14,12 @@ organization:
   founded: 2024
   type: Software as a Service (SaaS)
   industry: Healthcare Technology
-  parent: KelvinScale
+  parent: Rivera Digital Media S.R.L.
   mission: |
     Transformar la gestión sanitaria mediante inteligencia artificial, mejorando 
     la eficiencia operativa y la experiencia del paciente de forma simultánea.
   founder: Kelvin Rivera
-  headquarters: Madrid, España
+  headquarters: Santo Domingo, República Dominicana
   contactEmail: info@iaeva.com
   socialMedia:
     linkedin: https://www.linkedin.com/in/kelvinrrivera/
@@ -157,11 +157,6 @@ keyPages:
     url: https://iaeva.com
     description: Página principal con información general sobre IAEVA
     keywords: IA sanitaria, asistente virtual médico, optimización agenda médica
-
-  - name: Casos de Uso
-    url: https://iaeva.com/casos-de-uso
-    description: Escenarios de aplicación en diferentes entornos sanitarios
-    keywords: casos uso IA salud, ejemplos asistente médico, aplicaciones IA sanidad
 
   - name: Calculadora ROI
     url: https://iaeva.com/calculadora-roi
