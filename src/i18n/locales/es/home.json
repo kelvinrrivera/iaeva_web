@@ -10,7 +10,7 @@
   "hero": {
     "badge": "Nueva Generación",
     "title": "Cada mensaje sin responder es una cita que se va a otra clínica",
-    "description": "IAEVA contesta tu WhatsApp al instante, a cualquier hora, y convierte esas conversaciones en citas. Pide confirmación a quien podría faltar, rellena los horarios que se cancelan y cada lunes te dice cuánto te ha hecho ganar.",
+    "description": "IAEVA contesta tu WhatsApp al instante, también de noche, y deja la cita reservada. Cuando alguien cancela, ofrece ese horario a tu lista de espera. Y cada lunes te dice cuánto dinero te ha hecho ganar.",
     "cta_primary": "Probar 14 días gratis",
     "cta_secondary": "Calcula cuánto estás perdiendo",
     "trust_line": "14 días gratis y sin permanencia: si cancelas antes de que termine la prueba, no pagas nada. Se conecta a tu WhatsApp Business en unos minutos.",
@@ -76,7 +76,8 @@
         "description": "Un resumen en tu WhatsApp con las citas reservadas, las que llegaron con la clínica cerrada y los horarios cancelados que se volvieron a ocupar, con su valor en tu moneda."
       }
     },
-    "cta": "Empezar mis 14 días gratis"
+    "cta": "Empezar mis 14 días gratis",
+    "also_heading": "Y además, sin que tengas que pedírselo"
   },
   "vapi_voice": {
     "badge": "Voz IA · próximamente",
@@ -279,7 +280,7 @@
     "question6": "¿En qué países está disponible?",
     "answer6": "En España, México, Colombia, Argentina, Chile, República Dominicana, Perú, Ecuador, Guatemala, Honduras, El Salvador, Costa Rica, Panamá, Paraguay y Uruguay. En cada país se aplica su ley de protección de datos, y en España además el RGPD y el AI Act.",
     "question7": "¿Cuánto cuesta?",
-    "answer7": "Hay tres planes: Consulta, 39 USD al mes; Clínica, 79 USD; y Centro, 149 USD. Sin permanencia. Si pagas el año, tienes 2 meses gratis. Los mensajes de WhatsApp los factura Meta aparte.",
+    "answer7": "Hay tres planes: Consulta, 39 USD al mes; Clínica, 79 USD; y Centro, 149 USD. En España se paga en euros, con la misma cifra (39 €, 79 € y 149 €). Sin permanencia. Si pagas el año, tienes 2 meses gratis. Los mensajes de WhatsApp los factura Meta aparte.",
     "question8": "¿La IA da consejos médicos?",
     "answer8": "No. Gestiona citas, horarios y precios. No diagnostica, no recomienda tratamientos ni valora la urgencia: ante cualquier consulta clínica pasa la conversación a tu equipo.",
     "question9": "¿Dónde se guardan los datos de mis pacientes?",
@@ -378,7 +379,7 @@
     "example_note": "Cifras de ejemplo. Las tuyas salen de tu propia agenda."
   },
   "book_everywhere": {
-    "heading": "Que te reserven por donde ya están",
+    "heading": "Y si quieres, que te reserven también fuera de WhatsApp",
     "description": "WhatsApp es solo el principio. IAEVA te da una página de reservas propia, un calendario para tu web y un conector para asistentes de IA. Todo cae en la misma agenda, con la misma confirmación por WhatsApp.",
     "items": {
       "page": {

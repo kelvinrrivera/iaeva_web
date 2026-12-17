@@ -24,28 +24,6 @@ const Hero = () => {
     ? "/video/iaeva-captions-fr.vtt"
     : "/video/iaeva-captions-es.vtt";
 
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.2,
-        delayChildren: 0.3
-      }
-    }
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
-        ease: [0.34, 1.56, 0.64, 1]
-      }
-    }
-  };
 
   // Efecto inicial para la precarga y timeout de fallback
   useEffect(() => {
@@ -215,20 +193,17 @@ const Hero = () => {
       </div>
 
       <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            animate={inView ? "visible" : "hidden"}
-            className="flex flex-col lg:flex-row items-center justify-between gap-12 mt-[3%]"
-          >
+          {/*
+            El texto del hero se pinta visible desde el primer momento (2026-12-17). Antes todo
+            el bloque arrancaba con opacity: 0 y solo aparecía cuando el JavaScript detectaba
+            que estaba en pantalla: el titular, que es el elemento del LCP, tardaba segundos
+            en verse en móvil. La animación se queda en el vídeo de la derecha.
+          */}
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-12 mt-[3%]">
             {/* Contenido izquierdo */}
-            <motion.div
-              variants={itemVariants}
-              className="w-full lg:w-1/2 space-y-8"
-            >
-              <motion.h1
+            <div className="w-full lg:w-1/2 space-y-8">
+              <h1
                 id="hero-heading"
-                variants={itemVariants}
                 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold leading-tight"
               >
                 <span className="relative">
@@ -249,26 +224,17 @@ const Hero = () => {
                     />
                   </motion.svg>
                 </span>
-              </motion.h1>
+              </h1>
 
-              <motion.p
-                variants={itemVariants}
-                className="text-lg md:text-xl text-gray-600 max-w-xl leading-relaxed mt-[9%]"
-              >
+              <p className="text-lg md:text-xl text-gray-600 max-w-xl leading-relaxed mt-[9%]">
                 {t('hero.description')}
-              </motion.p>
+              </p>
 
-            <motion.p
-              variants={itemVariants}
-              className="text-sm md:text-base text-gray-500 max-w-xl italic border-l-4 border-iaeva-teal/30 pl-4 py-1"
-            >
+            <p className="text-sm md:text-base text-gray-500 max-w-xl italic border-l-4 border-iaeva-teal/30 pl-4 py-1">
               {t('hero.trust_line')}
-            </motion.p>
+            </p>
 
-            <motion.div
-              variants={itemVariants}
-              className="flex flex-col sm:flex-row gap-4"
-            >
+            <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex flex-wrap gap-4 mt-8 justify-center lg:justify-start">
                 <CTAButton
                   text={t('hero.cta_primary')}
@@ -286,12 +252,14 @@ const Hero = () => {
                   dataTestId="hero-cta-secondary"
                 />
               </div>
-            </motion.div>
-          </motion.div>
+            </div>
+          </div>
 
           {/* Imagen derecha */}
           <motion.div
-            variants={itemVariants}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
             className="w-full lg:w-1/2"
           >
             <div className="relative h-full">
@@ -393,7 +361,7 @@ const Hero = () => {
               </motion.div>
             </div>
           </motion.div>
-        </motion.div>
+        </div>
       </div>
 
       {/* Scroll indicator */}

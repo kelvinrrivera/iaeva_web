@@ -103,10 +103,12 @@ const Index = () => {
         <Hero />
         <TrustBadges />
         <PainPoints />
+        {/* Las tres promesas (Features) y su prueba (ValueProof, el resumen de los lunes)
+            van seguidas; lo que las refuerza —reservas fuera de WhatsApp, integraciones—
+            pasa detrás de los precios (2026-12-17). */}
         <Features />
-        <IAEVAWhatsApp />
         <ValueProof />
-        <BookEverywhere />
+        <IAEVAWhatsApp />
         <HowItWorks />
         {/*
           Sección de llamadas por voz retirada (2026-09-23, T28).
@@ -124,9 +126,10 @@ const Index = () => {
         */}
         {/* Fuera de la home (2026-12-16): la guía y el «soporte de primer nivel» sacaban al
             visitante del recorrido de compra sin aportar una razón para probar. */}
-        <Integrations />
         <Compliance />
         <Pricing />
+        <BookEverywhere />
+        <Integrations />
         <FAQ />
         <CTASection />
       </div>
