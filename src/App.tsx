@@ -3,6 +3,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import WhatsAppBubble from "@/components/layout/WhatsAppBubble";
 import { useEffect, useState, lazy, Suspense } from "react";
 import { HelmetProvider } from "react-helmet-async";
 import OptimizedLoader from "@/components/shared/OptimizedLoader";
@@ -384,6 +385,7 @@ const App = () => {
                     </Suspense>
                   } />
                 </Routes>
+                <WhatsAppBubble />
               </LanguageRouterProvider>
             </BrowserRouter>
           </TooltipProvider>
