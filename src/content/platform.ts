@@ -12,103 +12,29 @@
  * Revisado: 2026-12-16.
  */
 
-export const LAST_REVIEWED = '2026-12-16';
+export const LAST_REVIEWED = '2026-12-23';
 
 export interface Market {
   code: string;
   name: string;
-  /** Ley o leyes de protección de datos aplicables. */
-  laws: string[];
-  /** Matiz que conviene contar, si lo hay. */
-  note?: string;
 }
 
 export const MARKETS: Market[] = [
-  {
-    code: 'ES',
-    name: 'España',
-    laws: [
-      'Reglamento General de Protección de Datos (RGPD, UE 2016/679)',
-      'Ley Orgánica 3/2018 de Protección de Datos (LOPDGDD)',
-      'Reglamento de Inteligencia Artificial (AI Act, UE 2024/1689)',
-    ],
-    note:
-      'El AI Act se aplica con el calendario del Ómnibus Digital (Reglamento UE 2026/1744). La obligación que afecta a un asistente como IAEVA, avisar de que es una IA, está en vigor desde el 2 de agosto de 2026.',
-  },
-  {
-    code: 'MX',
-    name: 'México',
-    laws: ['Ley Federal de Protección de Datos Personales en Posesión de los Particulares (2025)'],
-  },
-  {
-    code: 'CO',
-    name: 'Colombia',
-    laws: ['Ley Estatutaria 1581 de 2012 y Decreto 1377 de 2013'],
-  },
-  {
-    code: 'AR',
-    name: 'Argentina',
-    laws: ['Ley 25.326 de Protección de los Datos Personales'],
-  },
-  {
-    code: 'CL',
-    name: 'Chile',
-    laws: ['Ley 19.628 sobre Protección de la Vida Privada'],
-    note: 'Preparados para la Ley 21.719, que reforma la protección de datos y crea una agencia específica.',
-  },
-  {
-    code: 'DO',
-    name: 'República Dominicana',
-    laws: ['Ley 172-13 de Protección de Datos de Carácter Personal'],
-  },
-  {
-    code: 'PE',
-    name: 'Perú',
-    laws: ['Ley 29733 de Protección de Datos Personales'],
-  },
-  {
-    code: 'EC',
-    name: 'Ecuador',
-    laws: ['Ley Orgánica de Protección de Datos Personales (2021)'],
-  },
-  {
-    code: 'GT',
-    name: 'Guatemala',
-    laws: ['Constitución Política de la República de Guatemala'],
-    note: 'Aún sin ley general de protección de datos: IAEVA aplica las mismas garantías que en el resto de países.',
-  },
-  {
-    code: 'HN',
-    name: 'Honduras',
-    laws: ['Constitución de la República de Honduras'],
-    note: 'Aún sin ley general de protección de datos: IAEVA aplica las mismas garantías que en el resto de países.',
-  },
-  {
-    code: 'SV',
-    name: 'El Salvador',
-    laws: ['Ley para la Protección de Datos Personales (2024)'],
-  },
-  {
-    code: 'CR',
-    name: 'Costa Rica',
-    laws: ['Ley 8968 de Protección de la Persona frente al Tratamiento de sus Datos Personales'],
-  },
-  {
-    code: 'PA',
-    name: 'Panamá',
-    laws: ['Ley 81 de 2019 sobre Protección de Datos Personales'],
-  },
-  {
-    code: 'PY',
-    name: 'Paraguay',
-    laws: ['Ley 7593/2025 de Protección de Datos Personales'],
-    note: 'La ley está en periodo de adaptación hasta su plena vigencia, prevista para finales de 2027.',
-  },
-  {
-    code: 'UY',
-    name: 'Uruguay',
-    laws: ['Ley 18.331 de Protección de Datos Personales'],
-  },
+  { code: 'ES', name: 'España' },
+  { code: 'MX', name: 'México' },
+  { code: 'CO', name: 'Colombia' },
+  { code: 'AR', name: 'Argentina' },
+  { code: 'CL', name: 'Chile' },
+  { code: 'DO', name: 'República Dominicana' },
+  { code: 'PE', name: 'Perú' },
+  { code: 'EC', name: 'Ecuador' },
+  { code: 'GT', name: 'Guatemala' },
+  { code: 'HN', name: 'Honduras' },
+  { code: 'SV', name: 'El Salvador' },
+  { code: 'CR', name: 'Costa Rica' },
+  { code: 'PA', name: 'Panamá' },
+  { code: 'PY', name: 'Paraguay' },
+  { code: 'UY', name: 'Uruguay' },
 ];
 
 export const MARKET_NAMES = MARKETS.map((m) => m.name);

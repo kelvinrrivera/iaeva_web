@@ -4,7 +4,7 @@ import PageLayout from '@/components/layout/PageLayout';
 import SEOHead from '@/components/shared/SEOHead';
 import { organizationSchema, generateBreadcrumbs, socialProfiles, createFAQSchema } from '@/lib/schema';
 import { SIGNUP_URL } from '@/config/app-urls';
-import { MARKETS, MEASURES, COMPLIANCE_DISCLAIMER, LAST_REVIEWED } from '@/content/platform';
+import { MEASURES, COMPLIANCE_DISCLAIMER, LAST_REVIEWED } from '@/content/platform';
 
 const FAQS = [
   {
@@ -51,10 +51,10 @@ const CumplimientoNormativo = () => {
   return (
     <PageLayout>
       <SEOHead
-        title="Cumplimiento normativo: AI Act, RGPD y leyes de datos por país | IAEVA"
-        description="Cómo cumple IAEVA el AI Act, el RGPD y las leyes de protección de datos de los 15 países donde opera: aviso de IA, sin diagnóstico, supervisión humana y datos en la UE."
+        title="Cumplimiento normativo: RGPD y AI Act en clínicas | IAEVA"
+        description="Cómo aplica IAEVA el RGPD y el AI Act en todas las clínicas de España y Latinoamérica: aviso de IA, sin diagnóstico, supervisión humana y datos en la UE."
         canonicalUrl="/cumplimiento-normativo"
-        keywords="AI Act clínicas, cumplimiento RGPD asistente IA, chatbot WhatsApp protección de datos, ley 1581 chatbot, LFPDPPP asistente virtual, artículo 50 AI Act"
+        keywords="AI Act clínicas, cumplimiento RGPD asistente IA, chatbot WhatsApp protección de datos, artículo 50 AI Act"
         structuredData={[organizationSchema, createFAQSchema(FAQS)]}
         socialProfiles={socialProfiles}
         breadcrumbs={breadcrumbs}
@@ -67,14 +67,14 @@ const CumplimientoNormativo = () => {
               <Link to="/" className="hover:text-iaeva-blue-dark">Inicio</Link> / Cumplimiento normativo
             </nav>
             <h1 className="mt-4 text-4xl md:text-5xl font-display font-bold text-gray-900 leading-tight">
-              Cumplimiento normativo en cada país
+              Cumplimiento normativo
             </h1>
             <p className="mt-6 text-lg text-gray-700 leading-relaxed max-w-3xl">
               IAEVA es un asistente de WhatsApp que gestiona la agenda de clínicas y centros de salud. Esta página
-              explica qué leyes aplican en cada mercado donde está disponible y qué hace el producto para cumplirlas.
+              explica qué normas sigue en España y Latinoamérica y qué hace el producto para cumplirlas.
             </p>
             <p className="mt-3 text-sm text-gray-500">
-              Revisado el <time dateTime={LAST_REVIEWED}>13 de diciembre de 2026</time>.
+              Revisado el <time dateTime={LAST_REVIEWED}>23 de diciembre de 2026</time>.
             </p>
           </div>
         </section>
@@ -120,26 +120,18 @@ const CumplimientoNormativo = () => {
           </div>
         </section>
 
-        <section aria-labelledby="paises" className="py-14 bg-white">
+        <section aria-labelledby="datos" className="py-14 bg-white">
           <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-            <h2 id="paises" className="text-2xl md:text-3xl font-display font-bold text-gray-900">
-              Leyes de protección de datos por país
+            <h2 id="datos" className="text-2xl md:text-3xl font-display font-bold text-gray-900">
+              Protección de datos: el RGPD como base
             </h2>
-            <dl className="mt-8 divide-y divide-gray-200 border-y border-gray-200">
-              {MARKETS.map((m) => (
-                <div key={m.code} className="grid gap-2 py-5 sm:grid-cols-[12rem_minmax(0,1fr)] sm:gap-6">
-                  <dt className="font-semibold text-gray-900">{m.name}</dt>
-                  <dd className="text-gray-700 leading-relaxed">
-                    <ul className="space-y-1">
-                      {m.laws.map((l) => <li key={l}>{l}</li>)}
-                    </ul>
-                    {m.note && <p className="mt-2 text-sm text-gray-500">{m.note}</p>}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+            <p className="mt-5 text-gray-700 leading-relaxed">
+              IAEVA toma como referencia el Reglamento General de Protección de Datos (RGPD, UE 2016/679) para todas
+              las clínicas, en España y en Latinoamérica. Si la ley local de la clínica añade obligaciones, también
+              se aplican.
+            </p>
             <p className="mt-6 text-gray-700 leading-relaxed">
-              En todos los países se aplica además la Política de WhatsApp Business de Meta: el paciente inicia la
+              Se aplica además la Política de WhatsApp Business de Meta: el paciente inicia la
               conversación o da su permiso, y los mensajes fuera de la ventana de 24 horas usan plantillas aprobadas.
             </p>
           </div>

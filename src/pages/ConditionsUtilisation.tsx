@@ -167,10 +167,10 @@ const ConditionsUtilisation = () => {
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">12. Loi applicable et résolution des litiges</h2>
             <p className="mb-4">
-              Ces Conditions sont régies par les lois de la République dominicaine, sans préjudice des droits que la loi de votre pays vous reconnaît en tant que consommateur.
+              Ces Conditions sont régies par la loi du lieu d'établissement du titulaire d'IAEVA, sans préjudice des droits que la loi de votre pays vous reconnaît. Le traitement des données personnelles est régi par le RGPD.
             </p>
             <p className="mb-6">
-              Tout litige découlant de ces Conditions est soumis aux tribunaux de Saint-Domingue, République dominicaine.</p>
+              Tout litige découlant de ces Conditions est soumis aux tribunaux compétents du lieu d'établissement du titulaire, sauf si la loi de votre pays en désigne d'autres.</p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">13. Contact</h2>
             <p className="mb-6">

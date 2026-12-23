@@ -18,7 +18,6 @@ interface SEOHeadProps {
     twitter?: string;
     facebook?: string;
     instagram?: string;
-    instagram?: string;
     youtube?: string;
     pinterest?: string;
   };

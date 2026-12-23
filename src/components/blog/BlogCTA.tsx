@@ -29,7 +29,7 @@ const BlogCTA = ({ category }: BlogCTAProps) => {
             case 'Legal':
                 return {
                     title: 'Preparado para el AI Act',
-                    description: 'Aviso de IA en cada conversación, sin triaje ni diagnóstico y datos en la UE. Mira cómo cumple IAEVA en cada país.',
+                    description: 'Aviso de IA en cada conversación, sin triaje ni diagnóstico y datos en la UE. Mira cómo aplica IAEVA el RGPD y el AI Act.',
                     link: '/cumplimiento-normativo',
                     label: 'Ver cumplimiento normativo',
                     icon: <MessageSquare className="w-6 h-6" />

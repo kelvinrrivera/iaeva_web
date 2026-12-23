@@ -25,53 +25,16 @@ organization:
     instagram: https://www.instagram.com/iaeva.ia/
 
 solutions:
-  - name: Asistente Virtual Médico
+  - name: IAEVA
     description: |
-      Sistema multicanal de comunicación con pacientes para gestión automatizada de citas,
-      recordatorios y resolución de consultas frecuentes a través de IA conversacional.
-    useCases:
-      - Programación automática de citas 24/7
-      - Gestión de recordatorios y confirmaciones
-      - Reprogramación inteligente de cancelaciones
-      - Resolución de dudas frecuentes
-      - Seguimiento post-consulta
-    benefits:
-      - Reducción del 70% en carga administrativa
-      - Atención inmediata 24/7 sin personal adicional
-      - Personalización de la comunicación según paciente
-      - Análisis automático de patrones de comunicación
-
-  - name: Optimización de Agendas Médicas
-    description: |
-      Algoritmos predictivos que optimizan la programación de citas y reducen hasta un 60%
-      las ausencias, maximizando la ocupación y rentabilidad de la clínica.
-    useCases:
-      - Predicción de probabilidad de ausencias
-      - Distribución eficiente de recursos médicos
-      - Minimización de tiempos de espera
-      - Programación basada en patrones históricos
-      - Optimización dinámica ante cancelaciones
-    benefits:
-      - Reducción del 60% en ausencias
-      - Incremento del 25% en ocupación de agendas
-      - Mejora del 20% en rentabilidad por consulta
-      - Optimización basada en patrones históricos
-
-  - name: Plataforma de Análisis de citas
-    description: |
-      Dashboard analítico con métricas clave para monitorizar y mejorar continuamente
-      la eficiencia operativa del centro médico.
-    useCases:
-      - Análisis de tendencias de asistencia
-      - Identificación de áreas de mejora
-      - Métricas de rendimiento por departamento
-      - Optimización continua basada en datos
-      - Reportes personalizados para dirección
-    benefits:
-      - Visualización en tiempo real de KPIs
-      - Detección temprana de problemas
-      - Decisiones basadas en datos reales
-      - Seguimiento de mejoras implementadas
+      Asistente de WhatsApp con inteligencia artificial para clínicas y centros de salud: da citas, envía recordatorios, gestiona la lista de espera y pasa la conversación al equipo cuando hace falta.
+    features:
+      - Da, cambia y cancela citas por WhatsApp a cualquier hora
+      - Recordatorios y confirmación de citas
+      - Lista de espera
+      - Bandeja compartida para el equipo
+      - Notas de voz
+      - Google Calendar y API pública
 
 medicalTools:
   - name: Calculadora IMC Avanzada
@@ -111,46 +74,6 @@ medicalTools:
       - conversor valores analítica
       - conversión mg/dl a mmol/l
       - unidades médicas internacionales
-
-benefits:
-  - Reducción del 60% en ausencias de pacientes
-  - Disminución del 70% en carga administrativa
-  - Mejora del 35% en satisfacción del paciente
-  - Aumento del 25% en eficiencia operativa
-  - ROI promedio de 300% en el primer año
-  - Optimización automática de agendas médicas
-  - Reducción de costes operativos
-  - Experiencia del paciente mejorada
-
-technicalSpecifications:
-  architecture: Cloud-based SaaS
-  deployment: Web application + API integrations
-  availability: 99.9% uptime SLA
-  dataPrivacy: Cifrado de extremo a extremo
-  apiAccess: REST API disponible
-  languages: Compatible con múltiples idiomas
-  browsers: Compatible con Chrome, Firefox, Safari, Edge
-  mobile: Responsive design para dispositivos móviles
-  updates: Actualizaciones automáticas regulares
-
-caseStudies:
-  - title: "Caso Práctico: Optimización de agenda médica con IA"
-    url: https://iaeva.com/blog/caso-practico-optimizacion-agenda-medica-ia
-    results: "40% reducción en ausencias, 30% incremento en eficiencia operativa"
-    industry: Hospital público
-    implementation: 3 meses
-  
-  - title: "10 ventajas de implementar un asistente virtual con IA en la gestión de citas"
-    url: https://iaeva.com/blog/ventajas-asistente-virtual-ia-gestion-citas
-    results: "Automatización del 85% de las interacciones con pacientes, reducción del 70% en tiempo administrativo"
-    industry: Clínica privada especializada
-    implementation: 2 meses
-  
-  - title: "Cómo la automatización reduce las ausencias en clínicas y hospitales"
-    url: https://iaeva.com/blog/automatizacion-reduce-ausencias-clinicas
-    results: "60% reducción en costes asociados a ausencias, mejora significativa en rentabilidad"
-    industry: Red de centros médicos
-    implementation: 4 meses
 
 keyPages:
   - name: Inicio
@@ -229,19 +152,13 @@ keywords:
 
 faq:
   - question: "¿Qué es IAEVA?"
-    answer: "IAEVA es un asistente virtual inteligente especializado en el sector sanitario que optimiza agendas médicas, reduce ausencias de pacientes y mejora la eficiencia operativa en hospitales y clínicas."
-  
-  - question: "¿Cómo reduce IAEVA las ausencias de pacientes?"
-    answer: "IAEVA utiliza algoritmos predictivos para identificar patrones de ausencias, envía recordatorios personalizados por múltiples canales, y ofrece reprogramación instantánea cuando detecta posibles cancelaciones."
-  
-  - question: "¿Es compatible con otros sistemas de gestión hospitalaria?"
-    answer: "Sí, IAEVA se integra con la mayoría de sistemas EMR, HMS y software de gestión de citas médicas a través de APIs seguras y conectores personalizados."
-  
-  - question: "¿Qué idiomas soporta IAEVA?"
-    answer: "Actualmente IAEVA está disponible en español y francés, con planes de expansión a inglés, portugués y otros idiomas próximamente."
-  
-  - question: "¿Cuánto tiempo lleva implementar IAEVA en mi centro médico?"
-    answer: "El tiempo promedio de implementación es de 2-4 meses, dependiendo de la complejidad de los sistemas existentes y la personalización requerida."
+    answer: "Un asistente de WhatsApp con inteligencia artificial para clínicas y centros de salud. Gestiona agenda y recepción; no diagnostica ni hace triaje."
+
+  - question: "¿Se conecta con otros programas?"
+    answer: "Se conecta con Google Calendar y calendarios ICS, y tiene una API pública para otros programas."
+
+  - question: "¿Cómo trata los datos de los pacientes?"
+    answer: "El RGPD es la referencia para todas las clínicas. La clínica es la responsable del tratamiento e IAEVA actúa como encargado."
 
 contact:
   website: https://iaeva.com/contacto

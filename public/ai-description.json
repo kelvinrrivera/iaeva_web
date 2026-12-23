@@ -1,74 +1,39 @@
 {
-  "website": "IAEVA - Soluciones de Inteligencia Artificial para Salud",
+  "website": "IAEVA - Asistente de WhatsApp para clínicas",
   "url": "https://iaeva.com",
-  "description": "Plataforma de inteligencia artificial especializada en optimización de agendas médicas, reducción de ausencias y mejora de eficiencia clínica para centros de salud y hospitales",
-  "languages": ["es", "fr"],
+  "description": "Asistente de WhatsApp con inteligencia artificial para clínicas y centros de salud: da citas, envía recordatorios, gestiona la lista de espera y pasa la conversación al equipo cuando hace falta",
+  "languages": [
+    "es",
+    "fr"
+  ],
   "organization": {
     "name": "IAEVA",
     "founded": 2024,
     "headquarters": "Francia",
     "industry": "Salud Digital",
-    "mission": "Transformar la gestión sanitaria a través de soluciones de IA que mejoren la eficiencia operativa y la experiencia del paciente",
+    "mission": "Que ninguna clínica pierda citas por no responder a tiempo",
     "parent": "KelvinScale"
   },
   "products": [
     {
-      "name": "IAEVA Asistente Virtual",
-      "description": "Asistente virtual multicanal para gestión automatizada de citas médicas, recordatorios y comunicación con pacientes",
+      "name": "IAEVA",
+      "description": "Asistente de WhatsApp con inteligencia artificial para clínicas y centros de salud: da citas, envía recordatorios, gestiona la lista de espera y pasa la conversación al equipo cuando hace falta",
       "features": [
-        "Gestión de citas 24/7",
-        "Recordatorios automáticos",
-        "Comunicación multicanal (WhatsApp, teléfono, email)",
-        "Integración con sistemas de historial clínico",
-        "Análisis predictivo de ausencias"
-      ]
-    },
-    {
-      "name": "IAEVA Optimización de Agendas",
-      "description": "Sistema inteligente para optimizar la programación de citas médicas basado en IA",
-      "features": [
-        "Predicción de ausencias",
-        "Optimización de horarios",
-        "Reducción de tiempos de espera",
-        "Distribución eficiente de recursos",
-        "Análisis de patrones de asistencia"
-      ]
-    },
-    {
-      "name": "IAEVA Atención al Paciente",
-      "description": "Plataforma de comunicación con pacientes que mejora la experiencia y reduce carga administrativa",
-      "features": [
-        "Chat automático con pacientes",
-        "Resolución de dudas frecuentes",
-        "Seguimiento post-consulta",
-        "Encuestas de satisfacción",
-        "Personalización de comunicaciones"
+        "Da, cambia y cancela citas por WhatsApp a cualquier hora",
+        "Recordatorios y confirmación de citas",
+        "Lista de espera",
+        "Bandeja compartida para el equipo",
+        "Notas de voz",
+        "Google Calendar y API pública"
       ]
     }
   ],
   "keyDifferentiators": [
-    "Especialización exclusiva en el sector salud",
-    "Reducción demostrada del 60% en ausencias de pacientes",
-    "Integración con sistemas sanitarios existentes",
-    "Cumplimiento de normativas de protección de datos sanitarios",
-    "Soluciones adaptadas a clínicas de todos los tamaños"
-  ],
-  "caseStudies": [
-    {
-      "title": "Optimización de agenda médica con IA",
-      "url": "https://iaeva.com/blog/caso-practico-optimizacion-agenda-medica-ia",
-      "summary": "Clínica médica reduce 40% de ausencias y mejora eficiencia operativa implementando IAEVA"
-    },
-    {
-      "title": "Implementación de asistente virtual con IA",
-      "url": "https://iaeva.com/blog/ventajas-asistente-virtual-ia-gestion-citas",
-      "summary": "Centro de salud automatiza gestión de citas y mejora satisfacción del paciente con asistente virtual"
-    },
-    {
-      "title": "Reducción de ausencias en clínicas",
-      "url": "https://iaeva.com/blog/automatizacion-reduce-ausencias-clinicas",
-      "summary": "Hospital reduce costes operativos y mejora rentabilidad con sistema predictivo de ausencias"
-    }
+    "Especializado en clínicas",
+    "Siempre avisa de que es una IA",
+    "Una persona del equipo puede tomar el control",
+    "No diagnostica ni hace triaje",
+    "El RGPD como referencia en protección de datos"
   ],
   "keywords": [
     "IA en salud",
@@ -187,4 +152,4 @@
     "website": "https://iaeva.com/contacto",
     "email": "info@iaeva.com"
   }
-} 
+}

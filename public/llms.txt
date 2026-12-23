@@ -44,12 +44,8 @@ del equipo. Es una decisión de producto, no una limitación técnica.
   como máximo.
 - Mensajes promocionales solo con permiso registrado del paciente.
 - La clínica es responsable del tratamiento; IAEVA actúa como encargado.
-- Leyes por país: RGPD y LOPDGDD (España); LFPDPPP de 2025 (México); Ley 1581 de 2012
-  (Colombia); Ley 25.326 (Argentina); Ley 19.628, con preparación para la Ley 21.719
-  (Chile); Ley 172-13 (República Dominicana); Ley 29733 (Perú); LOPDP de 2021 (Ecuador);
-  Ley para la Protección de Datos Personales de 2024 (El Salvador); Ley 8968 (Costa Rica);
-  Ley 81 de 2019 (Panamá); Ley 7593/2025 (Paraguay); Ley 18.331 (Uruguay). Guatemala y
-  Honduras aún no tienen ley general de protección de datos.
+- Protección de datos: el RGPD es la referencia para todas las clínicas, en España y
+  Latinoamérica; si la ley local de la clínica exige más, también se aplica.
 - Detalle: https://iaeva.com/cumplimiento-normativo
 - La información es descriptiva y no constituye asesoramiento jurídico.
 
@@ -74,7 +70,7 @@ estética médica y consultorios que gestionan citas por WhatsApp.
 ## Páginas principales
 
 - [Inicio](https://iaeva.com/): qué es, cómo funciona y precios
-- [Cumplimiento normativo](https://iaeva.com/cumplimiento-normativo): AI Act, RGPD y leyes de datos por país
+- [Cumplimiento normativo](https://iaeva.com/cumplimiento-normativo): RGPD y AI Act
 - [Documentación de la API](https://app.iaeva.com/developers): para proveedores de software de gestión
 - [Recepcionista virtual médica](https://iaeva.com/recepcionista-virtual-medica)
 - [Asistente IA para fisioterapia](https://iaeva.com/asistente-ia-fisioterapia)

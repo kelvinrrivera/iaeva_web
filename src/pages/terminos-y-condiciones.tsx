@@ -85,7 +85,7 @@ const TermsAndConditions = () => {
               <p>Nos reservamos el derecho de modificar estos términos en cualquier momento. Es tu responsabilidad revisarlos periódicamente. Si sigues usando IAEVA después de una modificación, eso supone tu aceptación de los nuevos términos.</p>
               
               <h2>9. Ley aplicable</h2>
-              <p>Estos términos se rigen por las leyes de la República Dominicana y cualquier disputa se somete a los tribunales de Santo Domingo, sin perjuicio de los derechos que la ley de tu país te reconozca como consumidor.</p>
+              <p>Estos términos se rigen por la ley del lugar donde está establecido el titular de IAEVA, sin perjuicio de los derechos que la ley de tu país te reconozca. El tratamiento de datos personales se rige por el RGPD.</p>
               
               <h2>10. Contacto</h2>
               <p>Si tienes alguna pregunta sobre estos términos, escríbenos a través de legal@iaeva.com.</p>
