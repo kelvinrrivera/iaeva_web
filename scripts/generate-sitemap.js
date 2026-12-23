@@ -16,6 +16,7 @@ const BASE_URL = 'https://iaeva.com';
 // Static routes configuration (migrated from existing sitemap.xml)
 const staticRoutes = [
     { loc: '/', changefreq: 'daily', priority: '1.0' },
+    { loc: '/como-funciona', changefreq: 'monthly', priority: '0.9' },
     { loc: '/cumplimiento-normativo', changefreq: 'monthly', priority: '0.8' },
     { loc: '/calculadora-roi', changefreq: 'monthly', priority: '0.7' },
     // /contacto retirado del sitemap (2026-09-23). La ruta sigue respondiendo —hay

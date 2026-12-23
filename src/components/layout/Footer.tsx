@@ -129,6 +129,11 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/como-funciona" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  Cómo funciona
+                </Link>
+              </li>
+              <li>
                 <Link to="/calculadora-roi" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
                   {t('footer.links.company.calculator')}
                 </Link>

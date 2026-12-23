@@ -98,7 +98,7 @@ const ProcessStep = ({ number, title, description, isActive = false }) => {
 
 // Componente principal mejorado
 const HowItWorks = () => {
-  const { t } = useTranslation('home');
+  const { t, i18n } = useTranslation('home');
   const sectionRef = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
   const titleRef = useRef(null);
@@ -215,6 +215,15 @@ const HowItWorks = () => {
                 />
 
                 {/* Step 4 removed */}
+                {i18n.language?.startsWith('es') && (
+                  <Link
+                    to="/como-funciona"
+                    className="inline-flex min-h-11 items-center gap-2 font-semibold text-iaeva-blue-dark underline underline-offset-4"
+                  >
+                    Mira qué pasa cuando un paciente escribe
+                    <ArrowRight className="h-5 w-5" aria-hidden="true" />
+                  </Link>
+                )}
               </div>
             </div>
 

@@ -139,6 +139,7 @@ const Navbar = () => {
   // Elementos de navegación con sus traducciones
   const navItems = [
     { path: '/', label: t('navbar.home') },
+    ...(i18n.language.startsWith('es') ? [{ path: '/como-funciona', label: 'Cómo funciona' }] : []),
     {
       label: 'Soluciones',
       isDropdown: true,
