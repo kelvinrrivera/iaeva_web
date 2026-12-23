@@ -40,12 +40,12 @@ const PrivacyPolicy = () => {
             <h1 className="text-3xl md:text-4xl font-bold mb-8">Política de privacidad</h1>
             
             <div className="prose prose-lg max-w-none">
-              <p className="text-gray-500 mb-8">Última actualización: 1 de junio de 2023</p>
+              <p className="text-gray-500 mb-8">Última actualización: 23 de diciembre de 2026</p>
               
               <p>En IAEVA, respetamos tu privacidad y nos comprometemos a proteger tus datos personales. Esta política de privacidad te explica cómo cuidamos tus datos personales cuando visitas nuestro sitio web o utilizas nuestros servicios, cuáles son tus derechos de privacidad y cómo te protege la ley.</p>
               
               <h2>1. Información importante y quiénes somos</h2>
-              <p>Esta política de privacidad se aplica a todos los datos personales procesados por Rivera Digital Media S.R.L. (RNC 014-0016893-4, Santo Domingo, República Dominicana), titular de IAEVA, a través de nuestro sitio web, aplicaciones, herramientas y servicios.</p>
+              <p>Esta política de privacidad se aplica a todos los datos personales procesados por Kelvin Rivera, empresario individual (micro-entrepreneur) establecido en Francia, que opera con el nombre comercial KelvinScale (kelvinscale.net), titular de IAEVA, a través de nuestro sitio web, aplicaciones, herramientas y servicios.</p>
               
               <h2>2. Los datos que recopilamos sobre ti</h2>
               <p>Podemos recopilar, utilizar, almacenar y transferir diferentes tipos de datos personales sobre ti:</p>

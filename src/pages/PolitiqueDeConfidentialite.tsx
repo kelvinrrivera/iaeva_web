@@ -19,12 +19,12 @@ const PolitiqueDeConfidentialite = () => {
           
           <div className="prose prose-lg max-w-none">
             <p className="text-lg text-gray-600 mb-6">
-              Date de dernière mise à jour: 1 mai 2025
+              Date de dernière mise à jour: 23 décembre 2026
             </p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">1. Introduction</h2>
             <p>
-              IAEVA est un assistant virtuel intelligent pour le secteur médical développé par Rivera Digital Media S.R.L. (RNC 014-0016893-4), dont le siège est à Saint-Domingue, République dominicaine ("nous", "notre" ou "Rivera Digital Media"). Cette Politique de Confidentialité explique comment nous collectons, utilisons, traitons, transférons et protégeons les informations obtenues via la plateforme IAEVA, avec une attention particulière à la sensibilité des données médicales et du secteur de la santé.
+              IAEVA est un assistant virtuel intelligent pour le secteur médical développé par Kelvin Rivera, entrepreneur individuel (micro-entrepreneur) établi en France, exerçant sous le nom commercial KelvinScale (kelvinscale.net) ("nous", "notre" ou "KelvinScale"). Cette Politique de Confidentialité explique comment nous collectons, utilisons, traitons, transférons et protégeons les informations obtenues via la plateforme IAEVA, avec une attention particulière à la sensibilité des données médicales et du secteur de la santé.
             </p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">2. Données que nous pouvons collecter</h2>
@@ -130,7 +130,8 @@ const PolitiqueDeConfidentialite = () => {
               Si vous avez des questions concernant cette politique ou nos pratiques de confidentialité, contactez-nous à:
             </p>
             <p className="mb-8">
-              <strong>Rivera Digital Media S.R.L.</strong><br />
+              <strong>Kelvin Rivera — KelvinScale</strong><br />
+              Entrepreneur individuel (micro-entrepreneur), France<br />
               Attention: Délégué à la Protection des Données<br />
               Email: <a href="mailto:contacto@kelvinscale.net" className="text-iaeva-blue hover:underline">contacto@kelvinscale.net</a><br />
             </p>

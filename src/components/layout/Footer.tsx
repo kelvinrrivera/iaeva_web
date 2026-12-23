@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { SIGNUP_URL } from '@/config/app-urls';
 import { DEVELOPERS_URL } from '@/content/platform';
-import { Phone, Mail, MapPin, Facebook, Twitter, Linkedin, Instagram } from 'lucide-react';
+import { Phone, Mail, MapPin, Facebook, Twitter, Instagram } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import logo from "/logo/logo.svg"; // Vite accede a /public directamente
 import { useLocation } from 'react-router-dom';
@@ -60,10 +60,10 @@ const Footer = () => {
               </a>*/}
               <div className="flex items-center space-x-3">
                 <span className="text-gray-400 text-sm hidden sm:inline-block">
-                  {t('footer.contact_founder', 'Contactar con el fundador')}
+                  {t('footer.follow_instagram', 'Síguenos en Instagram')}
                 </span>
-                <a href="https://www.linkedin.com/in/kelvinrrivera/" className="text-gray-400 hover:text-iaeva-light-blue transition-colors" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-                  <Linkedin size={20} />
+                <a href="https://www.instagram.com/iaeva.ia/" className="text-gray-400 hover:text-iaeva-light-blue transition-colors" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                  <Instagram size={20} />
                 </a>
               </div>
               {/*<a href="#" className="text-gray-400 hover:text-iaeva-light-blue transition-colors" aria-label="Instagram">

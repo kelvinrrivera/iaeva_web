@@ -8,7 +8,7 @@ IAEVA es una plataforma SaaS especializada en el sector sanitario que utiliza in
 
 **Idiomas soportados:** Español (principal), Francés
 
-**Empresa matriz:** KelvinScale Networks S.L.
+**Titular:** Kelvin Rivera, empresario individual (micro-entrepreneur) en Francia, nombre comercial KelvinScale
 
 ## Propuesta de valor
 

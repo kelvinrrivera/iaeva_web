@@ -10,6 +10,6 @@ export const AUTHORS = {
     name: 'Kelvin Rivera',
     role: 'Fundador de IAEVA',
     bio: 'Fundador de IAEVA, el asistente de WhatsApp con IA para clínicas. Trabaja en la automatización de la agenda y la recepción de centros de salud en España y Latinoamérica.',
-    url: 'https://www.linkedin.com/in/kelvinrrivera/',
+    url: 'https://www.instagram.com/iaeva.ia/',
   },
 } satisfies Record<string, Author>;

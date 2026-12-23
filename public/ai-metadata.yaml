@@ -14,15 +14,15 @@ organization:
   founded: 2024
   type: Software as a Service (SaaS)
   industry: Healthcare Technology
-  parent: Rivera Digital Media S.R.L.
+  parent: KelvinScale (Kelvin Rivera, micro-entrepreneur)
   mission: |
     Transformar la gestión sanitaria mediante inteligencia artificial, mejorando 
     la eficiencia operativa y la experiencia del paciente de forma simultánea.
   founder: Kelvin Rivera
-  headquarters: Santo Domingo, República Dominicana
+  headquarters: Francia
   contactEmail: info@iaeva.com
   socialMedia:
-    linkedin: https://www.linkedin.com/in/kelvinrrivera/
+    instagram: https://www.instagram.com/iaeva.ia/
 
 solutions:
   - name: Asistente Virtual Médico
@@ -249,4 +249,4 @@ contact:
   phone: "+34649061730"
   
   socialProfiles:
-    linkedin: "https://www.linkedin.com/in/kelvinrrivera/"
+    instagram: "https://www.instagram.com/iaeva.ia/"

@@ -19,7 +19,7 @@ const PoliticaDeCookies = () => {
           
           <div className="prose prose-lg max-w-none">
             <p className="text-lg text-gray-600 mb-6">
-              Fecha de última actualización: 1 de mayo de 2025
+              Fecha de última actualización: 23 de diciembre de 2026
             </p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">1. ¿Qué son las cookies?</h2>
@@ -36,7 +36,7 @@ const PoliticaDeCookies = () => {
               <li><strong>Cookies de rendimiento:</strong> Nos ayudan a entender cómo los visitantes interactúan con nuestro sitio web recopilando información de forma anónima. Esto nos permite mejorar continuamente nuestro sitio y tu experiencia.</li>
               <li><strong>Cookies de funcionalidad:</strong> Permiten al sitio web recordar las elecciones que haces (como tu nombre de usuario, idioma o región) y proporcionar funciones más personales.</li>
               <li><strong>Cookies de publicidad/seguimiento:</strong> Utilizadas para entregar publicidad más relevante para ti y tus intereses, limitar el número de veces que ves un anuncio y ayudar a medir la efectividad de las campañas publicitarias.</li>
-              <li><strong>Cookies de medios sociales:</strong> Permiten que el sitio web interactúe con servicios de redes sociales como Facebook, Twitter o LinkedIn.</li>
+              <li><strong>Cookies de medios sociales:</strong> Permiten que el sitio web interactúe con servicios de redes sociales como Facebook, Twitter o Instagram.</li>
             </ul>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">3. Cookies específicas que utilizamos</h2>
@@ -107,14 +107,15 @@ const PoliticaDeCookies = () => {
               Si tienes alguna pregunta sobre nuestra Política de Cookies, escríbenos a:
             </p>
             <p className="mb-8">
-              <strong>Rivera Digital Media S.R.L.</strong><br />
+              <strong>Kelvin Rivera — KelvinScale</strong><br />
+              Empresario individual (micro-entrepreneur), Francia<br />
               Email: <a href="mailto:contacto@kelvinscale.net" className="text-iaeva-blue hover:underline">contacto@kelvinscale.net</a><br />
             </p>
             
             <hr className="my-12 border-gray-300" />
             
             <p className="text-sm text-gray-500">
-              © {new Date().getFullYear()} Rivera Digital Media S.R.L. - Todos los derechos reservados.
+              © {new Date().getFullYear()} Kelvin Rivera (KelvinScale) - Todos los derechos reservados.
             </p>
           </div>
         </div>

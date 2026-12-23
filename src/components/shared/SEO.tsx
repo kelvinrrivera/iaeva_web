@@ -33,7 +33,7 @@ const organizationData = {
   "logo": "https://iaeva.com/logo/logo.png",
   "sameAs": [
     "https://twitter.com/iaeva_health",
-    "https://www.linkedin.com/company/iaeva-health",
+    "https://www.instagram.com/iaeva.ia/",
     "https://www.facebook.com/iaeva.health"
   ],
   "contactPoint": {

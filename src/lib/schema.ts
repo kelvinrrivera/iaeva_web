@@ -19,7 +19,7 @@ export const organizationSchema = {
   "areaServed": ["España", "México", "Colombia", "Argentina", "Chile", "República Dominicana"].map((name) => ({ "@type": "Country", name })),
   "knowsAbout": ["Gestión de citas médicas", "WhatsApp Business", "Reglamento europeo de Inteligencia Artificial", "Protección de datos en salud"],
   "sameAs": [
-    "https://www.linkedin.com/in/kelvinrrivera/"
+    "https://www.instagram.com/iaeva.ia/"
   ],
   "founder": {
     "@type": "Person",
@@ -135,5 +135,5 @@ export const generateBreadcrumbs = (
 
 // Social profiles para SEOHead
 export const socialProfiles = {
-  linkedin: "https://www.linkedin.com/in/kelvinrrivera/"
+  instagram: "https://www.instagram.com/iaeva.ia/"
 }; 

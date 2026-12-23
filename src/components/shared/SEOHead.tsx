@@ -18,7 +18,7 @@ interface SEOHeadProps {
     twitter?: string;
     facebook?: string;
     instagram?: string;
-    linkedin?: string;
+    instagram?: string;
     youtube?: string;
     pinterest?: string;
   };
@@ -130,7 +130,7 @@ const SEOHead: React.FC<SEOHeadProps> = ({
       <meta name="twitter:image" content={ogImageUrl} />
 
       {/* Social Profiles */}
-      {socialProfiles?.linkedin && <meta property="og:see_also" content={socialProfiles.linkedin} />}
+      {socialProfiles?.instagram && <meta property="og:see_also" content={socialProfiles.instagram} />}
 
       {/* No indexación si es necesario */}
       <meta name="robots" content={robots} />
