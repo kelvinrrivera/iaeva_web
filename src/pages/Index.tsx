@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import Hero from '@/components/home/Hero';
+import Hero3D from '@/components/home/hero3d/Hero3D';
 import Features from '@/components/home/Features';
 import PainPoints from '@/components/home/PainPoints';
 import ValueProof from '@/components/home/ValueProof';
@@ -21,7 +22,7 @@ import { PLANS, MARKETS, FAQ_KEYS } from '@/content/platform';
 import PageLayout from '@/components/layout/PageLayout';
 
 const Index = () => {
-  const { t } = useTranslation(['home', 'common']);
+  const { t, i18n } = useTranslation(['home', 'common']);
 
   // Efecto para forzar el scroll al inicio cuando se carga la página
   useEffect(() => {
@@ -100,7 +101,8 @@ const Index = () => {
       />
 
       <div>
-        <Hero />
+        {/* La maqueta 3D solo está escrita en español; el francés conserva la portada anterior. */}
+        {i18n.language?.startsWith('fr') ? <Hero /> : <Hero3D />}
         <TrustBadges />
         <PainPoints />
         {/* Las tres promesas (Features) y su prueba (ValueProof, el resumen de los lunes)
