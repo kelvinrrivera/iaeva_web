@@ -203,7 +203,7 @@ const Navbar = () => {
           </Link>
 
           {/* Navegación escritorio */}
-          <nav ref={navRef} className="hidden md:flex items-center space-x-1">
+          <nav ref={navRef} className="hidden lg:flex items-center space-x-1">
             {navItems.map((item, i) => (
               item.isDropdown ? (
                 <motion.div
@@ -290,7 +290,7 @@ const Navbar = () => {
           </nav>
 
           {/* Botón CTA */}
-          <div className="hidden md:block">
+          <div className="hidden lg:block">
             <motion.div
               variants={buttonVariants}
               initial="rest"
@@ -306,7 +306,7 @@ const Navbar = () => {
           </div>
 
           {/* Botón menú móvil con z-index más alto y posición más explícita */}
-          <div className="md:hidden z-[100] absolute right-4 top-1/2 -translate-y-1/2 flex items-center">
+          <div className="lg:hidden z-[100] absolute right-4 top-1/2 -translate-y-1/2 flex items-center">
             <motion.button
               className={`p-2 rounded-full ${isMenuOpen
                 ? "bg-white text-iaeva-purple"
@@ -330,7 +330,7 @@ const Navbar = () => {
         {isMenuOpen && (
           <motion.div
             ref={menuRef}
-            className="fixed inset-0 md:hidden bg-gradient-to-br from-iaeva-customTeal via-iaeva-purple to-iaeva-blue flex flex-col justify-center items-center z-40"
+            className="fixed inset-0 lg:hidden bg-gradient-to-br from-iaeva-customTeal via-iaeva-purple to-iaeva-blue flex flex-col justify-center items-center z-40"
             variants={menuVariants}
             initial="closed"
             animate="open"
