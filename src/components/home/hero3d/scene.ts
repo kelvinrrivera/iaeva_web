@@ -95,7 +95,10 @@ export function createClinicScene(canvas: HTMLCanvasElement, opts: { light: bool
     const to = tall ? b.tall : b;
     pos.copy(from.pos).lerp(to.pos, k);
     look.copy(from.look).lerp(to.look, k);
-    const fov = from.fov + (to.fov - from.fov) * k;
+    // Vistas exteriores en pantallas poco anchas (tableta): se abre el plano para no pisar el texto.
+    const wide = (shot: Shot) => (tall || shot.fov !== 28 ? 1 : Math.max(1, 1.62 / camera.aspect));
+    const open = wide(a) + (wide(b) - wide(a)) * k;
+    const fov = (from.fov + (to.fov - from.fov) * k) * open;
     if (Math.abs(fov - camera.fov) > 0.001) {
       camera.fov = fov;
       camera.updateProjectionMatrix();
@@ -210,7 +213,7 @@ export function createClinicScene(canvas: HTMLCanvasElement, opts: { light: bool
   function resize(width: number, height: number, dpr: number) {
     w = width;
     h = height;
-    tall = w / h < 0.95;
+    tall = w / h < 0.95 || (w < 1024 && w / h < 1.15);
     renderer.setPixelRatio(dpr);
     renderer.setSize(w, h, false);
     camera.aspect = w / h;

@@ -129,8 +129,8 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/como-funciona" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
-                  Cómo funciona
+                <Link to="/reservar-demo" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  Reserva una demo
                 </Link>
               </li>
               <li>

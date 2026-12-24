@@ -11,7 +11,7 @@
  */
 
 /** Raíz de la aplicación. */
-export const APP_URL = 'https://app.iaeva.com';
+export const APP_URL: string = import.meta.env.VITE_APP_URL || 'https://app.iaeva.com';
 
 /**
  * Alta de cuenta. **Destino por defecto de los CTAs de captación.**
@@ -21,6 +21,9 @@ export const APP_URL = 'https://app.iaeva.com';
  * exactamente el punto donde la gente abandona.
  */
 export const SIGNUP_URL = `${APP_URL}/signup`;
+
+/** Agenda de la demo guiada: la página de reservas de la propia IAEVA, para incrustar. */
+export const DEMO_BOOKING_URL = `${APP_URL}/c/demo-iaeva?embed=1`;
 
 /** Acceso para quien ya es cliente. Solo donde el texto lo pida. */
 export const LOGIN_URL = `${APP_URL}/login`;

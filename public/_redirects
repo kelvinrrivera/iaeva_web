@@ -32,6 +32,11 @@
 # El producto pasó a ser autoservicio: quien llegaba buscando contacto ahora se registra.
 /contacto                          /                               301
 
+# ── Cómo funciona, retirada (2026-12-24) ─────────────────────────────────────
+#
+# La portada ya enseña el recorrido del mensaje a la cita.
+/como-funciona                     /                               301
+
 # ── Guía antigua ──────────────────────────────────────────────────────────────
 #
 # Estaba en el sitemap pero ya servía el fallback de la SPA, no una página real: llevaba

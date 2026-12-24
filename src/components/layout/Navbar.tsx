@@ -139,7 +139,7 @@ const Navbar = () => {
   // Elementos de navegación con sus traducciones
   const navItems = [
     { path: '/', label: t('navbar.home') },
-    ...(i18n.language.startsWith('es') ? [{ path: '/como-funciona', label: 'Cómo funciona' }] : []),
+    ...(i18n.language.startsWith('es') ? [{ path: '/reservar-demo', label: 'Demo guiada' }] : []),
     {
       label: 'Soluciones',
       isDropdown: true,
@@ -163,9 +163,8 @@ const Navbar = () => {
     },
     { path: '/calculadora-roi', label: t('navbar.roi_calculator') },
     ...(i18n.language === 'es' || i18n.language.startsWith('es') ? [{ path: '/blog', label: t('navbar.blog') }] : []),
-    // Contacto retirado del menú (2026-09-23): la página contenía chat en vivo y
-    // calendario de Cal.com, propios de la etapa de servicio a medida. En un SaaS
-    // autónomo el camino es registrarse, no pedir una llamada.
+    // Contacto retirado del menú (2026-09-23): chat en vivo y calendario de Cal.com. La demo
+    // guiada (2026-12-24) se reserva con la propia IAEVA.
   ];
 
   // Función para verificar si la ruta actual es parte de un dropdown

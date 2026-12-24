@@ -273,7 +273,7 @@ const Hero3D = () => {
       <p className="portada-texto mt-5 max-w-md text-lg leading-relaxed text-[color:var(--suave)] lg:mt-6 lg:text-xl">
         IAEVA contesta a tus pacientes, les ofrece un horario libre y deja la cita en tu agenda. A cualquier hora.
       </p>
-      <Actions secondary={{ to: '/calculadora-roi', label: 'Calcula cuánto pierdes' }} />
+      <Actions secondary={{ to: '/reservar-demo', label: 'Reserva una demo' }} />
       <p className="portada-letra mt-4 hidden max-w-md text-sm text-[color:var(--suave)] sm:block">
         Sin permanencia. Si cancelas antes de que termine la prueba, no pagas nada.
       </p>
@@ -284,7 +284,7 @@ const Hero3D = () => {
     <>
       <h2 className={TITLE}>Por la mañana, ya está hecho</h2>
       <p className={TEXT}>Tu equipo abre la clínica con la cita puesta en la agenda. Tú decides cuándo intervenir en cada conversación.</p>
-      <Actions secondary={{ to: '/como-funciona', label: 'Míralo paso a paso' }} />
+      <Actions secondary={{ to: '/reservar-demo', label: 'Reserva una demo' }} />
     </>
   );
 
@@ -300,7 +300,7 @@ const Hero3D = () => {
 
   const posterImg = PRERENDER ? <script dangerouslySetInnerHTML={{ __html: SKY_SCRIPT }} /> : (
     <picture>
-      <source media="(max-aspect-ratio: 95/100)" srcSet={`/images/portada/${poster}-movil.webp`} />
+      <source media="(max-aspect-ratio: 95/100), (max-width: 1023px) and (max-aspect-ratio: 115/100)" srcSet={`/images/portada/${poster}-movil.webp`} />
       <img
         src={`/images/portada/${poster}.webp`}
         alt=""
@@ -361,7 +361,7 @@ const SHELL = 'container relative mx-auto h-full px-5 md:px-6';
 const COLUMN = 'portada-columna pt-24 lg:flex lg:h-full lg:max-w-[36rem] lg:flex-col lg:justify-center lg:pb-24 lg:pt-20';
 const CLOCK = 'absolute inset-x-0 bottom-4 lg:bottom-7';
 const TITLE = 'portada-capitulo font-display text-4xl font-extrabold leading-[1.06] tracking-tight sm:text-5xl lg:text-6xl';
-const TEXT = 'mt-4 max-w-md text-lg leading-relaxed text-[color:var(--suave)] lg:mt-6 lg:text-xl';
+const TEXT = 'mt-4 max-w-md lg:max-w-[22rem] xl:max-w-md text-lg leading-relaxed text-[color:var(--suave)] lg:mt-6 lg:text-xl';
 
 const Panel = ({ children, innerRef }: { children: ReactNode; innerRef: (n: HTMLDivElement | null) => void }) => (
   <div ref={innerRef} style={{ opacity: 0, visibility: 'hidden' } as CSSProperties} className="absolute inset-0 [pointer-events:none] [&_a]:pointer-events-auto">

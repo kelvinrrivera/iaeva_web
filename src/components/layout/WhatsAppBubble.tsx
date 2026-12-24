@@ -12,6 +12,9 @@ const WhatsAppBubble = () => {
   const { pathname } = useLocation();
   const aboveStickyBar = pathname.includes('/recursos/guia');
 
+  // Taparía el botón de continuar de la agenda; la página ya enlaza a WhatsApp.
+  if (pathname.startsWith('/reservar-demo')) return null;
+
   return (
     <a
       href={SALES_WHATSAPP_URL}

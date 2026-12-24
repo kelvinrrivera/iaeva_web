@@ -33,7 +33,7 @@ const OphthalmologyPatientCare = lazy(() => import("./pages/ophthalmology-patien
 const MedicalCenterEfficiency = lazy(() => import("./pages/medical-center-efficiency"));
 const PatientManagementSolutions = lazy(() => import("./pages/patient-management-solutions"));
 const ReduccionAbsentismo = lazy(() => import("./pages/reduccion-absentismo"));
-const ComoFunciona = lazy(() => import("./pages/como-funciona"));
+const ReservarDemo = lazy(() => import("./pages/reservar-demo"));
 const CumplimientoNormativo = lazy(() => import("./pages/cumplimiento-normativo"));
 const RecepcionistaVirtualMedica = lazy(() => import("./pages/recepcionista-virtual-medica"));
 const IAParaClinicas = lazy(() => import("./pages/ia-para-clinicas"));
@@ -238,9 +238,9 @@ const App = () => {
                       <ReduccionAbsentismo />
                     </Suspense>
                   } />
-                  <Route path="/como-funciona" element={
+                  <Route path="/reservar-demo" element={
                     <Suspense fallback={<PageLoader />}>
-                      <ComoFunciona />
+                      <ReservarDemo />
                     </Suspense>
                   } />
                   <Route path="/cumplimiento-normativo" element={
