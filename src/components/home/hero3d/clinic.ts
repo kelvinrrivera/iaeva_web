@@ -1,6 +1,6 @@
 import {
   AdditiveBlending, BoxGeometry, CapsuleGeometry, Color, CylinderGeometry, DoubleSide, Group, IcosahedronGeometry,
-  LatheGeometry, Mesh, MeshBasicMaterial, MeshStandardMaterial, Object3D, PlaneGeometry, PointLight, SphereGeometry,
+  InstancedMesh, LatheGeometry, Matrix4, Mesh, MeshBasicMaterial, MeshStandardMaterial, Object3D, PlaneGeometry, PointLight, SphereGeometry,
   Sprite, SpriteMaterial, Texture, TorusGeometry, Vector2, Vector3,
 } from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
@@ -25,6 +25,11 @@ export function buildClinic() {
     leaf: std('#4E9A76', 0.95),
     leaf2: std('#6DB38A', 0.95),
     skin: std('#D9A27E', 0.8),
+    skin2: std('#A8714F', 0.8),
+    scrubs: std('#2E8C99', 0.8),
+    coral: std('#DB7259', 0.8),
+    plum: std('#8577BD', 0.85),
+    brown: std('#7A4B2E', 0.8),
     coat: std('#F2B544', 0.8),
     plinth: std('#DCE8EA', 0.85),
     road: std('#8FA1A6', 0.95),
@@ -84,7 +89,9 @@ export function buildClinic() {
   // ── Recepción ──
   const desk = add(new Group(), -2.45, 0.02, -0.75);
   add(rbox(2.7, 0.98, 0.62, m.trim, 0.1), 0, 0.5, 0, desk);
-  for (let i = 0; i < 33; i++) add(cyl(0.032, 0.032, 0.84, m.greenSoft, 10), -1.24 + i * 0.0775, 0.48, 0.32, desk);
+  // Los listones, en una sola pieza: 33 dibujos menos por imagen.
+  const slats = add(shade(new InstancedMesh(new CylinderGeometry(0.032, 0.032, 0.84, 10), m.greenSoft, 33)), 0, 0.48, 0.32, desk);
+  for (let i = 0; i < 33; i++) slats.setMatrixAt(i, new Matrix4().makeTranslation(-1.24 + i * 0.0775, 0, 0));
   add(rbox(2.86, 0.07, 0.78, m.oak, 0.03), 0, 1.03, 0, desk);
   const screen = new MeshStandardMaterial({ color: '#1B2E33', emissive: '#ffffff', emissiveMap: T.screenTexture(), emissiveIntensity: 0.8, roughness: 0.3 });
   const monitor = add(new Group(), -0.5, 1.07, -0.02, desk);
@@ -155,7 +162,7 @@ export function buildClinic() {
   add(shade(new Mesh(new CapsuleGeometry(0.08, 0.2, 8, 16), m.trim)), 0, 1.82, -0.3, dental).rotation.z = Math.PI / 2;
   const lens = add(new Mesh(new CylinderGeometry(0.09, 0.09, 0.02, 24), lampMat), 0, 1.735, -0.3, dental);
   lens.castShadow = false;
-  add(rbox(0.5, 0.05, 0.34, m.trim, 0.02), -0.55, 0.95, -0.05, dental);
+  add(rbox(0.5, 0.05, 0.34, m.trim, 0.02), -0.62, 0.95, 0.3, dental);
   add(rbox(2.5, 0.8, 0.46, m.trim, 0.04), 3.1, 0.42, -2.72);
   add(rbox(2.56, 0.05, 0.5, m.oak, 0.02), 3.1, 0.85, -2.71);
   [2.27, 3.1, 3.93].forEach((x) => add(rbox(0.3, 0.025, 0.03, m.metal, 0.01), x, 0.68, -2.47));
@@ -164,18 +171,23 @@ export function buildClinic() {
 
   // ── Lámparas colgantes ──
   const shadeMat = new MeshStandardMaterial({ color: '#FFF6E6', emissive: '#FFD9A0', emissiveIntensity: 0, roughness: 0.6 });
-  [[2.75, 0.45], [2.75, 1.25], [2.75, 2.05]].forEach(([x, z], i) => {
+  const pendants = [[2.75, 0.45], [2.75, 1.25], [2.75, 2.05]].map(([x, z], i) => {
     const y = 2.15 + (i % 2) * 0.22;
-    add(cyl(0.006, 0.006, 3 - y, m.dark, 6), x, (3 + y) / 2, z).castShadow = false;
-    add(new Mesh(new SphereGeometry(0.15, 28, 20), shadeMat), x, y, z);
+    const g = add(new Group(), x, 2.96, z);
+    add(cyl(0.006, 0.006, 3 - y, m.dark, 6), 0, (y - 3) / 2, 0, g).castShadow = false;
+    add(new Mesh(new SphereGeometry(0.15, 28, 20), shadeMat), 0, y - 2.96, 0, g);
+    return g;
   });
   add(rbox(0.035, 0.035, 6.1, m.dark, 0.012), 2.75, 2.97, 0);
 
   // ── Plantas y árboles ──
+  const plants: Group[] = [];
   const plant = (x: number, z: number, s: number) => {
-    const g = add(new Group(), x, 0.02, z);
-    g.scale.setScalar(s);
-    add(cyl(0.2, 0.15, 0.36, m.trim, 28), 0, 0.18, 0, g);
+    const pot = add(new Group(), x, 0.02, z);
+    pot.scale.setScalar(s);
+    add(cyl(0.2, 0.15, 0.36, m.trim, 28), 0, 0.18, 0, pot);
+    const g = add(new Group(), 0, 0, 0, pot);
+    plants.push(g);
     for (let i = 0; i < 9; i++) {
       const a = i * 2.4;
       const leaf = add(shade(new Mesh(new SphereGeometry(0.16, 14, 10), i % 2 ? m.leaf : m.leaf2)), Math.cos(a) * 0.17, 0.62 + (i % 3) * 0.2, Math.sin(a) * 0.17, g);
@@ -213,17 +225,33 @@ export function buildClinic() {
   [2.4, 3.4].forEach((x) => add(rbox(0.05, 0.42, 0.36, m.dark, 0.015), x, 0.1, 3.85));
 
   // ── Personas de maqueta ──
-  const person = (body: MeshStandardMaterial, hair: MeshStandardMaterial) => {
-    const g = new Group();
-    const profile = [[0, 0], [0.2, 0], [0.215, 0.05], [0.2, 0.5], [0.225, 0.88], [0.19, 1.12], [0.09, 1.25], [0, 1.27]].map(([x, y]) => new Vector2(x, y));
-    add(shade(new Mesh(new LatheGeometry(profile, 36), body)), 0, 0, 0, g);
-    add(shade(new Mesh(new SphereGeometry(0.165, 32, 24), m.skin)), 0, 1.43, 0, g);
-    const h = add(shade(new Mesh(new SphereGeometry(0.178, 32, 20, 0, Math.PI * 2, 0, Math.PI * 0.56), hair)), 0, 1.45, -0.015, g);
-    h.rotation.x = -0.42;
-    return g;
-  };
+  const BODY = [[0, 0], [0.2, 0], [0.215, 0.05], [0.2, 0.5], [0.225, 0.88], [0.19, 1.12], [0.09, 1.25], [0, 1.27]].map(([x, y]) => new Vector2(x, y));
+  const bodyGeo = new LatheGeometry(BODY, 36);
+  const skullGeo = new SphereGeometry(0.165, 32, 24);
+  const hairGeo = new SphereGeometry(0.178, 32, 20, 0, Math.PI * 2, 0, Math.PI * 0.56);
   const limb = (mat: MeshStandardMaterial, len: number) => shade(new Mesh(new CapsuleGeometry(0.05, len, 6, 14), mat));
-  const patient = add(person(m.coat, m.dark), -3.75, -0.1, 4.0);
+  /** Cabeza con su pelo; gira sobre el cuello. */
+  const skull = (hair: MeshStandardMaterial, skin: MeshStandardMaterial) => {
+    const head = new Group();
+    add(shade(new Mesh(skullGeo, skin)), 0, 0.13, 0, head);
+    add(shade(new Mesh(hairGeo, hair)), 0, 0.15, -0.015, head).rotation.x = -0.42;
+    return head;
+  };
+  /** Brazo que cuelga del hombro: con `rotation.x` negativo se levanta hacia delante. */
+  const armAt = (mat: MeshStandardMaterial, side: number, y: number, parent: Object3D, len = 0.34) => {
+    const pivot = add(new Group(), 0.21 * side, y, 0.04, parent);
+    add(limb(mat, len), 0, -len / 2, 0, pivot);
+    return pivot;
+  };
+  const person = (body: MeshStandardMaterial, hair: MeshStandardMaterial, skin = m.skin) => {
+    const g = new Group();
+    // Primero el rumbo y luego la inclinación: así «inclinarse» es siempre hacia delante.
+    g.rotation.order = 'YXZ';
+    add(shade(new Mesh(bodyGeo, body)), 0, 0, 0, g);
+    const head = add(skull(hair, skin), 0, 1.3, 0, g);
+    return { g, head };
+  };
+  const patient = add(person(m.coat, m.dark).g, -3.75, -0.1, 4.0);
   patient.rotation.y = 0.55;
   const pArm = add(limb(m.coat, 0.3), 0.17, 1.0, 0.18, patient);
   pArm.rotation.set(1.15, 0, -0.25);
@@ -232,11 +260,59 @@ export function buildClinic() {
   const phoneGlass = new MeshStandardMaterial({ color: '#0B2A33', emissive: '#B8F5D0', emissiveIntensity: 1.6 });
   add(new Mesh(new PlaneGeometry(0.085, 0.17), phoneGlass), 0, 0, -0.012, phone).rotation.y = Math.PI;
 
-  const staff = add(person(m.green, std('#7A4B2E', 0.8)), 0, 0.02, 0);
+  const host = person(m.green, m.brown);
+  const staff = add(host.g, 0, 0.02, 0);
+  const staffArms = [-1, 1].map((s) => armAt(m.green, s, 1.08, staff));
+
+  // ── Vida dentro de la clínica: solo cuando está abierta ──
+  // Quien espera turno en el mostrador.
+  const guest = person(m.coral, m.dark, m.skin2);
+  add(guest.g, -0.72, 0.02, -0.95).rotation.y = -Math.PI / 2 - 0.25;
+  const guestArm = armAt(m.coral, 1, 1.08, guest.g);
+  armAt(m.coral, -1, 1.08, guest.g).rotation.x = -0.15;
+
+  // Alguien sentado, con el móvil.
+  const sitter = add(new Group(), 1.5, 0.5, 1.95);
+  sitter.rotation.y = Math.PI / 2 - 0.45;
+  add(shade(new Mesh(bodyGeo, m.plum)), 0, 0, -0.03, sitter).scale.y = 0.56;
+  const sitterHead = add(skull(m.brown, m.skin), 0, 0.73, -0.03, sitter);
   [-1, 1].forEach((s) => {
-    const a = add(limb(m.green, 0.3), 0.2 * s, 0.98, 0.1, staff);
-    a.rotation.set(0.75, 0, 0.2 * s);
+    add(limb(m.dark, 0.3), 0.1 * s, 0.05, 0.22, sitter).rotation.x = Math.PI / 2;
+    add(limb(m.dark, 0.3), 0.1 * s, -0.2, 0.42, sitter);
   });
+  const sitterArm = armAt(m.plum, 1, 0.6, sitter, 0.26);
+  sitterArm.rotation.set(-1.15, 0, -0.35);
+  add(rbox(0.09, 0.17, 0.02, m.dark, 0.008), 0, -0.33, 0.04, sitterArm).rotation.x = 0.9;
+
+  // En el sillón: tumbado sobre el respaldo, con babero.
+  const lying = add(new Group(), 0, 0, 0, dental);
+  const chest = add(new Group(), 0, 0.78, -0.62, lying);
+  chest.rotation.x = 0.6;
+  const torso = add(shade(new Mesh(new CapsuleGeometry(0.18, 0.42, 8, 24), m.coral)), 0, 0.17, 0.08, chest);
+  torso.rotation.x = Math.PI / 2;
+  add(rbox(0.26, 0.02, 0.3, m.trim, 0.01), 0, 0.35, -0.02, chest);
+  const lyingHead = add(new Group(), 0, 0.2, -0.5, chest);
+  add(shade(new Mesh(skullGeo, m.skin)), 0, 0, 0, lyingHead).scale.setScalar(0.92);
+  add(shade(new Mesh(hairGeo, m.brown)), 0, -0.02, -0.02, lyingHead).rotation.x = -Math.PI / 2 - 0.35;
+  [-1, 1].forEach((s) => {
+    add(limb(m.coral, 0.42), 0.23 * s, 0.14, 0.1, chest).rotation.x = Math.PI / 2;
+    const leg = add(shade(new Mesh(new CapsuleGeometry(0.075, 0.95, 6, 14), m.dark)), 0.11 * s, 0.63, 0.52, lying);
+    leg.rotation.x = Math.PI / 2 + 0.1;
+    add(rbox(0.11, 0.2, 0.09, m.trim, 0.035), 0.11 * s, 0.63, 1.12, lying);
+  });
+
+  // Quien trata: uniforme, mascarilla e instrumento.
+  const medic = person(m.scrubs, m.dark, m.skin2);
+  add(medic.g, -0.62, 0, -0.42, dental).rotation.y = Math.PI / 2 + 0.45;
+  add(shade(new Mesh(new SphereGeometry(0.168, 24, 14, 0, Math.PI * 2, Math.PI * 0.5, Math.PI * 0.32), m.trim)), 0, 0.125, 0.012, medic.head);
+  const medicArms = [-1, 1].map((s) => armAt(m.scrubs, s, 1.1, medic.g));
+  add(cyl(0.012, 0.007, 0.16, m.metal, 8), 0, -0.42, 0.05, medicArms[1]).rotation.x = 0.7;
+
+  const life = {
+    host, staffArms, guest, guestArm, sitter, sitterHead, sitterArm, lying, torso, lyingHead, medic, medicArms, pendants, plants,
+    /** Todo lo que solo está cuando la clínica abre. */
+    people: [sitter, lying, medic.g],
+  };
 
   // ── Luces y halos ──
   const lights = {
@@ -272,7 +348,7 @@ export function buildClinic() {
   root.updateMatrixWorld(true);
   booked.getWorldPosition(slotWorld);
 
-  return { root, door, trees, patient, staff, phoneGlass, screen, boardMat, shadeMat, lampMat, sign: sign.material as MeshStandardMaterial, free, booked, slotWorld, ask, reply, pick, lights, glows };
+  return { root, door, trees, patient, staff, life, phoneGlass, screen, boardMat, shadeMat, lampMat, sign: sign.material as MeshStandardMaterial, free, booked, slotWorld, ask, reply, pick, lights, glows };
 }
 
 function std(color: string, roughness: number, metalness = 0) {

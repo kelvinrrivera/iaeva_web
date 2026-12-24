@@ -1,3 +1,4 @@
+import type { Group } from 'three';
 import {
   ACESFilmicToneMapping, CatmullRomCurve3, Color, DirectionalLight, HemisphereLight, Mesh, MeshBasicMaterial, PCFShadowMap,
   PerspectiveCamera, PlaneGeometry, PMREMGenerator, Scene, ShadowMaterial, SRGBColorSpace, Texture, Vector3, WebGLRenderer,
@@ -16,6 +17,8 @@ export interface Frame {
   /** Puntero, de -1 a 1. */
   px: number;
   py: number;
+  /** Nadie se desplaza: las sombras se rehacen una de cada dos veces, que es lo que más cuesta. */
+  still?: boolean;
 }
 
 const WHITE = new Color('#ffffff');
@@ -44,6 +47,8 @@ export function createClinicScene(canvas: HTMLCanvasElement, opts: { light: bool
   renderer.toneMapping = ACESFilmicToneMapping;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = PCFShadowMap;
+  renderer.shadowMap.autoUpdate = false;
+  let tick = 0;
 
   const scene = new Scene();
   const pmrem = new PMREMGenerator(renderer);
@@ -117,7 +122,58 @@ export function createClinicScene(canvas: HTMLCanvasElement, opts: { light: bool
     mesh.quaternion.copy(camera.quaternion);
   };
 
-  function render({ p, hour, t, px, py }: Frame) {
+  /** Brisa: dos ondas de distinto ritmo, para que no se note que se repite. */
+  const breeze = (g: Group, t: number, i: number, k: number) => {
+    const gust = 0.7 + 0.3 * Math.sin(t * 0.23 + i);
+    g.rotation.z = (Math.sin(t * 0.8 + i * 2) + 0.4 * Math.sin(t * 1.9 + i)) * k * gust;
+    g.rotation.x = Math.cos(t * 0.6 + i) * k * 0.7 * gust;
+  };
+
+  /** La clínica trabajando: cada persona con su ritmo, solo moviendo piezas que ya existen. */
+  function live(t: number, inside: number, p: number) {
+    const { life } = clinic;
+    const here = smooth(inside, 0.55, 1);
+    life.people.forEach((g) => {
+      g.visible = here > 0.01;
+      g.scale.setScalar(Math.max(0.001, here));
+    });
+    // En el mostrador, salvo cuando la cámara está dentro: taparía la agenda.
+    const visit = smooth(inside, 0.96, 1) * (1 - smooth(p, 0.25, 0.33) * (1 - smooth(p, 0.86, 0.92)));
+    life.guest.g.visible = visit > 0.01;
+    life.guest.g.scale.setScalar(Math.max(0.001, visit));
+    // Recepción: ratos tecleando y ratos hablando con quien está en el mostrador.
+    const talk = visit * smooth(Math.sin(t * 0.42), -0.25, 0.25);
+    const typing = (1 - talk) * (inside > 0.999 ? 1 : 0);
+    life.host.head.rotation.set(0.16 * (1 - talk) + talk * Math.sin(t * 2.3) * 0.05, 0.75 * talk, 0);
+    life.staffArms.forEach((a, i) => {
+      a.rotation.x = -0.95 - typing * (0.12 + Math.sin(t * 11 + i * 2.1) * 0.06) - (i === 1 ? talk * (0.15 + Math.sin(t * 1.9) * 0.16) : 0);
+      a.rotation.z = i ? 0.12 : -0.12;
+    });
+    if (here < 0.01) return;
+
+    // Cuando la recepción escucha, quien habla es el paciente.
+    const asks = 1 - talk;
+    life.guest.g.rotation.x = 0.03 + Math.sin(t * 0.7) * 0.015;
+    life.guest.g.rotation.z = Math.sin(t * 0.5 + 1) * 0.02;
+    life.guest.head.rotation.set(Math.sin(t * 2.6) * 0.05 * asks + talk * Math.max(0, Math.sin(t * 1.3)) * 0.12, Math.sin(t * 0.6) * 0.1, 0);
+    life.guestArm.rotation.x = -0.3 - asks * (0.55 + Math.sin(t * 2.1) * 0.22);
+
+    life.sitterHead.rotation.set(0.32 + Math.sin(t * 0.5) * 0.05, 0.12 + 0.55 * smooth(Math.sin(t * 0.31 + 2), 0.8, 0.95), 0);
+    life.sitterArm.rotation.x = -1.15 + Math.sin(t * 0.9) * 0.03;
+
+    // Consulta: el trabajo fino, con pausas en las que se incorpora.
+    const rest = smooth(Math.sin(t * 0.37 + 0.6), 0.72, 0.92);
+    life.torso.scale.z = 1 + Math.sin(t * 1.5) * 0.025;
+    life.lyingHead.rotation.y = Math.sin(t * 0.45) * 0.08;
+    life.medic.g.rotation.x = 0.24 * (1 - rest) + Math.sin(t * 0.8) * 0.012;
+    life.medic.head.rotation.set(0.38 - 0.35 * rest, Math.sin(t * 0.9) * 0.08, 0);
+    life.medicArms.forEach((a, i) => {
+      a.rotation.x = -1.2 + rest * 0.35 + Math.sin(t * (i ? 3.4 : 1.7) + i) * 0.05 * (1 - rest);
+      a.rotation.z = (i ? 0.28 : -0.28) * -1 + Math.sin(t * 2.7) * 0.03 * (1 - rest);
+    });
+  }
+
+  function render({ p, hour, t, px, py, still }: Frame) {
     const d = daylightAt(hour);
     const hh = wrapHour(hour);
     place(p, px, py);
@@ -193,6 +249,7 @@ export function createClinicScene(canvas: HTMLCanvasElement, opts: { light: bool
       const out = hh > 14 ? Math.PI : 0;
       clinic.staff.rotation.y = Math.atan2(tmp.x, tmp.z) + out;
     } else clinic.staff.rotation.y = 0.35;
+    live(t, inside, p);
     clinic.staff.scale.setScalar(smooth(inside, 0.02, 0.12));
 
     const passing = inside > 0.02 && inside < 0.9 ? 1 : 0;
@@ -206,7 +263,10 @@ export function createClinicScene(canvas: HTMLCanvasElement, opts: { light: bool
     clinic.patient.visible = gone < 0.99;
     clinic.glows.phone.material.opacity *= 1 - gone;
 
-    clinic.trees.forEach((g, i) => { g.rotation.z = Math.sin(t * 0.8 + i * 2) * 0.014; g.rotation.x = Math.cos(t * 0.6 + i) * 0.01; });
+    clinic.trees.forEach((g, i) => { breeze(g, t, i, 0.03); });
+    clinic.life.plants.forEach((g, i) => breeze(g, t * 1.1, i + 4, 0.022));
+    clinic.life.pendants.forEach((g, i) => breeze(g, t, i + 8, 0.018));
+    renderer.shadowMap.needsUpdate = !still || tick++ % 2 === 0;
     renderer.render(scene, camera);
   }
 
@@ -237,6 +297,6 @@ export function createClinicScene(canvas: HTMLCanvasElement, opts: { light: bool
     renderer.dispose();
   }
 
-  return { render, resize, dispose };
+  return { render, resize, dispose, info: renderer.info };
 }
 export type ClinicScene = ReturnType<typeof createClinicScene>;

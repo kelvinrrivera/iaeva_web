@@ -123,6 +123,8 @@ const Hero3D = () => {
     let lastMove = 0;
     let dpr = Math.min(window.devicePixelRatio || 1, window.innerWidth < 768 ? 1.75 : 2);
     let slow = 0;
+    let pause = 30;
+    let lag = 33;
     let frames = 0;
     let painted = false;
     const pointer = { x: 0, y: 0, tx: 0, ty: 0 };
@@ -161,8 +163,13 @@ const Hero3D = () => {
       if (progress < 0) progress = goal;
       const busy = Math.abs(goal - progress) > 0.0004 || now - lastMove < 1200;
       // En reposo basta con 30 imágenes por segundo: ahorra batería sin que se note.
-      if (!busy && now - last < 30) return;
+      if (!busy && now - last < pause) return;
       const dt = Math.min(0.1, (now - last) / 1000 || 0.016);
+      // Si el equipo no llega ni a eso, la vida de la clínica baja a la mitad de imágenes.
+      if (!busy && pause < 60) {
+        lag = lag * 0.95 + dt * 50;
+        if (lag > 55) pause = 62;
+      }
       last = now;
       progress += (goal - progress) * (1 - Math.exp(-dt * 7));
       if (Math.abs(goal - progress) < 0.0002) progress = goal;
@@ -182,7 +189,7 @@ const Hero3D = () => {
       paint(h);
       if (!scene) return;
       const t0 = performance.now();
-      scene.render({ p: progress, hour: h, t: now / 1000, px: pointer.x, py: pointer.y });
+      scene.render({ p: progress, hour: h, t: now / 1000, px: pointer.x, py: pointer.y, still: !busy });
       if (!painted) {
         painted = true;
         setReady(true);
