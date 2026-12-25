@@ -65,7 +65,7 @@ const PrivacyPolicy = () => {
               <p>Utilizamos diferentes métodos para recopilar datos tuyos y sobre ti, entre ellos:</p>
               <ul>
                 <li><strong>Interacciones directas:</strong> Cuando se registra en nuestro sitio, utiliza nuestras herramientas, suscribe a nuestro servicio o boletín, solicita información, o nos proporciona comentarios.</li>
-                <li><strong>Tecnologías automatizadas:</strong> Al visitar la web, nuestro proveedor de alojamiento trata datos técnicos de la conexión, como la dirección IP y el navegador, para servirte las páginas y protegerlas.</li>
+                <li><strong>Tecnologías automatizadas:</strong> Al visitar la web, nuestro proveedor de alojamiento trata datos técnicos de la conexión, como la dirección IP y el navegador, para servirte las páginas y protegerlas. También cuenta las visitas sin usar cookies.</li>
               </ul>
               
               <h2>4. Cómo utilizamos tus datos personales</h2>

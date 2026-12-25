@@ -34,7 +34,7 @@ const PolitiqueDesCookies = () => {
 
             <h2 className="text-2xl font-semibold mt-8 mb-4">3. Services tiers</h2>
             <ul className="list-disc pl-6 mb-6">
-              <li><strong>Cloudflare :</strong> héberge et protège ce site. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer" className="text-iaeva-blue hover:underline">Politique de confidentialité de Cloudflare</a>.</li>
+              <li><strong>Cloudflare :</strong> héberge et protège ce site, et compte les visites avec Cloudflare Web Analytics. Il mesure les pages vues, le pays, le type d'appareil, la page de provenance et la vitesse de chargement, sans cookies et sans rien enregistrer dans votre navigateur. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer" className="text-iaeva-blue hover:underline">Politique de confidentialité de Cloudflare</a>.</li>
               <li><strong>Google Fonts :</strong> fournit les polices. Lors de leur chargement, Google reçoit votre adresse IP. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-iaeva-blue hover:underline">Politique de confidentialité de Google</a>.</li>
             </ul>
             <p>L'application IAEVA (app.iaeva.com) a sa propre <a href="https://app.iaeva.com/cookies" target="_blank" rel="noopener noreferrer" className="text-iaeva-blue hover:underline">politique de cookies</a>.</p>
