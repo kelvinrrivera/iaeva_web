@@ -1257,24 +1257,128 @@ No hay límite de mensajes, sino de personas distintas a las que puedes escribir
 
 ---
 
-# Precios de AgendaPro, Doctoralia, Dentalink y Kommo en 2026 (y qué incluyen de WhatsApp)
+# AgendaPro: precios en 2026 por plan y por profesional, frente a Doctoralia, Dentalink y Kommo
 
 URL: https://iaeva.com/blog/precios-agendapro-doctoralia-dentalink-kommo
 Autor: Kelvin Rivera, Fundador de IAEVA
-Publicado: 2026-12-13 · Actualizado: 2026-12-13
+Publicado: 2026-12-13 · Actualizado: 2026-12-25
 
 ## En resumen
 
-- Las cuatro herramientas resuelven cosas distintas: AgendaPro es agenda y gestión para negocios de servicios, Doctoralia es un directorio de médicos con agenda, Dentalink es software de gestión dental y Kommo es un CRM conversacional general.
-- AgendaPro publica precios por país (en México, de 299 a 4.500 MXN + IVA al mes; en Chile, de 15.900 a 249.900 CLP + IVA) e incluye un cupo de mensajes de WhatsApp que se amplía con un módulo de pago.
-- Doctoralia publica en España planes de 89, 109 y 129 € + IVA al mes con facturación anual; los recordatorios por WhatsApp entran en los planes Plus y VIP.
-- Dentalink no publica el precio de sus planes; su asistente de WhatsApp y llamadas con IA es un módulo aparte, anunciado en México a 1.000 MXN al mes para consultorios de un profesional. Kommo cobra 20, 30 o 45 USD por usuario al mes, con pago mínimo de seis meses.
+- AgendaPro cuesta en México desde 299 MXN + IVA al mes para un profesional hasta 4.500 MXN + IVA en el plan Pro IA. En Chile va de 15.900 a 249.900 CLP + IVA y en Colombia de 29.900 a 510.000 COP.
+- El precio sube con el equipo: una clínica mexicana con cinco profesionales paga 1.000 MXN en Básico o 1.500 MXN en Premium, más IVA. Las fichas personalizables y los presupuestos solo están desde Premium.
+- Todos los planes confirman y recuerdan citas por WhatsApp, pero la recepcionista con IA que «agenda y cobra 24/7» es la del plan Pro IA.
+- Doctoralia cuesta 89, 109 o 129 € + IVA al mes en España. Kommo, 20, 30 o 45 USD por usuario al mes con un mínimo de seis meses. Dentalink no publica el precio de sus planes.
 
-Nota de transparencia: este artículo lo publica IAEVA, que también vende un asistente de WhatsApp para clínicas. Los precios están copiados de la página oficial de cada empresa, consultada el 13 de diciembre de 2026; no incluyen promociones temporales. Pueden cambiar: confírmalos en el enlace de cada una antes de decidir.
+Nota de transparencia: este artículo lo publica IAEVA, que vende un asistente de WhatsApp para clínicas y compite en parte con estas herramientas. Los precios salen de la página oficial de cada empresa, consultada el 25 de diciembre de 2026. Pueden cambiar: confírmalos en los enlaces del final antes de decidir.
 
-## Qué es cada herramienta
+## Cuánto cuesta AgendaPro: precios por plan y país
 
-Compararlas solo por precio confunde, porque no hacen lo mismo:
+AgendaPro tiene cuatro planes y un precio distinto en cada país. Estos son los de pago mensual, con los profesionales que incluye cada uno:
+
+  Plan | México (MXN + IVA) | Chile (CLP + IVA) | Colombia (COP) | 
+
+  
+    Individual (1 profesional) | 299 | 15.900 | 29.900 | 
+
+    Básico (2 incluidos) | 550 | 29.900 | 99.000 | 
+
+    Premium (2 incluidos) | 1.500 con 5 profesionales | 49.900 | 150.000 | 
+
+    Pro IA | 4.500 (hasta 15) | 249.900 (hasta 10) | 510.000 (hasta 15) | 
+
+  
+
+El plan Individual tiene una oferta de entrada: los tres primeros meses cuestan 20 MXN, 990 CLP o 3.900 COP al mes. Con pago anual, la página ofrece dos meses gratis en México y Chile, y un 20 % de descuento en Colombia.
+
+## Cuánto pagas según tu equipo
+
+El precio que ves primero no siempre es el que pagas, porque Básico y Premium suman un importe por cada profesional adicional, hasta 20. Hemos hecho la cuenta con las reglas que publica AgendaPro. Son importes al mes, sin módulos adicionales.
+
+### México (MXN + IVA)
+
+  Profesionales | Plan más barato | Premium | Pro IA | 
+
+  
+    1 | 299 (Individual) | — | 4.500 | 
+
+    2 | 550 (Básico) | 1.200 | 4.500 | 
+
+    3 | 700 (Básico) | 1.500 | 4.500 | 
+
+    5 | 1.000 (Básico) | 1.500 | 4.500 | 
+
+    10 | 1.750 (Básico) | 2.500 | 4.500 | 
+
+  
+
+En Básico, cada profesional a partir del tercero suma 150 MXN. En Premium, el tercero suma 300, el cuarto y el quinto no suman, y desde el sexto son 200 cada uno.
+
+### Chile (CLP + IVA)
+
+  Profesionales | Plan más barato | Premium | Pro IA | 
+
+  
+    1 | 15.900 (Individual) | — | 249.900 | 
+
+    2 | 29.900 (Básico) | 49.900 | 249.900 | 
+
+    3 | 34.900 (Básico) | 59.900 | 249.900 | 
+
+    5 | 44.900 (Básico) | 79.900 | 249.900 | 
+
+    10 | 69.900 (Básico) | 129.900 | 249.900 | 
+
+  
+
+Cada profesional adicional suma 5.000 CLP en Básico y 10.000 CLP en Premium.
+
+### Colombia (COP)
+
+  Profesionales | Plan más barato | Premium | Pro IA | 
+
+  
+    1 | 29.900 (Individual) | — | 510.000 | 
+
+    2 | 99.000 (Básico) | 150.000 | 510.000 | 
+
+    3 | 114.000 (Básico) | 170.000 | 510.000 | 
+
+    5 | 144.000 (Básico) | 210.000 | 510.000 | 
+
+    10 | 219.000 (Básico) | 310.000 | 510.000 | 
+
+  
+
+Cada profesional adicional suma 15.000 COP en Básico y 20.000 COP en Premium. La página de Colombia no indica si el IVA está incluido: pregúntalo.
+
+## Qué plan necesita una clínica
+
+El plan más barato puede quedarse corto en una consulta de salud. Según la tabla comparativa de AgendaPro:
+
+  - Fichas personalizables y presupuestos: solo desde Premium. Si necesitas ficha clínica propia, compara con el precio de Premium y no con el de Básico.
+
+  - Inventario y comisiones: desde Básico.
+
+  - Agenda online, recordatorios y reportes: en todos los planes.
+
+  - Agentes de IA que agendan y venden: solo en Pro IA.
+
+## Qué incluye AgendaPro de WhatsApp
+
+Todos los planes incluyen recordatorios desde tu número de WhatsApp Business y una «Recepcionista IA». Conviene leer bien qué hace en cada uno:
+
+  - En Individual, Básico y Premium, la página dice que «confirma y recuerda citas desde tu número».
+
+  - En Pro IA, dice que «agenda y cobra 24/7». En México ese plan incluye 250 conversaciones con los agentes al mes.
+
+Los mensajes pueden costar aparte. La página de Chile aclara que los que cobra Meta los paga el comercio cuando conecta su propio número. También hay un módulo de WhatsApp de 50 mensajes al mes desde 100 MXN + IVA, 5.000 CLP + IVA o 10.000 COP.
+
+Otros extras de México son las videoconferencias, desde 240 MXN + IVA al mes, y el terminal de cobro.
+
+## AgendaPro frente a Doctoralia, Dentalink y Kommo
+
+Si estás comparando AgendaPro con otras opciones, ten en cuenta que no hacen lo mismo:
 
   Herramienta | Qué es | Para quién | 
 
@@ -1289,28 +1393,9 @@ Compararlas solo por precio confunde, porque no hacen lo mismo:
 
   
 
-## AgendaPro: precios
-
-Precios mensuales + IVA según su página de planes. El plan Individual es para un profesional; Básico, Premium y Pro, para equipos de 2 a 20. Con pago anual, la página ofrece dos meses gratis.
-
-  Plan | México (MXN) | Chile (CLP) | 
-
-  
-    Individual | 299 | 15.900 | 
-
-    Básico | 550 | 29.900 | 
-
-    Premium | 1.500 | 49.900 | 
-
-    Pro | 4.500 | 249.900 | 
-
-  
-
-WhatsApp: en Chile, los planes incluyen entre 50 y 200 confirmaciones por WhatsApp al mes según el plan; en México, entre 1 y 4 paquetes de WhatsApp de regalo. Para más, hay un módulo de WhatsApp desde 5.000 CLP o 100 MXN al mes + IVA por cada 50 mensajes. Los productos adicionales se suman al precio del plan.
-
 ## Doctoralia: precios
 
-Precios al mes + IVA, con facturación anual, para especialistas.
+Precios al mes + IVA, con facturación anual, para especialistas. La diferencia que más importa para WhatsApp está entre Starter y Plus.
 
   Plan | España (EUR) | México (pesos, según su web) | Recordatorios | 
 
@@ -1329,7 +1414,7 @@ En México, la página indica un periodo mínimo de suscripción de 12 meses y o
 
 Dentalink no publica el precio de sus planes (Esencial, Pro y Titanium): hay que pedir presupuesto, y la página indica que se puede pagar mensual, semestral o anualmente.
 
-WhatsApp: el Contact Center IA (atención por WhatsApp y llamadas con IA) es un módulo adicional disponible en cualquier plan; en México lo anuncia a 1.000 MXN al mes, IVA incluido, con hasta 80 conversaciones al mes para consultorios de un solo profesional.
+WhatsApp: el Contact Center IA (atención por WhatsApp y llamadas con IA) es un módulo adicional disponible en cualquier plan; en México lo anuncia como promoción a 1.000 MXN al mes, IVA incluido, con hasta 80 conversaciones al mes para consultorios de un solo profesional.
 
 ## Kommo: precios
 
@@ -1354,7 +1439,7 @@ Kommo no es un software sanitario: no tiene agenda clínica ni ficha de paciente
 
   - Los mensajes de Meta. Toda herramienta conectada a la API de WhatsApp paga a Meta las plantillas que envía. Unas lo incluyen en un cupo, otras lo cobran por paquetes y otras lo pasan aparte. Las tarifas por país están en cuánto cuesta WhatsApp para una clínica (https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica).
 
-  - Usuarios o profesionales. Kommo cobra por usuario; en AgendaPro, cada plan cubre un rango de profesionales. Pregunta siempre qué pasa al añadir a alguien.
+  - Usuarios o profesionales. Kommo cobra por usuario y AgendaPro suma un importe por cada profesional que pasa de los incluidos. Calcula el precio con el equipo que tendrás dentro de un año, no solo con el de hoy.
 
   - Permanencia. Facturación anual o pago semestral por adelantado cambian lo que pagas el primer mes.
 
@@ -1374,8 +1459,17 @@ Esto último es lo que hace IAEVA: un asistente con IA que atiende el WhatsApp d
 
 ## Preguntas frecuentes
 
-**¿Cuánto cuesta AgendaPro en 2026?**
-Según su página de planes, en México va de 299 MXN (Individual) a 4.500 MXN (Pro) al mes + IVA, y en Chile de 15.900 CLP a 249.900 CLP al mes + IVA. Los módulos adicionales, como más mensajes de WhatsApp, se cobran aparte.
+**¿Cuánto se paga en AgendaPro al mes?**
+En México, 299 MXN + IVA para un profesional; con cinco profesionales, 1.000 MXN en el plan Básico o 1.500 MXN en Premium, más IVA. En Chile va de 15.900 a 249.900 CLP + IVA y en Colombia de 29.900 a 510.000 COP. Los módulos adicionales se cobran aparte.
+
+**¿AgendaPro es gratis?**
+No. Su página de planes no muestra ningún plan gratuito, aunque sí una prueba gratis y una oferta para el plan Individual: los tres primeros meses a 20 MXN, 990 CLP o 3.900 COP al mes, según el país.
+
+**¿Es confiable AgendaPro?**
+Vendemos un producto que compite en parte con AgendaPro, así que es mejor que lo compruebes tú. Usa la prueba gratis con citas reales, pregunta cómo exportar tus fichas si te vas, quién paga los mensajes de WhatsApp y qué condiciones tiene la cancelación, y habla con una clínica de tu especialidad que lo use.
+
+**¿AgendaPro cobra los mensajes de WhatsApp?**
+Todos los planes incluyen recordatorios desde tu número. En Chile, la página aclara que los mensajes que cobra Meta los paga el comercio si conecta su propio número. Hay además un módulo de 50 mensajes al mes desde 100 MXN + IVA, 5.000 CLP + IVA o 10.000 COP.
 
 **¿Cuánto cuesta Doctoralia para un médico?**
 En España, los planes para especialistas cuestan 89, 109 y 129 € + IVA al mes con facturación anual. En México, su página muestra 1.740, 2.340 y 2.970 pesos + IVA al mes, con suscripción mínima de 12 meses.
@@ -1386,16 +1480,15 @@ Dentalink no publica el precio de sus planes y pide solicitar presupuesto. Su m�
 **¿Cuánto cuesta Kommo?**
 Kommo cobra 20 USD (Básico), 30 USD (Avanzado) o 45 USD (Pro) por usuario al mes, con pago mínimo de seis meses por adelantado. El plan Empresarial se cotiza a medida. Los mensajes de Meta van aparte.
 
-**¿Cuál incluye WhatsApp?**
-AgendaPro incluye un cupo de confirmaciones o paquetes según el plan; Doctoralia envía recordatorios por WhatsApp en los planes Plus y VIP; Dentalink lo ofrece como módulo adicional con IA; Kommo incluye números de WhatsApp según el plan. En todos, conviene preguntar quién paga los mensajes de Meta.
-
 ## Fuentes
 
 - AgendaPro México: planes: https://agendapro.com/mx/planes
 - AgendaPro Chile: planes: https://agendapro.com/cl/planes
+- AgendaPro Colombia: planes: https://agendapro.com/co/planes
 - Doctoralia España: precios: https://pro.doctoralia.es/precios
 - Doctoralia México: precios para especialistas: https://pro.doctoralia.com.mx/precios/medicos-y-especialistas
 - Dentalink México: planes: https://www.softwaredentalink.com/mx/planes
+- Dentalink México: Contact Center IA: https://www.softwaredentalink.com/mx/inteligencia-artificial/contact-center
 - Kommo: planes y precios: https://www.kommo.com/es/buy/tariff/
 
 
