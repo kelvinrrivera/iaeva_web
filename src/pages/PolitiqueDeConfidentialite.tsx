@@ -118,7 +118,7 @@ const PolitiqueDeConfidentialite = () => {
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">10. Cookies et technologies similaires</h2>
             <p>
-              Nous utilisons des cookies et des technologies similaires pour améliorer votre expérience sur notre plateforme. Pour plus d'informations, consultez notre <a href="/politique-des-cookies" className="text-iaeva-blue hover:underline">Politique des Cookies</a>.
+              Ce site enregistre uniquement votre langue dans votre navigateur. Pour plus d'informations, consultez notre <a href="/politique-des-cookies" className="text-iaeva-blue hover:underline">Politique des Cookies</a>.
             </p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">11. Modifications de cette politique</h2>

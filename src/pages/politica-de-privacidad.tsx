@@ -65,7 +65,7 @@ const PrivacyPolicy = () => {
               <p>Utilizamos diferentes métodos para recopilar datos tuyos y sobre ti, entre ellos:</p>
               <ul>
                 <li><strong>Interacciones directas:</strong> Cuando se registra en nuestro sitio, utiliza nuestras herramientas, suscribe a nuestro servicio o boletín, solicita información, o nos proporciona comentarios.</li>
-                <li><strong>Tecnologías automatizadas:</strong> A medida que interactúas con nuestro sitio, podemos recopilar automáticamente datos técnicos sobre tu equipo, acciones de navegación y patrones. Recopilamos estos datos mediante cookies y otras tecnologías similares.</li>
+                <li><strong>Tecnologías automatizadas:</strong> Al visitar la web, nuestro proveedor de alojamiento trata datos técnicos de la conexión, como la dirección IP y el navegador, para servirte las páginas y protegerlas.</li>
               </ul>
               
               <h2>4. Cómo utilizamos tus datos personales</h2>
@@ -110,7 +110,7 @@ const PrivacyPolicy = () => {
               <p>Si quieres ejercer cualquiera de estos derechos, escríbenos a través de dpo@iaeva.com.</p>
               
               <h2>9. Cookies</h2>
-              <p>Utilizamos cookies y tecnologías similares para distinguirte de otros usuarios de nuestro sitio web. Esto nos ayuda a darte una buena experiencia cuando navegas por él y nos permite mejorarlo. Puedes configurar tu navegador para que rechace todas o algunas cookies, o para que te avise cuando los sitios web establecen o acceden a cookies. Para más información, consulta nuestra política de cookies.</p>
+              <p>Esta web solo guarda en tu navegador el idioma que eliges. No usamos cookies de publicidad ni de seguimiento. Más información en nuestra <a href="/politica-de-cookies">política de cookies</a>.</p>
               
               <h2>10. Cambios a esta política de privacidad</h2>
               <p>Esta versión fue actualizada por última vez en la fecha indicada al principio de esta política. Nos reservamos el derecho de actualizar esta política de privacidad en cualquier momento. Le notificaremos cualquier cambio publicando la nueva política de privacidad en esta página.</p>
