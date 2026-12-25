@@ -36,6 +36,10 @@ import { existsSync } from 'node:fs';
 import { join, dirname, extname } from 'node:path';
 import puppeteer from 'puppeteer';
 
+// La portada pone `data-cielo` al abrirse (menú transparente). Guardado en el HTML, dejaría
+// el menú ilegible al bajar en el resto de páginas.
+const limpio = (html) => html.replace(/(<html[^>]*?) data-cielo="[^"]*"/, '$1');
+
 const DIST = new URL('../dist/', import.meta.url).pathname;
 const PORT = 41234;
 
@@ -99,7 +103,7 @@ async function main() {
         { timeout: 15000 },
       ).catch(() => {});
 
-      const html = await page.content();
+      const html = limpio(await page.content());
       const title = await page.title();
 
       // `dist/<ruta>.html`, no `dist/<ruta>/index.html`: con una carpeta, Cloudflare
@@ -137,7 +141,7 @@ async function main() {
         () => document.querySelector('meta[name="robots"]')?.content?.includes('noindex'),
         { timeout: 10000 },
       );
-      await writeFile(join(DIST, '404.html'), await page.content());
+      await writeFile(join(DIST, '404.html'), limpio(await page.content()));
       console.log(`  ✓ ${'404.html'.padEnd(48)} ${(await page.title()).slice(0, 55)}`);
     } catch (e) {
       fallos++;

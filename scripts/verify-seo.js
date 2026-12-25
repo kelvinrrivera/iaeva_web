@@ -41,6 +41,7 @@ async function main() {
     const desc = extract(html, /name="description"\s+content="(.*?)"/s);
 
     // 1. Cada página con título propio.
+    if (/<html[^>]*data-cielo/.test(html)) problemas.push(`${ruta}: guarda data-cielo de la portada (menú transparente)`);
     if (!title) problemas.push(`${ruta}: sin <title>`);
     else titles.set(ruta, title);
 

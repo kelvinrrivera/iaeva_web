@@ -6,6 +6,7 @@ import SEOHead from '@/components/shared/SEOHead';
 import NotFound from '@/pages/NotFound';
 import { createFAQSchema } from '@/lib/schema';
 import { SIGNUP_URL, salesWhatsAppUrl } from '@/config/app-urls';
+import Tarjeta from '@/components/herramientas/Tarjeta';
 import { getHerramienta } from '@/content/herramientas';
 import DocumentoRellenable from '@/components/herramientas/DocumentoRellenable';
 import EnlaceWhatsApp from '@/components/herramientas/EnlaceWhatsApp';
@@ -38,6 +39,7 @@ const HerramientaPage = () => {
         title={`${h.title} | IAEVA`}
         description={h.description}
         canonicalUrl={url}
+        ogImage={`/images/herramientas/${h.slug}-og.jpg`}
         breadcrumbs={[{ name: 'Inicio', url: '/' }, { name: 'Herramientas', url: '/herramientas' }, { name: h.nombre, url }]}
         structuredData={[
           {
@@ -52,6 +54,7 @@ const HerramientaPage = () => {
             browserRequirements: 'Requiere JavaScript',
             isAccessibleForFree: true,
             offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+            image: `https://iaeva.com/images/herramientas/${h.slug}-og.jpg`,
             inLanguage: 'es',
             dateModified: h.updated,
             publisher: { '@id': 'https://iaeva.com/#organization' },
@@ -108,10 +111,8 @@ const HerramientaPage = () => {
 
         <section aria-labelledby="relacionadas" className="mt-12">
           <h2 id="relacionadas" className="text-xl font-bold text-gray-900">También te puede servir</h2>
-          <ul className="mt-4 space-y-2">
-            {h.relacionadas.map((s) => (
-              <li key={s}><Link to={`/herramientas/${s}`} className="text-iaeva-blue-dark underline underline-offset-4">{getHerramienta(s)!.nombre}</Link></li>
-            ))}
+          <ul className="mt-4 grid gap-4 sm:grid-cols-3">
+            {h.relacionadas.map((s) => <li key={s}><Tarjeta h={getHerramienta(s)!} sizes="(min-width: 768px) 230px, (min-width: 640px) 33vw, 100vw" compacta /></li>)}
           </ul>
         </section>
 
