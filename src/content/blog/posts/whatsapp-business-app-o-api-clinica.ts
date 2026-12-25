@@ -40,6 +40,8 @@ export const post: Post = {
 <h2 id="cuando-basta-la-app">Cuándo basta con la app</h2>
 <p>Si eres un profesional que atiende solo, recibes pocos mensajes al día y puedes contestarlos entre pacientes, la app es suficiente. Configura un mensaje de ausencia con tu horario, respuestas rápidas para precios y dirección, y etiquetas para distinguir pacientes nuevos.</p>
 
+<p>Con la app ya puedes usar un <a href="/herramientas/enlace-whatsapp-clinica">enlace directo de WhatsApp con código QR</a> en tu web y en recepción.</p>
+
 <h2 id="senales">Señales de que necesitas la API</h2>
 <ul>
   <li>Hay mensajes que se quedan sin contestar por la noche o el fin de semana, y esas personas reservan en otro sitio.</li>

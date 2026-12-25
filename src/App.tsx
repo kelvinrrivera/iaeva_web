@@ -18,6 +18,8 @@ const Contacto = lazy(() => import("./pages/Contacto"));
 const CalculadoraROI = lazy(() => import("./pages/CalculadoraROI"));
 const BlogPage = lazy(() => import("./pages/blog/index"));
 const BlogPostPage = lazy(() => import("./pages/blog/slug"));
+const HerramientasPage = lazy(() => import("./pages/herramientas/index"));
+const HerramientaPage = lazy(() => import("./pages/herramientas/slug"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const NotFoundFR = lazy(() => import("./pages/fr/404"));
 const SearchPage = lazy(() => import("./pages/buscar"));
@@ -165,6 +167,17 @@ const App = () => {
                   <Route path="/blog/:slug" element={
                     <Suspense fallback={<PageLoader />}>
                       <BlogPostPage />
+                    </Suspense>
+                  } />
+
+                  <Route path="/herramientas" element={
+                    <Suspense fallback={<PageLoader />}>
+                      <HerramientasPage />
+                    </Suspense>
+                  } />
+                  <Route path="/herramientas/:slug" element={
+                    <Suspense fallback={<PageLoader />}>
+                      <HerramientaPage />
                     </Suspense>
                   } />
 
@@ -365,7 +378,6 @@ const App = () => {
 
 
                   {/* Redirecciones de rutas antiguas */}
-                  <Route path="/herramientas" element={<NotFoundRedirect />} />
                   <Route path="/herramientas/calculadora-imc" element={<NotFoundRedirect />} />
                   <Route path="/herramientas/conversor-unidades" element={<NotFoundRedirect />} />
                   <Route path="/iaeva-healthcare-assistant" element={<Navigate to="/patient-management-solutions" replace />} />

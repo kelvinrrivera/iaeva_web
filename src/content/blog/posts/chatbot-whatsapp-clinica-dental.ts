@@ -48,6 +48,8 @@ export const post: Post = {
 <h2 id="programa-gestion">Si la clínica ya usa un programa de gestión dental</h2>
 <p>Lo importante es que la agenda sea una sola. Si el programa de gestión tiene API o puede recibir webhooks, el asistente escribe las citas allí y lee los huecos ocupados. Si no, al menos debe sincronizar con un calendario. Explicamos las opciones en <a href="/blog/integrar-whatsapp-software-gestion-clinica">cómo integrar WhatsApp con el software de gestión</a>.</p>
 
+<p>Para la parte clínica tienes gratis un <a href="/herramientas/odontograma">odontograma online</a>, una <a href="/herramientas/presupuesto-dental">plantilla de presupuesto dental</a> y el <a href="/herramientas/consentimiento-informado-odontologia">consentimiento informado odontológico</a>.</p>
+
 <h2 id="medir">Qué medir el primer mes</h2>
 <ul>
   <li>Citas reservadas por WhatsApp y cuántas fuera del horario de recepción.</li>

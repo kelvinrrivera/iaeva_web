@@ -49,6 +49,8 @@ export const post: Post = {
 </ul>
 <p>Lo que no debe hacer un sistema automático es valorar síntomas, recomendar tratamientos o decidir si algo es urgente. Eso es triaje, y además de un riesgo clínico convierte el sistema en uno de alto riesgo según el AI Act. Lo explicamos en <a href="/blog/que-puede-hacer-chatbot-clinica">qué puede y qué no puede hacer un chatbot en una clínica</a>.</p>
 
+<p>Para empezar hoy sin instalar nada, crea el <a href="/herramientas/enlace-whatsapp-clinica">enlace y el código QR de WhatsApp de tu clínica</a>.</p>
+
 <h2 id="ventana-24-horas">La regla de las 24 horas y las plantillas de Meta</h2>
 <p>Es la regla que más confunde. Cuando un paciente escribe, se abre una <strong>ventana de 24 horas</strong> en la que la clínica puede contestar con mensajes libres. Pasadas esas 24 horas, la clínica solo puede iniciar la conversación con una <strong>plantilla aprobada por Meta</strong>.</p>
 <p>Las plantillas tienen categoría, y la categoría determina el precio:</p>

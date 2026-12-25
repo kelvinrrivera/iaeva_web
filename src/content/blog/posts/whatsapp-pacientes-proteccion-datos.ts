@@ -63,6 +63,8 @@ export const post: Post = {
   <li>Si hay un asistente con IA, lo dice desde el primer mensaje.</li>
 </ol>
 
+<p>El consentimiento para tratar datos no es lo mismo que el consentimiento para un tratamiento médico. Para este último tienes una <a href="/herramientas/consentimiento-informado">plantilla de consentimiento informado</a>.</p>
+
 <h2 id="iaeva">Cómo está diseñado IAEVA</h2>
 <p>IAEVA aloja su base de datos en la Unión Europea (Irlanda), no guarda historia clínica, borra las notas de voz en 24 horas como máximo y solo envía mensajes de reactivación a pacientes que dieron permiso, con la fecha registrada. La clínica es la responsable del tratamiento e IAEVA actúa como encargado. El detalle por país está en <a href="/cumplimiento-normativo">cumplimiento normativo</a>.</p>
 `,

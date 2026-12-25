@@ -54,6 +54,14 @@
   border-bottom: 1px solid;
 }
 
+.blog-content ol {
+  list-style: decimal;
+}
+
+.blog-content ul {
+  list-style: disc;
+}
+
 .blog-content ul,
 .blog-content ol {
   margin: 1.25rem 0;

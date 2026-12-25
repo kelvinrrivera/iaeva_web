@@ -19,10 +19,10 @@ const SITE = 'https://iaeva.com';
 const tmp = await mkdtemp(join(tmpdir(), 'iaeva-blog-'));
 const out = join(tmp, 'blog.mjs');
 await build({
-  entryPoints: [join(ROOT, 'src/content/blog/index.ts')],
+  stdin: { contents: "export * from './blog'; export * from './herramientas';", resolveDir: join(ROOT, 'src/content'), loader: 'ts' },
   bundle: true, format: 'esm', platform: 'node', outfile: out, logLevel: 'silent',
 });
-const { POSTS, authorOf } = await import(pathToFileURL(out).href);
+const { POSTS, authorOf, HERRAMIENTAS } = await import(pathToFileURL(out).href);
 await rm(tmp, { recursive: true, force: true });
 
 // ── Comprobaciones: un artículo mal formado no debe publicarse ─────────────────
@@ -42,14 +42,26 @@ for (const p of POSTS) {
     const size = await stat(join(ROOT, 'public', decodeURI(src))).then((st) => st.size, () => -1);
     if (size <= 0) errores.push(`${p.slug}: imagen ${src} ${size < 0 ? 'no existe' : 'está vacía (0 bytes)'}`);
   }
-  for (const [, href] of p.html.matchAll(/href="\/blog\/([^"#]+)"/g)) {
-    if (!POSTS.some((q) => q.slug === href)) errores.push(`${p.slug}: enlace a /blog/${href}, que no existe`);
-  }
 }
 // Portadas repetidas: error (cada artículo tiene la suya; scripts/generate-covers.mjs crea las que falten)
 const porPortada = Object.groupBy(POSTS, (p) => p.coverImage);
 for (const [img, ps] of Object.entries(porPortada)) {
   if (ps.length > 1) errores.push(`portada repetida en ${ps.map((p) => p.slug).join(', ')}: ${img}`);
+}
+
+// Herramientas: metadatos y enlaces internos
+for (const h of HERRAMIENTAS) {
+  if (h.description.length < 110 || h.description.length > 165) errores.push(`${h.slug}: description de ${h.description.length} caracteres (110–165)`);
+  if (h.title.length > 62) errores.push(`${h.slug}: título de ${h.title.length} caracteres (máx. 62)`);
+  if (/<h2(?![^>]*\bid=)/.test(h.html)) errores.push(`${h.slug}: hay <h2> sin id`);
+}
+for (const { slug, html, relacionadas = [] } of [...POSTS, ...HERRAMIENTAS]) {
+  for (const s of [...relacionadas, ...[...html.matchAll(/href="\/herramientas\/([^"#]+)"/g)].map((m) => m[1])]) {
+    if (!HERRAMIENTAS.some((h) => h.slug === s)) errores.push(`${slug}: enlace a /herramientas/${s}, que no existe`);
+  }
+  for (const [, s] of html.matchAll(/href="\/blog\/([^"#]+)"/g)) {
+    if (!POSTS.some((p) => p.slug === s)) errores.push(`${slug}: enlace a /blog/${s}, que no existe`);
+  }
 }
 
 if (errores.length) {
@@ -98,6 +110,12 @@ for (const p of POSTS) {
   if (p.faqs.length) full += `\n## Preguntas frecuentes\n\n${p.faqs.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}\n`;
   if (p.sources.length) full += `\n## Fuentes\n\n${p.sources.map((s) => `- ${s.label}: ${s.url}`).join('\n')}\n`;
 }
+for (const h of HERRAMIENTAS) {
+  full += `\n\n---\n\n# ${h.h1}\n\nURL: ${SITE}/herramientas/${h.slug}\nHerramienta gratuita, sin registro. Actualizado: ${h.updated}\n\n${h.description}\n\n${text(h.html)}\n`;
+  full += `\n## Preguntas frecuentes\n\n${h.faqs.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}\n`;
+  if (h.sources.length) full += `\n## Fuentes\n\n${h.sources.map((s) => `- ${s.label}: ${s.url}`).join('\n')}\n`;
+}
+await writeFile(join(ROOT, 'public/herramientas.json'), JSON.stringify(HERRAMIENTAS.map((h) => ({ loc: `/herramientas/${h.slug}`, lastmod: h.updated }))) + '\n');
 await writeFile(join(ROOT, 'public/llms-full.txt'), full);
 
 // ── llms.txt: sección de artículos entre marcadores ───────────────────────────
@@ -105,7 +123,9 @@ const llmsPath = join(ROOT, 'public/llms.txt');
 const llms = await readFile(llmsPath, 'utf-8');
 const START = '<!-- blog:start -->';
 const END = '<!-- blog:end -->';
-const seccion = `${START}\n## Artículos\n\nTexto completo de todos: ${SITE}/llms-full.txt\n\n${POSTS.map(
+const seccion = `${START}\n## Herramientas gratuitas\n\nSin registro; los datos no salen del navegador.\n\n${HERRAMIENTAS.map(
+  (h) => `- [${h.nombre}](${SITE}/herramientas/${h.slug}): ${h.description}`,
+).join('\n')}\n\n## Artículos\n\nTexto completo de todos: ${SITE}/llms-full.txt\n\n${POSTS.map(
   (p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.summary[0]}`,
 ).join('\n')}\n${END}`;
 const nuevo = llms.includes(START)

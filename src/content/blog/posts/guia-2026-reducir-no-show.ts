@@ -45,6 +45,8 @@ export const post: Post = {
 <h3>10. Medir cada mes</h3>
 <p>Tasa de ausencias, cancelaciones avisadas y huecos recuperados. Sin medir no sabrás qué funciona. Para traducirlo a dinero: <a href="/blog/coste-ausencias-pacientes-calculo">cómo calcular el coste de las ausencias</a>.</p>
 
+<p>¿Necesitas el texto del aviso? Usa el <a href="/herramientas/mensaje-confirmacion-cita">generador de mensajes para confirmar citas</a>.</p>
+
 <h2 id="expectativas">Expectativas realistas</h2>
 <p>Desconfía de quien promete eliminar las ausencias o reducirlas un 70 %. La evidencia publicada apunta a mejoras de en torno a un tercio con recordatorios; el resto se gana con lista de espera, menos demora y facilidad para cambiar. Combinadas, las medidas suman.</p>
 

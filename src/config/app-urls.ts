@@ -37,6 +37,5 @@ export function isExternalUrl(path: string): boolean {
  * WhatsApp de ventas (+34 649 06 17 30), donde responde la propia IAEVA. Solo para quien
  * escribe primero: desde aquí nunca se escribe en frío.
  */
-export const SALES_WHATSAPP_URL = `https://wa.me/34649061730?text=${encodeURIComponent(
-  'Hola, quiero saber cómo funciona IAEVA en mi clínica.',
-)}`;
+export const salesWhatsAppUrl = (text: string) => `https://wa.me/34649061730?text=${encodeURIComponent(text)}`;
+export const SALES_WHATSAPP_URL = salesWhatsAppUrl('Hola, quiero saber cómo funciona IAEVA en mi clínica.');

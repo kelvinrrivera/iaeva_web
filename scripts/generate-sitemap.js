@@ -23,6 +23,7 @@ const staticRoutes = [
     // enlaces externos y 57 impresiones que no conviene convertir en 404— pero lleva
     // `noIndex` y deja de ofrecerse a Google: el camino del SaaS es registrarse.
     { loc: '/blog', changefreq: 'daily', priority: '0.8' },
+    { loc: '/herramientas', changefreq: 'weekly', priority: '0.8' },
     { loc: '/buscar', changefreq: 'monthly', priority: '0.5' },
 
     // Solutions / Pillar Pages
@@ -105,6 +106,10 @@ function generateSitemap() {
         // Blog posts from JSON might duplicate /blog static route? No, they are /blog/slug
         allRoutes.set(post.loc, post);
     });
+
+    // Herramientas gratuitas (las escribe generate-blog-data.mjs)
+    JSON.parse(fs.readFileSync(path.join(PUBLIC_DIR, 'herramientas.json'), 'utf8'))
+        .forEach(h => allRoutes.set(h.loc, { ...h, changefreq: 'monthly', priority: '0.8' }));
 
     // Generate XML
     let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';

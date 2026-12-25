@@ -82,6 +82,22 @@ estética médica y consultorios que gestionan citas por WhatsApp.
 - [Blog](https://iaeva.com/blog)
 
 <!-- blog:start -->
+## Herramientas gratuitas
+
+Sin registro; los datos no salen del navegador.
+
+- [Odontograma online](https://iaeva.com/herramientas/odontograma): Odontograma interactivo para adulto, infantil y mixto, con numeración FDI, Universal y Palmer. Márcalo, imprímelo en PDF o descárgalo en blanco, sin registro.
+- [Presupuesto dental](https://iaeva.com/herramientas/presupuesto-dental): Haz un presupuesto dental con tratamientos, piezas, descuento y total calculado. Descárgalo en Word o PDF, con tu moneda y sin registro.
+- [Consentimiento informado (general)](https://iaeva.com/herramientas/consentimiento-informado): Formato de consentimiento informado para rellenar y descargar en Word o PDF, con la norma de España, México, Colombia y Argentina y un ejemplo completo.
+- [Consentimiento informado en psicología](https://iaeva.com/herramientas/consentimiento-informado-psicologia): Formato de consentimiento informado para psicólogos: confidencialidad, honorarios, cancelaciones, terapia online y menores. Rellénalo y descárgalo en Word o PDF.
+- [Consentimiento informado odontológico](https://iaeva.com/herramientas/consentimiento-informado-odontologia): Consentimiento informado dental para extracción, endodoncia, implante, ortodoncia y blanqueamiento. Elige el tratamiento, adáptalo y descárgalo en Word o PDF.
+- [Historia clínica (general)](https://iaeva.com/herramientas/historia-clinica): Formato de historia clínica con antecedentes, exploración, diagnóstico y plan. Rellénalo en línea, descárgalo en Word o PDF o imprímelo en blanco.
+- [Historia clínica psicológica](https://iaeva.com/herramientas/historia-clinica-psicologica): Formato de historia clínica psicológica con motivo de consulta, antecedentes, examen mental, riesgo y plan. Rellénalo y descárgalo en Word o PDF.
+- [Historia clínica odontológica](https://iaeva.com/herramientas/historia-clinica-odontologica): Formato de historia clínica odontológica con antecedentes, alergias, exploración, odontograma y plan de tratamiento. Rellénalo y descárgalo en Word o PDF.
+- [Historia clínica de fisioterapia](https://iaeva.com/herramientas/historia-clinica-fisioterapia): Formato de historia clínica de fisioterapia: dolor, movilidad, fuerza, pruebas específicas, objetivos y evolución. Rellénalo y descárgalo en Word o PDF.
+- [Mensajes para confirmar citas](https://iaeva.com/herramientas/mensaje-confirmacion-cita): Genera mensajes para confirmar, recordar, cambiar o cancelar una cita médica por WhatsApp, de tú, usted o vos. Cópialos o ábrelos en WhatsApp.
+- [Enlace y QR de WhatsApp](https://iaeva.com/herramientas/enlace-whatsapp-clinica): Crea un link de WhatsApp con mensaje escrito y su código QR para tu clínica. Descarga el QR o imprime un cartel para recepción, gratis y sin registro.
+
 ## Artículos
 
 Texto completo de todos: https://iaeva.com/llms-full.txt

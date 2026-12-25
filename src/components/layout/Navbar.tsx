@@ -158,6 +158,10 @@ const Navbar = () => {
       label: 'Recursos',
       isDropdown: true,
       children: [
+        { path: '/herramientas', label: 'Herramientas gratis' },
+        { path: '/herramientas/odontograma', label: 'Odontograma online' },
+        { path: '/herramientas/consentimiento-informado', label: 'Consentimiento informado' },
+        { path: '/herramientas/mensaje-confirmacion-cita', label: 'Mensajes para confirmar citas' },
         { path: '/recursos/guia-eficiencia-clinica', label: 'Guía Eficiencia Clínica' }
       ]
     },

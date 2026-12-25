@@ -31,6 +31,8 @@ export const post: Post = {
 <h2 id="4-documentacion">4. Transcripción y documentación clínica</h2>
 <p>Herramientas que transcriben lo que dicta el profesional y lo ordenan en la ficha. Ahorran tiempo de escritura, pero tratan datos de salud: revisa dónde se procesan, el contrato de encargo y que el profesional revise siempre el texto antes de guardarlo.</p>
 
+<p>Si todavía trabajas en papel, puedes empezar por una <a href="/herramientas/historia-clinica-odontologica">historia clínica odontológica</a> y un <a href="/herramientas/odontograma">odontograma</a> que se rellenan en el navegador.</p>
+
 <h2 id="5-agenda">5. Análisis de la agenda</h2>
 <p>Ver qué franjas se llenan, qué servicios tienen más ausencias y qué profesionales tienen huecos ayuda a reorganizar horarios. No hace falta una herramienta compleja: muchos programas de gestión y asistentes de citas ofrecen estos datos.</p>
 

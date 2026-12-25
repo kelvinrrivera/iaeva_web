@@ -26,6 +26,7 @@ export const post: Post = {
   <li><strong>Categoría correcta.</strong> Si el texto promociona algo, Meta lo clasificará como marketing, que cuesta más y exige consentimiento. Mantén los recordatorios estrictamente informativos.</li>
   <li><strong>Identifícate.</strong> Si responde un asistente con IA, el primer mensaje de la conversación debe decirlo (AI Act, artículo 50).</li>
 </ul>
+<p>¿Solo necesitas un mensaje para copiar ahora? Usa el <a href="/herramientas/mensaje-confirmacion-cita">generador de mensajes para confirmar citas</a>.</p>
 <p>En las plantillas, {{1}}, {{2}}… son variables que rellena el sistema para cada paciente.</p>
 
 <h2 id="cita-turno-hora">Cita, turno u hora: usa la palabra de tu país</h2>

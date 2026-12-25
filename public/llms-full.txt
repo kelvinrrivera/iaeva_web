@@ -63,6 +63,8 @@ Con los presupuestos pasa algo parecido: el asistente puede dar el precio de una
 
 Lo importante es que la agenda sea una sola. Si el programa de gestión tiene API o puede recibir webhooks, el asistente escribe las citas allí y lee los huecos ocupados. Si no, al menos debe sincronizar con un calendario. Explicamos las opciones en cómo integrar WhatsApp con el software de gestión (https://iaeva.com/blog/integrar-whatsapp-software-gestion-clinica).
 
+Para la parte clínica tienes gratis un odontograma online (https://iaeva.com/herramientas/odontograma), una plantilla de presupuesto dental (https://iaeva.com/herramientas/presupuesto-dental) y el consentimiento informado odontológico (https://iaeva.com/herramientas/consentimiento-informado-odontologia).
+
 ## Qué medir el primer mes
 
   - Citas reservadas por WhatsApp y cuántas fuera del horario de recepción.
@@ -562,6 +564,8 @@ Publicado: 2026-12-13 · Actualizado: 2026-12-13
 
   - Identifícate. Si responde un asistente con IA, el primer mensaje de la conversación debe decirlo (AI Act, artículo 50).
 
+¿Solo necesitas un mensaje para copiar ahora? Usa el generador de mensajes para confirmar citas (https://iaeva.com/herramientas/mensaje-confirmacion-cita).
+
 En las plantillas, {{1}}, {{2}}… son variables que rellena el sistema para cada paciente.
 
 ## Cita, turno u hora: usa la palabra de tu país
@@ -815,6 +819,8 @@ Qué es exactamente la API, qué hace falta para activarla y qué límites tiene
 
 Si eres un profesional que atiende solo, recibes pocos mensajes al día y puedes contestarlos entre pacientes, la app es suficiente. Configura un mensaje de ausencia con tu horario, respuestas rápidas para precios y dirección, y etiquetas para distinguir pacientes nuevos.
 
+Con la app ya puedes usar un enlace directo de WhatsApp con código QR (https://iaeva.com/herramientas/enlace-whatsapp-clinica) en tu web y en recepción.
+
 ## Señales de que necesitas la API
 
   - Hay mensajes que se quedan sin contestar por la noche o el fin de semana, y esas personas reservan en otro sitio.
@@ -939,6 +945,8 @@ La Ley 172-13 de Protección de Datos de Carácter Personal considera los datos 
 
   - Si hay un asistente con IA, lo dice desde el primer mensaje.
 
+El consentimiento para tratar datos no es lo mismo que el consentimiento para un tratamiento médico. Para este último tienes una plantilla de consentimiento informado (https://iaeva.com/herramientas/consentimiento-informado).
+
 ## Cómo está diseñado IAEVA
 
 IAEVA aloja su base de datos en la Unión Europea (Irlanda), no guarda historia clínica, borra las notas de voz en 24 horas como máximo y solo envía mensajes de reactivación a pacientes que dieron permiso, con la fecha registrada. La clínica es la responsable del tratamiento e IAEVA actúa como encargado. El detalle por país está en cumplimiento normativo (https://iaeva.com/cumplimiento-normativo).
@@ -1022,6 +1030,8 @@ Lo que funciona bien por WhatsApp es todo lo administrativo y repetitivo:
   - Preguntas frecuentes: horarios, precios, dirección, qué traer a la primera visita.
 
 Lo que no debe hacer un sistema automático es valorar síntomas, recomendar tratamientos o decidir si algo es urgente. Eso es triaje, y además de un riesgo clínico convierte el sistema en uno de alto riesgo según el AI Act. Lo explicamos en qué puede y qué no puede hacer un chatbot en una clínica (https://iaeva.com/blog/que-puede-hacer-chatbot-clinica).
+
+Para empezar hoy sin instalar nada, crea el enlace y el código QR de WhatsApp de tu clínica (https://iaeva.com/herramientas/enlace-whatsapp-clinica).
 
 ## La regla de las 24 horas y las plantillas de Meta
 
@@ -1611,6 +1621,8 @@ Existen sistemas de IA que señalan posibles caries, pérdida ósea o lesiones p
 
 Herramientas que transcriben lo que dicta el profesional y lo ordenan en la ficha. Ahorran tiempo de escritura, pero tratan datos de salud: revisa dónde se procesan, el contrato de encargo y que el profesional revise siempre el texto antes de guardarlo.
 
+Si todavía trabajas en papel, puedes empezar por una historia clínica odontológica (https://iaeva.com/herramientas/historia-clinica-odontologica) y un odontograma (https://iaeva.com/herramientas/odontograma) que se rellenan en el navegador.
+
 ## 5. Análisis de la agenda
 
 Ver qué franjas se llenan, qué servicios tienen más ausencias y qué profesionales tienen huecos ayuda a reorganizar horarios. No hace falta una herramienta compleja: muchos programas de gestión y asistentes de citas ofrecen estos datos.
@@ -1834,6 +1846,8 @@ En tratamientos por sesiones, reserva la siguiente antes de que el paciente se v
 ### 10. Medir cada mes
 
 Tasa de ausencias, cancelaciones avisadas y huecos recuperados. Sin medir no sabrás qué funciona. Para traducirlo a dinero: cómo calcular el coste de las ausencias (https://iaeva.com/blog/coste-ausencias-pacientes-calculo).
+
+¿Necesitas el texto del aviso? Usa el generador de mensajes para confirmar citas (https://iaeva.com/herramientas/mensaje-confirmacion-cita).
 
 ## Expectativas realistas
 
@@ -2102,3 +2116,953 @@ Esa misma revisión no encontró diferencias. Lo práctico es recordar con tiemp
 - Hasvold PE, Wootton R. Use of telephone and SMS reminders to improve attendance at hospital appointments: a systematic review. J Telemed Telecare. 2011: https://doi.org/10.1258/jtt.2011.110707
 - Gurol-Urganci I et al. Mobile phone messaging reminders for attendance at healthcare appointments. Cochrane Database Syst Rev. 2013: https://doi.org/10.1002/14651858.CD007458.pub3
 - Dantas LF et al. No-shows in appointment scheduling: a systematic literature review. Health Policy. 2018: https://doi.org/10.1016/j.healthpol.2018.02.002
+
+
+---
+
+# Odontograma online para rellenar e imprimir
+
+URL: https://iaeva.com/herramientas/odontograma
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Odontograma interactivo para adulto, infantil y mixto, con numeración FDI, Universal y Palmer. Márcalo, imprímelo en PDF o descárgalo en blanco, sin registro.
+
+## Qué es un odontograma
+
+Un odontograma es el dibujo de la boca del paciente en el que se anota el estado de cada diente y lo que se le ha hecho. Permite ver de un vistazo qué hay que tratar, comparar visitas y explicarle el plan al paciente.
+
+Se mira de frente: la derecha del paciente queda a la izquierda del dibujo. Cada diente se representa con un cuadrado dividido en cinco caras.
+
+## Cómo se llena un odontograma paso a paso
+
+  - Elige la dentición: adulto (32 dientes), infantil (20) o mixta, si conviven dientes de leche y permanentes.
+
+  - Comprueba la numeración que usa tu clínica. En España y Latinoamérica lo habitual es la FDI.
+
+  - Empieza por el cuadrante superior derecho del paciente y avanza en el sentido de las agujas del reloj, para no saltarte ningún diente.
+
+  - Marca primero los dientes ausentes y los implantes.
+
+  - Revisa las cinco caras de cada diente y marca la que corresponda.
+
+  - Anota en observaciones lo que el dibujo no recoge: movilidad, sensibilidad o radiografías pendientes.
+
+  - Pon fecha y nombre. El primero es el odontograma inicial y no se modifica: los cambios van en el de seguimiento.
+
+## Las cinco caras del diente
+
+  Cara | Dónde está | 
+
+  
+    Vestibular | Hacia el labio o la mejilla | 
+
+    Palatina o lingual | Hacia el paladar en los dientes de arriba; hacia la lengua en los de abajo | 
+
+    Mesial | La más cercana a la línea media | 
+
+    Distal | La más alejada de la línea media | 
+
+    Oclusal o incisal | La que mastica en molares y premolares; el borde que corta en incisivos y caninos | 
+
+  
+
+## Colores y símbolos del odontograma
+
+  Marca | Significado en esta herramienta | 
+
+  
+    Rojo | Por tratar: caries, fractura o extracción indicada | 
+
+    Azul | Ya tratado: restauración, corona, endodoncia o implante; también el diente ausente | 
+
+    Verde | Sellante | 
+
+    Aspa sobre el diente | Ausente (azul) o extracción indicada (roja) | 
+
+    Círculo | Corona | 
+
+    Línea vertical | Endodoncia | 
+
+  
+
+Rojo para lo pendiente y azul para lo hecho es la convención más extendida, pero no es universal. Perú, por ejemplo, tiene una norma propia de odontograma. Usa la de tu país o tu universidad si es distinta.
+
+## Numeración FDI, Universal y Palmer
+
+  Sistema | Cómo funciona | Primer molar superior derecho | 
+
+  
+    FDI (dos dígitos) | El primer número es el cuadrante (1 a 4 en adultos, 5 a 8 en dientes de leche) y el segundo, el diente contado desde el centro | 16 | 
+
+    Universal (EE. UU.) | Del 1 al 32 en adultos y de la A a la T en dientes de leche | 3 | 
+
+    Palmer o Zsigmondy | Número del 1 al 8 con un ángulo que señala el cuadrante | 6┘ | 
+
+  
+
+## ¿Es obligatorio?
+
+En México, sí: la NOM-013-SSA2-2015 pide un odontograma inicial con la nomenclatura de la Federación Dental Internacional y otro de seguimiento donde se anota el tratamiento de cada cita (numerales 9.2.2.8 y 9.2.2.9). En otros países forma parte de la historia clínica odontológica. Puedes completarla con nuestra plantilla de historia clínica odontológica (https://iaeva.com/herramientas/historia-clinica-odontologica).
+
+## Preguntas frecuentes
+
+**¿Para qué sirve un odontograma?**
+Para registrar el estado de cada diente y los tratamientos hechos, seguir su evolución entre visitas y explicar el plan de tratamiento al paciente. Forma parte de la historia clínica odontológica.
+
+**¿Cuántos dientes tiene un odontograma infantil?**
+Veinte: los dientes de leche, numerados del 51 al 85 en el sistema FDI. Si el niño ya tiene dientes permanentes, usa el odontograma mixto.
+
+**¿Qué significan el rojo y el azul en un odontograma?**
+En la convención más extendida, el rojo marca lo que está por tratar, como una caries, y el azul lo que ya está tratado, como una restauración. Algunos países y universidades usan otra.
+
+**¿Puedo descargar el odontograma en PDF o en blanco?**
+Sí. «Imprimir o guardar PDF» incluye lo que has marcado, e «Imprimir en blanco» deja el dibujo vacío para rellenarlo a mano. En el diálogo de impresión, elige «Guardar como PDF».
+
+**¿Se guardan los datos del paciente?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- México: NOM-013-SSA2-2015, de enfermedades bucales (DOF): https://www.dof.gob.mx/nota_detalle.php?codigo=5462039&fecha=23/11/2016
+
+
+---
+
+# Presupuesto dental: rellénalo y descárgalo
+
+URL: https://iaeva.com/herramientas/presupuesto-dental
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Haz un presupuesto dental con tratamientos, piezas, descuento y total calculado. Descárgalo en Word o PDF, con tu moneda y sin registro.
+
+## Qué debe incluir un presupuesto dental
+
+  - Quién y cuándo: datos de la clínica, del paciente y fecha.
+
+  - Cada tratamiento por separado: con la pieza dental, la cantidad y el precio. «Rehabilitación completa: 3.000» genera desconfianza y llamadas.
+
+  - Lo que no está incluido: radiografías, laboratorio, férulas o revisiones. Dilo en las notas.
+
+  - El orden: qué es urgente y qué puede esperar.
+
+  - Validez: hasta cuándo mantienes el precio.
+
+  - Forma de pago: plazos y anticipo, si los hay.
+
+  - Firma de aceptación de la clínica y del paciente.
+
+## Cómo presentarlo para que se entienda
+
+  - Enséñale primero el problema, con la radiografía o el odontograma (https://iaeva.com/herramientas/odontograma) delante.
+
+  - Explica qué pasa si no se trata y qué alternativas hay, incluida la más económica.
+
+  - Entrega el presupuesto por escrito y repasa cada línea.
+
+  - Acuerda el siguiente paso: una cita o un día para volver a hablar.
+
+## Qué hacer si el paciente «se lo piensa»
+
+Muchos presupuestos no se rechazan: se olvidan. Pregunta antes de que se vaya si puedes escribirle y qué día le viene bien. Un mensaje breve suele bastar:
+
+Hola, Ana. Te escribimos de Clínica Norte por el presupuesto que te dimos el martes. ¿Tienes alguna duda? Si quieres empezar, te buscamos cita.
+
+No nombres el tratamiento en el mensaje: es un dato de salud y cualquiera puede ver la pantalla.
+
+## Preguntas frecuentes
+
+**¿El presupuesto dental sustituye al consentimiento informado?**
+No. El presupuesto recoge el precio y las condiciones; el consentimiento, los riesgos, beneficios y alternativas del tratamiento. Son dos documentos y se firman por separado.
+
+**¿Cuánto tiempo debe ser válido un presupuesto dental?**
+Lo decide la clínica. Escribe siempre una fecha límite, por ejemplo 30 días, para no mantener precios antiguos.
+
+**¿Cómo paso el presupuesto a PDF?**
+Pulsa «Imprimir o guardar PDF» y, en el diálogo de impresión, elige «Guardar como PDF» como destino.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+
+---
+
+# Consentimiento informado: formato para rellenar
+
+URL: https://iaeva.com/herramientas/consentimiento-informado
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Formato de consentimiento informado para rellenar y descargar en Word o PDF, con la norma de España, México, Colombia y Argentina y un ejemplo completo.
+
+## Qué es el consentimiento informado
+
+Es la aceptación libre de un paciente a que se le haga un procedimiento, después de haber recibido información que entiende. El papel firmado es la prueba, pero no lo sustituye: lo que cuenta es la conversación previa, con tiempo para preguntar.
+
+## Qué debe contener
+
+  - Datos del establecimiento, del profesional y del paciente, con lugar y fecha.
+
+  - Nombre del procedimiento y en qué consiste, sin tecnicismos.
+
+  - Beneficios esperados.
+
+  - Riesgos probables y los propios de ese paciente.
+
+  - Alternativas, incluida la de no tratarse.
+
+  - Que puede retirar el consentimiento cuando quiera.
+
+  - Firmas del paciente o su representante y del profesional.
+
+## Qué pide la ley en cada país
+
+  País | Norma | Lo esencial | 
+
+  
+    España | Ley 41/2002, arts. 8 y 10 | Verbal como regla general. Por escrito en cirugía, procedimientos invasores y los que suponen riesgos relevantes para la salud. Hay que informar de consecuencias, riesgos personales, riesgos probables y contraindicaciones. | 
+
+    México | NOM-004-SSA3-2012, numeral 10.1 | Establecimiento, título, lugar y fecha, acto autorizado, riesgos y beneficios, autorización para atender urgencias, y nombres y firmas. | 
+
+    Colombia | Ley 23 de 1981, art. 15 | El profesional pide el consentimiento y explica antes las consecuencias del tratamiento. | 
+
+    Argentina | Ley 26.529, arts. 5 a 10 | Verbal, salvo internación, cirugía, procedimientos invasivos o con riesgos, que van por escrito y firmados. | 
+
+  
+
+## Ejemplo de consentimiento informado
+
+Procedimiento: infiltración en el hombro derecho.
+
+En qué consiste: inyectar un medicamento en la articulación para reducir la inflamación y el dolor.
+
+Riesgos probables: dolor en la zona durante uno o dos días y hematoma. Con poca frecuencia, infección o reacción al medicamento.
+
+Alternativas: medicación oral, fisioterapia o esperar.
+
+He podido preguntar mis dudas y acepto de forma voluntaria. Sé que puedo cambiar de opinión antes del procedimiento.
+
+Es un ejemplo inventado, para ver el tono y el nivel de detalle.
+
+## Errores frecuentes
+
+  - Un único modelo genérico para todo, sin el procedimiento ni los riesgos concretos.
+
+  - Darlo a firmar en la sala de espera, sin explicación.
+
+  - No dejar copia al paciente ni guardarlo en su historia.
+
+  - Texto que el paciente no puede entender.
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Cuándo tiene que ser por escrito el consentimiento informado?**
+En España y Argentina, en cirugía, procedimientos invasivos y los que suponen riesgos para la salud; en el resto de casos puede ser verbal. En México, la NOM-004-SSA3-2012 detalla qué actos requieren carta de consentimiento.
+
+**¿Quién firma si el paciente es menor?**
+Su representante legal, normalmente el padre, la madre o el tutor. La edad a la que un menor puede decidir por sí mismo cambia según el país y el procedimiento.
+
+**¿El paciente puede cambiar de opinión después de firmar?**
+Sí. Puede retirar el consentimiento en cualquier momento, y conviene dejarlo por escrito.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- Colombia: Ley 23 de 1981, de ética médica: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68760
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
+# Consentimiento informado en psicología
+
+URL: https://iaeva.com/herramientas/consentimiento-informado-psicologia
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Formato de consentimiento informado para psicólogos: confidencialidad, honorarios, cancelaciones, terapia online y menores. Rellénalo y descárgalo en Word o PDF.
+
+## Para qué sirve
+
+El consentimiento informado en psicología explica al paciente cómo será la atención antes de empezar: qué se va a trabajar, qué queda en secreto y qué no, cuánto cuesta y qué pasa si falta a una sesión. Evita malentendidos y pone por escrito las reglas de la relación terapéutica.
+
+## Qué debe incluir
+
+  - Objetivo y enfoque de la atención, sin prometer resultados.
+
+  - Modalidad, duración y frecuencia de las sesiones.
+
+  - Honorarios y cancelaciones: con cuánta antelación hay que avisar y qué ocurre si no se avisa.
+
+  - Confidencialidad y sus límites: riesgo grave para el paciente u otras personas, u orden judicial.
+
+  - Registro de las sesiones: quién lo custodia y si se graba algo.
+
+  - Voluntariedad: puede terminar cuando quiera.
+
+## Si la terapia es online
+
+Añade en «Enfoque y técnicas previstas» la plataforma que usas, que ambos estaréis en un lugar privado, qué hacer si se corta la conexión y un teléfono y una dirección por si hay una emergencia durante la sesión.
+
+## Si el paciente es menor
+
+Firma su representante legal. Acuerda desde el principio qué información recibirán los padres: el menor necesita saber qué se contará y qué no. Si los padres están separados, comprueba quién puede autorizar la atención.
+
+## Qué pide la ley en cada país
+
+  País | Norma | Lo esencial | 
+
+  
+    España | Ley 41/2002, arts. 8 y 10 | Verbal como regla general. Por escrito en cirugía, procedimientos invasores y los que suponen riesgos relevantes para la salud. Hay que informar de consecuencias, riesgos personales, riesgos probables y contraindicaciones. | 
+
+    México | NOM-004-SSA3-2012, numeral 10.1 | Establecimiento, título, lugar y fecha, acto autorizado, riesgos y beneficios, autorización para atender urgencias, y nombres y firmas. | 
+
+    Colombia | Ley 23 de 1981, art. 15 | El profesional pide el consentimiento y explica antes las consecuencias del tratamiento. | 
+
+    Argentina | Ley 26.529, arts. 5 a 10 | Verbal, salvo internación, cirugía, procedimientos invasivos o con riesgos, que van por escrito y firmados. | 
+
+  
+
+En Colombia, la psicología tiene además su propia norma, la Ley 1090 de 2006, que regula el secreto profesional y la custodia de las historias.
+
+## La cláusula de cancelación, en la práctica
+
+Una regla de 24 horas solo funciona si el paciente la recuerda a tiempo. Envía el recordatorio antes de que venza el plazo: si pides 24 horas de aviso, recuérdalo 48 horas antes. Puedes escribirlo con el generador de mensajes de cita (https://iaeva.com/herramientas/mensaje-confirmacion-cita).
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Es obligatorio el consentimiento informado en psicología?**
+El consentimiento siempre es necesario. Que deba constar por escrito depende del país y del tipo de intervención, pero ponerlo por escrito es la práctica recomendable: deja claras la confidencialidad y las condiciones.
+
+**¿Cuáles son los límites de la confidencialidad?**
+En general, el riesgo grave para el paciente o para otras personas y las obligaciones legales o judiciales. Deben explicarse antes de empezar, no cuando surge el problema.
+
+**¿Sirve para terapia online?**
+Sí. Indica «online» en la modalidad y añade la plataforma, la privacidad del lugar y cómo actuar si hay una emergencia o se corta la conexión.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- Colombia: Ley 1090 de 2006, del ejercicio de la psicología: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=66205
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
+# Consentimiento informado en odontología
+
+URL: https://iaeva.com/herramientas/consentimiento-informado-odontologia
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Consentimiento informado dental para extracción, endodoncia, implante, ortodoncia y blanqueamiento. Elige el tratamiento, adáptalo y descárgalo en Word o PDF.
+
+## Cuándo hace falta en la clínica dental
+
+Pídelo por escrito en extracciones, cirugía, implantes, endodoncias y cualquier tratamiento invasivo o con riesgos. En ortodoncia y blanqueamiento también conviene: son tratamientos con expectativas estéticas, donde las quejas suelen venir de lo que el paciente esperaba.
+
+## Qué explicar en cada tratamiento
+
+  Tratamiento | Lo que no puede faltar | 
+
+  
+    Extracción | Alveolitis, sangrado y alteración de la sensibilidad en muelas del juicio inferiores | 
+
+    Endodoncia | Puede fracasar o necesitar otro tratamiento, y el diente suele requerir corona | 
+
+    Implante | Puede no integrarse; efecto del tabaco y la diabetes; revisiones de por vida | 
+
+    Ortodoncia | Higiene, uso de retenedores y duración aproximada, no garantizada | 
+
+    Blanqueamiento | Sensibilidad temporal; no aclara empastes ni coronas; el resultado varía | 
+
+  
+
+El texto que rellena la herramienta recoge los riesgos habituales. Los del paciente los añades tú: anticoagulantes, bifosfonatos, diabetes, alergias, embarazo o tabaco.
+
+## Qué pide la ley en cada país
+
+  País | Norma | Lo esencial | 
+
+  
+    España | Ley 41/2002, arts. 8 y 10 | Verbal como regla general. Por escrito en cirugía, procedimientos invasores y los que suponen riesgos relevantes para la salud. Hay que informar de consecuencias, riesgos personales, riesgos probables y contraindicaciones. | 
+
+    México | NOM-004-SSA3-2012, numeral 10.1 | Establecimiento, título, lugar y fecha, acto autorizado, riesgos y beneficios, autorización para atender urgencias, y nombres y firmas. | 
+
+    Colombia | Ley 23 de 1981, art. 15 | El profesional pide el consentimiento y explica antes las consecuencias del tratamiento. | 
+
+    Argentina | Ley 26.529, arts. 5 a 10 | Verbal, salvo internación, cirugía, procedimientos invasivos o con riesgos, que van por escrito y firmados. | 
+
+  
+
+## Cómo hacerlo bien sin alargar la visita
+
+  - Explica el tratamiento con el odontograma (https://iaeva.com/herramientas/odontograma) o la radiografía delante.
+
+  - Entrega el documento el día del presupuesto (https://iaeva.com/herramientas/presupuesto-dental), no el de la intervención, para que lo lea en casa.
+
+  - El día del tratamiento, pregunta si tiene dudas y firmad.
+
+  - Dale una copia y guarda la otra en su historia.
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Hace falta un consentimiento para cada tratamiento dental?**
+Sí, para cada tratamiento que lo requiera. Un consentimiento general firmado en la primera visita no informa de los riesgos de una extracción o un implante concretos.
+
+**¿Quién debe firmar el consentimiento de un menor en el dentista?**
+Su padre, madre o tutor legal. Si lo acompaña un abuelo u otra persona, pide la autorización firmada antes de la cita.
+
+**¿Sirve la firma digital?**
+Depende del país y del tipo de firma. Lo importante es poder demostrar quién firmó, cuándo y qué texto. Consulta los requisitos de tu país antes de dejar el papel.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- Colombia: Ley 23 de 1981, de ética médica: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68760
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
+# Historia clínica: formato para rellenar
+
+URL: https://iaeva.com/herramientas/historia-clinica
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Formato de historia clínica con antecedentes, exploración, diagnóstico y plan. Rellénalo en línea, descárgalo en Word o PDF o imprímelo en blanco.
+
+## Qué es una historia clínica
+
+Es el conjunto de documentos sobre la salud de un paciente y la atención que recibe. Sirve para tratarlo mejor, para que otro profesional pueda continuar y como prueba de lo que se hizo.
+
+## Partes de la historia clínica
+
+  - Identificación: quién es el paciente y quién lo atiende.
+
+  - Motivo de consulta: con las palabras del paciente.
+
+  - Padecimiento actual: cuándo empezó, cómo ha evolucionado y qué ha tomado.
+
+  - Antecedentes: familiares, personales, alergias, medicación y hábitos.
+
+  - Interrogatorio por aparatos y sistemas.
+
+  - Exploración física y signos vitales.
+
+  - Pruebas de laboratorio, imagen y otras.
+
+  - Diagnóstico, pronóstico y tratamiento.
+
+  - Notas de evolución de cada visita.
+
+Sigue el orden del numeral 6.1 de la NOM-004-SSA3-2012 mexicana, que coincide en lo esencial con la práctica de otros países.
+
+## Ejemplo de historia clínica
+
+Motivo de consulta: «Me duele la rodilla al bajar escaleras».
+
+Padecimiento actual: dolor en la rodilla izquierda desde hace tres semanas, tras empezar a correr. Empeora al bajar escaleras y mejora con reposo. Ha tomado ibuprofeno con alivio parcial.
+
+Antecedentes: sin enfermedades conocidas, sin alergias. No fuma.
+
+Exploración: sin inflamación. Dolor a la presión sobre la rótula. Movilidad completa.
+
+Impresión diagnóstica: dolor femoropatelar.
+
+Plan: reducir la carga dos semanas, ejercicios y revisión.
+
+Es un caso inventado, para mostrar el nivel de detalle.
+
+## Cuánto tiempo hay que guardarla
+
+  - España: como mínimo cinco años desde el alta de cada proceso asistencial (Ley 41/2002, art. 17). Algunas comunidades autónomas piden más.
+
+  - México: como mínimo 5 años desde el último acto médico (NOM-004-SSA3-2012, numeral 5.4).
+
+  - Argentina: como mínimo 10 años desde la última actuación registrada (Ley 26.529, art. 18).
+
+En Colombia, la Resolución 1995 de 1999 regula cómo se lleva y se custodia; consulta el plazo vigente con tu secretaría de salud.
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Quién puede ver la historia clínica?**
+El paciente y los profesionales que lo atienden. El resto del personal solo accede a lo que necesita para su trabajo: recepción, por ejemplo, no necesita ver el diagnóstico para dar una cita.
+
+**¿Puedo llevar la historia clínica en papel?**
+En general sí, si es legible, está fechada, firmada y custodiada. Comprueba si tu país o región exige formato electrónico.
+
+**¿Qué hago si me equivoco al escribirla?**
+No borres ni taches hasta hacerlo ilegible. Marca el error, escribe la corrección y añade fecha y firma.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- Colombia: Resolución 1995 de 1999, de la historia clínica (Ministerio de Salud): https://www.minsalud.gov.co/Normatividad_Nuevo/RESOLUCI%C3%93N%201995%20DE%201999.pdf
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
+# Historia clínica psicológica: formato para rellenar
+
+URL: https://iaeva.com/herramientas/historia-clinica-psicologica
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Formato de historia clínica psicológica con motivo de consulta, antecedentes, examen mental, riesgo y plan. Rellénalo y descárgalo en Word o PDF.
+
+## Qué lleva una historia clínica psicológica
+
+  - Datos personales, con quién vive y contacto de emergencia.
+
+  - Motivo de consulta en palabras del paciente, y quién lo deriva.
+
+  - Problema actual: inicio, frecuencia, intensidad, desencadenantes y cómo le afecta.
+
+  - Antecedentes: atención previa, medicación, familia, salud y consumo de sustancias.
+
+  - Historia personal: desarrollo, estudios, trabajo y relaciones.
+
+  - Examen mental y valoración de riesgo.
+
+  - Pruebas aplicadas y resultados.
+
+  - Formulación del caso, objetivos y plan.
+
+## Qué se observa en el examen mental
+
+  Área | Qué describir | 
+
+  
+    Aspecto y conducta | Arreglo personal, contacto visual, inquietud o lentitud | 
+
+    Orientación, atención y memoria | Si sabe dónde está y qué día es, y si sigue la conversación | 
+
+    Lenguaje y pensamiento | Ritmo, coherencia, ideas repetitivas o extrañas | 
+
+    Estado de ánimo y afecto | Lo que dice sentir y lo que se observa | 
+
+    Percepción | Si oye o ve cosas que otros no perciben | 
+
+    Juicio e introspección | Si reconoce el problema y cómo toma decisiones | 
+
+  
+
+## Cómo redactarla
+
+  - Separa lo que dice el paciente, lo que observas y lo que interpretas. «Refiere dormir cuatro horas» es distinto de «presenta insomnio».
+
+  - Escribe solo lo que sirva para la atención. El paciente puede pedir leerla, y un juez también.
+
+  - Evita etiquetas: describe la conducta.
+
+  - Si valoras un riesgo, anota qué preguntaste, qué respondió y qué hiciste.
+
+  - Guarda aparte los protocolos de las pruebas y tus notas personales, según las normas de tu país.
+
+## Cuánto tiempo hay que guardarla
+
+  - España: como mínimo cinco años desde el alta de cada proceso asistencial (Ley 41/2002, art. 17). Algunas comunidades autónomas piden más.
+
+  - México: como mínimo 5 años desde el último acto médico (NOM-004-SSA3-2012, numeral 5.4).
+
+  - Argentina: como mínimo 10 años desde la última actuación registrada (Ley 26.529, art. 18).
+
+En Colombia, la Resolución 1995 de 1999 regula cómo se lleva y se custodia; consulta el plazo vigente con tu secretaría de salud.
+
+Antes de empezar, firmad el consentimiento informado de psicología (https://iaeva.com/herramientas/consentimiento-informado-psicologia).
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Cuántas sesiones hacen falta para completarla?**
+Suele completarse durante las primeras sesiones. No hace falta terminarla en la primera: prioriza el motivo de consulta, los antecedentes relevantes y la valoración de riesgo.
+
+**¿El paciente puede pedir una copia de su historia?**
+En general sí, es un derecho reconocido en España, Argentina y otros países. Puede haber límites para proteger datos de terceras personas y las anotaciones subjetivas del profesional.
+
+**¿Sirve para niños y adolescentes?**
+Sí, ampliando el apartado de desarrollo con embarazo, hitos, escuela y dinámica familiar, y anotando quién da la información.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- Colombia: Ley 1090 de 2006, del ejercicio de la psicología: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=66205
+- Colombia: Resolución 1995 de 1999, de la historia clínica (Ministerio de Salud): https://www.minsalud.gov.co/Normatividad_Nuevo/RESOLUCI%C3%93N%201995%20DE%201999.pdf
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
+# Historia clínica dental: formato para rellenar
+
+URL: https://iaeva.com/herramientas/historia-clinica-odontologica
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Formato de historia clínica odontológica con antecedentes, alergias, exploración, odontograma y plan de tratamiento. Rellénalo y descárgalo en Word o PDF.
+
+## Partes de la historia clínica dental
+
+  - Identificación del paciente.
+
+  - Motivo de consulta y problema actual.
+
+  - Antecedentes médicos, alergias y medicación.
+
+  - Antecedentes dentales e higiene.
+
+  - Exploración extraoral e intraoral.
+
+  - Odontograma (https://iaeva.com/herramientas/odontograma) y periodontograma.
+
+  - Radiografías y otras pruebas.
+
+  - Diagnóstico, pronóstico y plan de tratamiento.
+
+  - Consentimientos informados (https://iaeva.com/herramientas/consentimiento-informado-odontologia) y notas de cada visita.
+
+## Las preguntas que no se pueden saltar
+
+  Pregunta | Por qué importa | 
+
+  
+    ¿Toma anticoagulantes? | Riesgo de sangrado en extracciones y cirugía | 
+
+    ¿Toma o ha tomado bifosfonatos u otro tratamiento para los huesos? | Riesgo de osteonecrosis del maxilar tras una extracción | 
+
+    ¿Alergia a penicilina, anestesia o látex? | Cambia la medicación y el material | 
+
+    ¿Diabetes o hipertensión? ¿Está controlada? | Afecta a la cicatrización, la infección y la anestesia | 
+
+    ¿Problemas de corazón o prótesis valvular? | Puede necesitar profilaxis antibiótica | 
+
+    ¿Embarazo o lactancia? | Condiciona radiografías y medicación | 
+
+  
+
+Vuelve a preguntarlas en cada revisión: la medicación cambia, y el paciente rara vez avisa por su cuenta.
+
+## Requisitos en México
+
+La NOM-013-SSA2-2015 pide, entre otros, exploración de la cavidad bucal, cabeza y cuello, signos vitales, peso y talla, un odontograma inicial y otro de seguimiento. El de seguimiento recoge las condiciones del alta y lo firma el paciente o su representante.
+
+## Cuánto tiempo hay que guardarla
+
+  - España: como mínimo cinco años desde el alta de cada proceso asistencial (Ley 41/2002, art. 17). Algunas comunidades autónomas piden más.
+
+  - México: como mínimo 5 años desde el último acto médico (NOM-004-SSA3-2012, numeral 5.4).
+
+  - Argentina: como mínimo 10 años desde la última actuación registrada (Ley 26.529, art. 18).
+
+En Colombia, la Resolución 1995 de 1999 regula cómo se lleva y se custodia; consulta el plazo vigente con tu secretaría de salud.
+
+## Gana tiempo antes de la primera visita
+
+Pide al paciente que venga diez minutos antes, o que traiga su lista de medicamentos y sus informes. Puedes avisarle con el mensaje de confirmación de la cita (https://iaeva.com/herramientas/mensaje-confirmacion-cita). No le pidas que envíe datos de salud por el chat.
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Cada cuánto se actualiza la historia clínica dental?**
+En cada visita se anota lo realizado. Alergias, enfermedades y medicación conviene revisarlas en cada revisión y antes de cualquier intervención.
+
+**¿El odontograma forma parte de la historia clínica?**
+Sí. En México, la NOM-013-SSA2-2015 exige uno inicial y otro de seguimiento.
+
+**¿Puede rellenarla la recepción?**
+La recepción puede recoger los datos de identificación. Los antecedentes y la exploración corresponden al profesional.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- México: NOM-013-SSA2-2015, de enfermedades bucales (DOF): https://www.dof.gob.mx/nota_detalle.php?codigo=5462039&fecha=23/11/2016
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- Colombia: Resolución 1995 de 1999, de la historia clínica (Ministerio de Salud): https://www.minsalud.gov.co/Normatividad_Nuevo/RESOLUCI%C3%93N%201995%20DE%201999.pdf
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
+# Historia clínica de fisioterapia: formato para rellenar
+
+URL: https://iaeva.com/herramientas/historia-clinica-fisioterapia
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Formato de historia clínica de fisioterapia: dolor, movilidad, fuerza, pruebas específicas, objetivos y evolución. Rellénalo y descárgalo en Word o PDF.
+
+## Qué debe incluir la valoración
+
+  - Motivo y objetivo del paciente: qué quiere poder volver a hacer.
+
+  - Mecanismo de lesión y evolución.
+
+  - Señales de alarma y contraindicaciones.
+
+  - Dolor: dónde, cuánto y qué lo cambia.
+
+  - Exploración: inspección, palpación, movilidad, fuerza y exploración neurológica.
+
+  - Pruebas específicas y función.
+
+  - Diagnóstico de fisioterapia, objetivos y plan.
+
+  - Evolución de cada sesión.
+
+## Señales de alarma: cuándo derivar
+
+Deriva al médico, y a urgencias si es de aparición brusca, ante:
+
+  - pérdida de control de la orina o las heces, o falta de sensibilidad en la zona genital;
+
+  - pérdida de fuerza que avanza;
+
+  - fiebre, pérdida de peso sin explicación o antecedentes de cáncer con dolor nuevo;
+
+  - dolor nocturno que no cede al cambiar de postura;
+
+  - traumatismo importante o sospecha de fractura;
+
+  - pantorrilla hinchada, caliente y dolorosa, o dolor en el pecho o falta de aire.
+
+## Escalas que se usan a menudo
+
+  Escala | Qué mide | Valores | 
+
+  
+    Escala numérica o EVA | Intensidad del dolor | 0 (sin dolor) a 10 (el peor imaginable) | 
+
+    Daniels | Fuerza muscular | 0 (sin contracción) a 5 (normal) | 
+
+    Goniometría | Movilidad articular | Grados, comparando con el otro lado | 
+
+  
+
+Usa siempre la misma escala y anota la fecha: lo que demuestra el avance es comparar dos medidas iguales.
+
+## Cómo escribir la evolución
+
+El formato SOAP ordena cada nota en cuatro líneas:
+
+  - S, subjetivo: «Duerme mejor, dolor 4 de 10».
+
+  - O, objetivo: «Flexión de hombro 140°, antes 120°».
+
+  - A, análisis: «Mejora según lo previsto».
+
+  - P, plan: «Añadir trabajo de fuerza y revisar en una semana».
+
+## Cuánto tiempo hay que guardarla
+
+  - España: como mínimo cinco años desde el alta de cada proceso asistencial (Ley 41/2002, art. 17). Algunas comunidades autónomas piden más.
+
+  - México: como mínimo 5 años desde el último acto médico (NOM-004-SSA3-2012, numeral 5.4).
+
+  - Argentina: como mínimo 10 años desde la última actuación registrada (Ley 26.529, art. 18).
+
+En Colombia, la Resolución 1995 de 1999 regula cómo se lleva y se custodia; consulta el plazo vigente con tu secretaría de salud.
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Un fisioterapeuta debe llevar historia clínica?**
+Sí. Como cualquier profesional sanitario, debe registrar la valoración, el tratamiento y la evolución, con los requisitos de su país.
+
+**¿Cuál es la diferencia entre diagnóstico médico y de fisioterapia?**
+El médico identifica la enfermedad o lesión. El de fisioterapia describe cómo afecta al movimiento y la función, y es el que orienta el plan de tratamiento.
+
+**¿Cada cuánto conviene volver a valorar?**
+Haz una medida breve en cada sesión y una revisión completa a mitad y al final del plan, o antes si no mejora como se esperaba.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- Colombia: Resolución 1995 de 1999, de la historia clínica (Ministerio de Salud): https://www.minsalud.gov.co/Normatividad_Nuevo/RESOLUCI%C3%93N%201995%20DE%201999.pdf
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
+# Mensaje para confirmar una cita por WhatsApp
+
+URL: https://iaeva.com/herramientas/mensaje-confirmacion-cita
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Genera mensajes para confirmar, recordar, cambiar o cancelar una cita médica por WhatsApp, de tú, usted o vos. Cópialos o ábrelos en WhatsApp.
+
+## Ejemplos de mensajes para confirmar una cita
+
+De tú
+
+Hola, Ana. Te escribimos de Clínica Norte para confirmar tu cita el martes 12 de enero a las 10:30 con Dra. Gil. ¿Nos confirmas que vienes? Responde SÍ para confirmar o CAMBIAR si necesitas otro día.
+
+De usted
+
+Hola, Sr. Ruiz. Le escribimos de Clínica Norte para confirmar su cita el martes 12 de enero a las 10:30. ¿Nos confirma que viene? Responda SÍ para confirmar o CAMBIAR si necesita otro día.
+
+De vos, con «turno»
+
+Hola, Ana. Te escribimos de Clínica Norte para confirmar tu turno el martes 12 de enero a las 10:30. ¿Nos confirmás que venís? Respondé SÍ para confirmar o CAMBIAR si necesitás otro día.
+
+## Qué debe llevar el mensaje
+
+  - Quién escribe: el nombre de la clínica, en la primera línea.
+
+  - Día de la semana, fecha y hora. «El martes 12» evita más errores que «el 12».
+
+  - Una sola pregunta y cómo responderla.
+
+  - Una salida fácil para cambiar. Quien puede cambiar la cita avisa; quien no, falta.
+
+Lo que no debe llevar: el tratamiento, el motivo de consulta ni resultados. Son datos de salud y cualquiera puede ver la pantalla del móvil.
+
+## Cuándo enviarlo
+
+  Mensaje | Momento | 
+
+  
+    Cita reservada | Al darla | 
+
+    Pedir confirmación | Uno o dos días antes, con tiempo para dar ese horario a otra persona si cancela | 
+
+    El paciente no vino | El mismo día, sin reproches | 
+
+  
+
+Una revisión de estudios publicada en 2011 encontró que los recordatorios por teléfono o SMS reducían las ausencias en un 34 % respecto a la tasa sin recordatorio.
+
+## Si el paciente no contesta
+
+  - Espera unas horas: mucha gente lee y contesta por la tarde.
+
+  - Envía un segundo mensaje, más corto.
+
+  - Llama si es una cita larga o difícil de cubrir.
+
+  - No canceles sin avisar, salvo que tus normas lo digan y el paciente las conozca.
+
+Si envías muchos mensajes cada día, mira las 15 plantillas para la API de WhatsApp (https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas), con la categoría que les da Meta.
+
+## Preguntas frecuentes
+
+**¿Qué puedo decir para confirmar una cita?**
+Di quién eres, el día y la hora, y pide una respuesta sencilla. Por ejemplo: «Hola, Ana. Te escribimos de Clínica Norte para confirmar tu cita el martes 12 a las 10:30. Responde SÍ para confirmar o CAMBIAR si necesitas otro día».
+
+**¿Cómo respondo yo, como paciente, para confirmar una cita?**
+Con una frase basta: «Confirmo mi cita del martes 12 a las 10:30, gracias». Si no puedes ir, avisa cuanto antes para que den ese horario a otra persona.
+
+**¿Necesito permiso del paciente para escribirle por WhatsApp?**
+Informa al paciente de que usarás WhatsApp para gestionar sus citas y ofrécele otra vía. Para mensajes promocionales necesitas un permiso aparte.
+
+**¿Puedo enviar las confirmaciones de forma automática?**
+Sí. Se puede hacer con la API de WhatsApp y una herramienta conectada a tu agenda. IAEVA, por ejemplo, envía el recordatorio, entiende la respuesta y cambia o cancela la cita en la agenda.
+
+## Fuentes
+
+- Hasvold PE, Wootton R. Use of telephone and SMS reminders to improve attendance at hospital appointments: a systematic review. J Telemed Telecare. 2011: https://doi.org/10.1258/jtt.2011.110707
+
+
+---
+
+# Crea el enlace y el QR de WhatsApp de tu clínica
+
+URL: https://iaeva.com/herramientas/enlace-whatsapp-clinica
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Crea un link de WhatsApp con mensaje escrito y su código QR para tu clínica. Descarga el QR o imprime un cartel para recepción, gratis y sin registro.
+
+## Cómo se crea un link de WhatsApp
+
+El enlace oficial es https://wa.me/ seguido del número completo: prefijo del país y teléfono, sin «+», espacios, guiones ni ceros delante. Para añadir un mensaje se escribe ?text= y el texto codificado. La herramienta lo hace por ti.
+
+  País | Prefijo | Ejemplo | 
+
+  
+    España | 34 | wa.me/34600000000 | 
+
+    México | 52 | wa.me/525500000000 | 
+
+    Colombia | 57 | wa.me/573000000000 | 
+
+    Argentina | 54 9 | wa.me/5491100000000 | 
+
+    Chile | 56 | wa.me/56900000000 | 
+
+    Perú | 51 | wa.me/51900000000 | 
+
+    República Dominicana | 1 | wa.me/18090000000 | 
+
+  
+
+## Dónde ponerlo para que te pidan cita
+
+  - Perfil de Google de la clínica: es donde te busca quien ya necesita cita.
+
+  - Biografía de Instagram y botón de contacto.
+
+  - Web: un botón visible en el móvil, en todas las páginas.
+
+  - Mostrador y puerta: el cartel con el QR, también para quien pasa con la clínica cerrada.
+
+  - Tarjeta de cita y presupuesto: para cambiar la cita sin llamar.
+
+## Qué mensaje dejar escrito
+
+Corto y con la intención: «Hola, quiero pedir una cita». Usa un texto distinto en cada sitio, por ejemplo «Hola, os he visto en Instagram y quiero pedir cita». Así sabrás de dónde viene cada paciente sin instalar nada.
+
+No pidas en el mensaje síntomas ni datos de salud.
+
+## El enlace trae mensajes: hay que contestarlos
+
+Muchos llegarán cuando la recepción está atendiendo la sala o la clínica está cerrada. Antes de poner el cartel, decide quién contesta y en cuánto tiempo, y activa al menos un mensaje de ausencia en WhatsApp Business. Si el volumen crece, compara la app de WhatsApp Business y la API (https://iaeva.com/blog/whatsapp-business-app-o-api-clinica).
+
+## Preguntas frecuentes
+
+**¿Caduca el código QR?**
+No. El QR contiene el enlace directo a tu número, sin intermediarios. Funciona mientras conserves ese número de WhatsApp.
+
+**¿El paciente tiene que guardar mi número?**
+No. Al abrir el enlace se inicia el chat directamente, aunque no te tenga en sus contactos.
+
+**¿Funciona con WhatsApp Business?**
+Sí. Funciona con WhatsApp, WhatsApp Business y los números conectados a la API.
+
+**¿Guardáis mi número?**
+No. El enlace y el QR se crean en tu navegador, y no se envía nada a nuestros servidores.
+
+## Fuentes
+
+- WhatsApp: cómo usar «clic para chatear»: https://faq.whatsapp.com/5913398998672934

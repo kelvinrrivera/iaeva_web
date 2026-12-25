@@ -119,6 +119,16 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/herramientas" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  Herramientas gratis para clínicas
+                </Link>
+              </li>
+              <li>
+                <Link to="/herramientas/odontograma" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  Odontograma online
+                </Link>
+              </li>
+              <li>
                 <Link to="/blog/whatsapp-para-clinicas" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
                   Guía de WhatsApp para clínicas
                 </Link>
