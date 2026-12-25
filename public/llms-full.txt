@@ -6,6 +6,1071 @@
 
 ---
 
+# IA para médicos: qué herramientas usar en consulta en 2026
+
+URL: https://iaeva.com/blog/ia-para-medicos
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-25 · Actualizado: 2026-12-25
+
+## En resumen
+
+- La IA ya ayuda a un médico en tres tareas: escribir la nota de la consulta, buscar evidencia con citas y atender las citas y los mensajes.
+- Para empezar gratis, Heidi tiene un plan sin coste para notas y Noa Evidence, de Doctoralia, responde preguntas clínicas con fuentes.
+- Dos herramientas muy conocidas no están disponibles en todas partes: OpenEvidence cerró el acceso en la Unión Europea y Reino Unido en abril de 2026, y ChatGPT para profesionales sanitarios empezó solo en Estados Unidos.
+- El ahorro de tiempo es real pero modesto: en un ensayo con 238 médicos, una herramienta redujo un 9,5 % el tiempo de escritura y la otra no mostró diferencia clara.
+
+Nota de transparencia: este artículo lo publica IAEVA, que vende uno de los programas de la lista, el de citas por WhatsApp. No hemos probado los demás. Comparamos lo que publica cada fabricante, consultado el 25 de diciembre de 2026.
+
+## Herramientas de IA para médicos, por tarea
+
+  Herramienta | Para qué | Precio | Disponibilidad | 
+
+  
+    Heidi | Notas y evidencia | Gratis; de pago, desde 50 € por usuario al mes | España y otros países, en más de 30 idiomas | 
+
+    Noa Notes | Notas | 30 € + IVA al mes en España | España y México, entre otros | 
+
+    Noa Evidence | Evidencia con fuentes | Gratis | España, entre otros | 
+
+    OpenEvidence | Evidencia con fuentes | Gratis para médicos verificados | Cerrada en la Unión Europea y Reino Unido | 
+
+    ChatGPT para profesionales sanitarios | Consulta, redacción e investigación | Gratis para profesionales verificados | Lanzada en Estados Unidos | 
+
+    IAEVA | Citas y recordatorios por WhatsApp | 39, 79 o 149 USD al mes, más los mensajes de Meta | España y Latinoamérica | 
+
+  
+
+## IA para escribir la nota clínica
+
+Estas herramientas escuchan la consulta, la transcriben y proponen una nota ordenada. Tú la corriges y la pasas a la historia. Es el uso más extendido porque el error se puede detectar antes de guardar.
+
+### Heidi
+
+El plan gratuito incluye transcripción ilimitada. Los de pago cuestan 50 € (Transcriptor Plus) o 60 € (Pro) por usuario al mes con pago anual, sin impuestos. Pagando mes a mes suben a 70 y 80 €. Tiene plantillas por especialidad y 14 días de prueba.
+
+### Noa Notes
+
+Es de Doctoralia y anuncia más de 50 especialidades. Tiene sentido si ya pagas Doctoralia, aunque se cobra aparte del plan. Tienes los detalles en cuánto cuesta Doctoralia (https://iaeva.com/blog/cuanto-cuesta-doctoralia).
+
+### ¿Cuánto tiempo ahorra?
+
+Menos de lo que prometen muchos anuncios. En un ensayo aleatorizado de la Universidad de California en Los Ángeles, 238 médicos usaron una de dos herramientas o siguieron como siempre:
+
+  - Con Nabla, el tiempo de escritura bajó un 9,5 % frente al grupo de control.
+
+  - Con DAX Copilot, el cambio fue del 1,7 % y no se distinguió del azar.
+
+  - Los médicos con IA declararon menos carga y cansancio, un resultado que los autores piden confirmar.
+
+  - Encontraron errores clínicamente relevantes «de vez en cuando».
+
+Los autores concluyen que hay que revisar siempre la nota. Ninguna de esas dos herramientas es Heidi ni Noa, así que el resultado no se puede trasladar sin más.
+
+## IA para consultar evidencia
+
+Responden una pregunta clínica y enlazan los estudios. La ventaja sobre un chat general es que puedes abrir la fuente y comprobarla.
+
+  - Noa Evidence: Doctoralia la ofrece gratis e indica que usa investigación revisada por pares.
+
+  - Heidi Evidence: entra en el plan gratuito de Heidi, con citas.
+
+  - OpenEvidence: es muy popular en Estados Unidos. A finales de abril de 2026 cerró el acceso en la Unión Europea y Reino Unido, y alegó incertidumbre sobre la regulación. Si ejerces en Latinoamérica, comprueba si admite tu país y tu título.
+
+  - ChatGPT para profesionales sanitarios: es gratuita para médicos verificados de Estados Unidos. No es lo mismo que la versión normal de ChatGPT.
+
+Haz una prueba sencilla: plantea tres preguntas de tu especialidad cuya respuesta conozcas bien y abre todas las citas. Así ves pronto cuándo se equivoca.
+
+## IA para citas y mensajes
+
+Aquí la IA no toca la parte clínica. Contesta al paciente que quiere cita, la cambia o la recuerda. Es útil si trabajas sin recepción o si los mensajes se acumulan durante la consulta.
+
+IAEVA, nuestro programa, hace esto por WhatsApp: da y cambia citas, envía recordatorios, ofrece las cancelaciones a la lista de espera y pasa a una persona las dudas clínicas y las urgencias. No diagnostica ni da consejos médicos. Puedes ver cómo encaja con el equipo en recepcionista virtual médica (https://iaeva.com/recepcionista-virtual-medica).
+
+## ¿Puede un médico usar ChatGPT normal?
+
+Sí, para tareas sin datos de pacientes: redactar una hoja informativa, traducir, preparar una charla o resumir un artículo que ya tienes.
+
+No pegues historias clínicas, informes ni nada que identifique a una persona en una cuenta personal. Son datos de salud, y para tratarlos con un proveedor necesitas un contrato y saber dónde se guardan. Quitar el nombre no siempre basta: una enfermedad rara, una edad y una ciudad pueden identificar a alguien.
+
+## Riesgos y cómo reducirlos
+
+  Riesgo | Qué hacer | 
+
+  
+    Inventa un dato o una cita | Abre la fuente antes de usarla | 
+
+    Omite algo que dijo el paciente | Revisa la nota el mismo día, con la consulta fresca | 
+
+    Confianza excesiva | Decide tú primero y consulta después | 
+
+    Datos de salud fuera de control | Contrato de tratamiento de datos y proveedor que no entrene con ellos | 
+
+    El paciente no sabe que se graba | Informa, pide permiso y anótalo | 
+
+  
+
+La Organización Mundial de la Salud lo resume en un principio: las decisiones médicas deben seguir en manos de personas. En la Unión Europea se suman las obligaciones del reglamento de IA, que explicamos en cómo cumplir el AI Act en una clínica (https://iaeva.com/blog/cumplir-ai-act-2026-clinicas).
+
+## Cómo empezar en una semana
+
+  - Elige una sola tarea. La que más tiempo te quita después de la última consulta.
+
+  - Mide cinco días sin IA. Apunta los minutos que dedicas a esa tarea.
+
+  - Prueba con pocas consultas y con permiso de cada paciente.
+
+  - Cuenta también el tiempo de corregir. Si revisar cuesta lo mismo que escribir, no compensa.
+
+  - Decide con tus números y no pagues un año por adelantado hasta tenerlos.
+
+Si tu especialidad es otra, tenemos guías de IA para clínicas dentales (https://iaeva.com/blog/5-herramientas-ia-clinica-dental-2026) y de IA para psicólogos (https://iaeva.com/blog/ia-para-psicologos).
+
+## Preguntas frecuentes
+
+**¿Cuál es la mejor IA para médicos?**
+Depende de la tarea. Para notas, puedes empezar con el plan gratuito de Heidi. Para evidencia con fuentes, Noa Evidence es gratis y está disponible en España. Para citas y mensajes necesitas un asistente de recepción. Ninguna es la mejor en todo.
+
+**¿Hay IA gratis para médicos?**
+Sí. Heidi tiene un plan gratuito con transcripción ilimitada y Noa Evidence no cuesta nada. OpenEvidence y ChatGPT para profesionales sanitarios también son gratuitas, pero no están disponibles en todos los países.
+
+**¿Se puede usar OpenEvidence en España?**
+No de forma normal. OpenEvidence cerró el acceso en la Unión Europea y Reino Unido a finales de abril de 2026. Como alternativa hay herramientas con citas, como Noa Evidence o Heidi Evidence.
+
+**¿La IA puede diagnosticar a un paciente?**
+Puede sugerir opciones, pero la decisión y la responsabilidad son del médico. Además, un programa pensado para diagnosticar suele considerarse producto sanitario y necesita autorización.
+
+## Fuentes
+
+- Heidi: tarifas: https://www.heidihealth.com/es-es/tarifas
+- Noa Notes, de Doctoralia: https://noa.ai/es-es/noa-notes
+- Noa: Noa Evidence y otras funciones: https://noa.ai/es-es/
+- Doctoralia España: precios: https://pro.doctoralia.es/precios
+- OpenAI: ChatGPT para profesionales sanitarios: https://openai.com/es-ES/index/making-chatgpt-better-for-clinicians/
+- Telehealth and Telecare Aware: OpenEvidence cierra el acceso en Reino Unido y la UE: https://telecareaware.com/tag/clinical-intelligence/
+- Lukac PJ, et al. Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI. 2025 (consultado en PubMed): https://doi.org/10.1056/aioa2501000
+- OMS: principios sobre inteligencia artificial en salud: https://www.who.int/es/news/item/28-06-2021-who-issues-first-global-report-on-ai-in-health-and-six-guiding-principles-for-its-design-and-use
+
+
+---
+
+# IA para psicólogos: herramientas, precios y límites éticos en 2026
+
+URL: https://iaeva.com/blog/ia-para-psicologos
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-25 · Actualizado: 2026-12-25
+
+## En resumen
+
+- A un psicólogo la IA le sirve sobre todo para lo que rodea a la sesión: escribir la nota, resumir la historia, facturar y gestionar citas.
+- Para probar gratis, Heidi tiene un plan sin coste con plantillas de salud mental. Upheal también tiene uno, más limitado.
+- Si quieres agenda, facturas y transcripción en un solo programa en español, Eholo la incluye en su plan Premium: 71,90 o 79,90 € + IVA al mes.
+- Grabar o transcribir una sesión exige informar al paciente y pedirle permiso. Tiene que poder decir que no sin que cambie su terapia.
+
+Nota de transparencia: este artículo lo publica IAEVA, que vende un asistente de citas por WhatsApp. No hemos probado las demás herramientas. Comparamos lo que publica cada una en su web, consultada el 25 de diciembre de 2026.
+
+## Comparativa de IA para psicólogos
+
+  Herramienta | Qué hace | Precio | 
+
+  
+    Eholo | Programa de gestión para psicólogos; transcripción y resumen en Premium | Premium: 79,90 € + IVA al mes, o 71,90 € con pago anual | 
+
+    Heidi | Notas de sesión y cartas, con plantillas de salud mental | Gratis; de pago, desde 50 € por usuario al mes | 
+
+    Upheal | Notas de sesión, videollamada y planes de tratamiento | Gratis limitado; 39 USD al mes sin límite de sesiones | 
+
+    Mentalyc | Notas de sesión | De 19,99 a 119,99 USD al mes | 
+
+    IAEVA | Citas y recordatorios por WhatsApp | 39, 79 o 149 USD al mes, más los mensajes de Meta | 
+
+  
+
+## IA para las notas de sesión
+
+Transcriben la sesión, o un resumen que dictas al acabar, y proponen una nota. Tú la corriges y la firmas.
+
+### Eholo
+
+Es un programa español hecho para psicólogos, con agenda, facturación, videollamadas y cuestionarios. La transcripción de sesiones, el resumen de la historia y su asistente, MIA, solo aparecen en el plan Premium. Los planes de 32,90 y 54,90 € al mes no los muestran.
+
+Fíjate también en el límite de pacientes activos por profesional: 20 en Estándar, 60 en Avanzado y sin límite en Premium. Cada profesional adicional cuesta 20 € al mes.
+
+### Heidi
+
+No es solo para psicología, pero tiene plantillas de entrevista inicial, evaluación psiquiátrica y formulación de caso. El plan gratuito permite transcribir sin límite. Es la forma más barata de comprobar si este tipo de nota te sirve.
+
+### Upheal
+
+Está pensado para terapeutas y admite pareja y familia en el plan de 39 USD. El gratuito solo cubre terapia individual y crea notas a partir de texto, dictado o un archivo, no de la sesión en directo.
+
+### Mentalyc
+
+Cobra según el número de notas: 40 al mes por 19,99 USD, 100 por 39,99, 160 por 69,99 y 330 por 119,99. Con pago anual baja, por ejemplo a 14,99 USD el plan más pequeño. Ofrece 14 días de prueba sin tarjeta.
+
+Las webs de Upheal y Mentalyc están en inglés y hablan de normas de Estados Unidos. Antes de pagar, comprueba en la prueba que transcriben bien tu español y pregunta dónde guardan los datos.
+
+## Usar IA sin grabar la sesión
+
+Grabar no es obligatorio. Hay usos que evitan el problema más delicado:
+
+  - Dictar tú la nota al terminar. El paciente no queda grabado y la nota sale ordenada.
+
+  - Preparar material: hojas de psicoeducación, registros o ejercicios que luego adaptas.
+
+  - Resumir artículos que ya tienes, sin datos de pacientes.
+
+  - Tareas de consulta: facturas, recordatorios y citas.
+
+El dictado también contiene datos de salud. Necesitas un proveedor con contrato, no una cuenta personal de un chat general.
+
+## Límites éticos: lo que recomienda la APA
+
+La Asociación Estadounidense de Psicología publicó en junio de 2025 una guía sobre IA en la práctica profesional. El resumen en español de Infocop, la revista del Consejo General de la Psicología de España, destaca estos puntos:
+
+  - Informa al paciente de qué IA usas y para qué. Puede negarse o cambiar de opinión.
+
+  - Revisa lo que produce, porque puede equivocarse o inventar contenido.
+
+  - Vigila los sesgos de género, cultura, clase social o idioma.
+
+  - Comprueba qué hace el proveedor con los datos y si entrena sus modelos con ellos.
+
+  - Anota cuándo has usado IA en la documentación.
+
+  - Decide tú. La IA apoya, pero la responsabilidad es del profesional.
+
+## Cómo pedir permiso al paciente
+
+Hazlo antes de la primera sesión en la que uses la herramienta, de palabra y por escrito. Puedes adaptar este texto:
+
+Uso un programa con inteligencia artificial que transcribe la sesión y me ayuda a redactar la nota. La reviso siempre yo. El audio lo trata [proveedor] y se borra a los [plazo]. Puedes decir que no, o cambiar de opinión cuando quieras, y tu terapia seguirá igual.
+
+Rellena el proveedor y el plazo con datos reales de su contrato. El ejemplo es orientativo: revísalo con tu colegio profesional o con tu asesor. Para el documento general de la terapia tienes nuestra plantilla de consentimiento informado de psicología (https://iaeva.com/herramientas/consentimiento-informado-psicologia).
+
+## ¿Puede la IA hacer terapia?
+
+Las herramientas de este artículo no tratan a pacientes. Ayudan al profesional con el papeleo. Un chat general tampoco sustituye a un psicólogo ni sabe responder bien ante una crisis.
+
+Si un paciente te cuenta que habla con un chat entre sesiones, pregúntale para qué lo usa. Es información útil para la terapia.
+
+## IA para citas y mensajes
+
+En una consulta pequeña los mensajes llegan mientras estás en sesión. Un asistente de citas contesta, propone horarios y envía recordatorios sin que mires el móvil.
+
+IAEVA, nuestro programa, lo hace por WhatsApp y pasa a una persona cualquier tema clínico o urgente. No transcribe sesiones ni lleva historias clínicas. Cuida el texto de los recordatorios: nombra la consulta y la hora, nunca el motivo. Tienes ejemplos en las plantillas de recordatorio de citas (https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas).
+
+## Cuál elegir
+
+  Tu situación | Empieza por | 
+
+  
+    Quieres probar sin pagar | Heidi, dictando tú la nota | 
+
+    Buscas un programa completo en español | Eholo, y decide si necesitas Premium | 
+
+    Haces terapia de pareja o familiar | Upheal, tras comprobar el español | 
+
+    Tienes pocas sesiones al mes | Mentalyc pequeño o un plan gratuito | 
+
+    Se te acumulan los mensajes | Un asistente de citas | 
+
+  
+
+Si solo necesitas ordenar tus notas, quizá te baste con una plantilla de historia clínica psicológica (https://iaeva.com/herramientas/historia-clinica-psicologica) gratis.
+
+## Preguntas frecuentes
+
+**¿Cuál es la mejor IA para psicólogos?**
+Para probar notas sin pagar, Heidi. Para tener agenda, facturas y transcripción en un programa en español, Eholo Premium. Upheal y Mentalyc están pensadas para terapeutas, pero sus webs están en inglés: comprueba antes cómo transcriben el español.
+
+**¿Hay IA gratis para psicólogos?**
+Sí. Heidi tiene un plan gratuito con transcripción ilimitada y Upheal tiene otro que crea notas a partir de texto, dictado o archivos.
+
+**¿Es legal grabar una sesión para transcribirla con IA?**
+Son datos de salud, así que hay que informar al paciente, pedirle permiso y tener un contrato con el proveedor. Las reglas exactas cambian según el país: consulta a tu colegio profesional.
+
+**¿Puedo usar ChatGPT con datos de mis pacientes?**
+No en una cuenta personal. Úsalo para tareas sin datos de pacientes, como preparar material de psicoeducación o resumir un artículo.
+
+## Fuentes
+
+- Eholo: precios: https://www.eholo.health/precios
+- Eholo: inteligencia artificial para psicólogos: https://www.eholo.health/soluciones/inteligencia-artificial
+- Heidi para salud mental: https://www.heidihealth.com/es-es/soluciones/salud-mental
+- Heidi: tarifas: https://www.heidihealth.com/es-es/tarifas
+- Upheal: precios: https://www.upheal.io/pricing
+- Mentalyc: precios: https://www.mentalyc.com/pricing
+- Infocop: el uso ético de la IA en la psicología, directrices de la APA: https://www.infocop.es/uso-etico-de-la-ia-en-el-ejercicio-de-la-psicologia/
+
+
+---
+
+# Precios de Kommo en 2026: planes, coste real por equipo y límites
+
+URL: https://iaeva.com/blog/precios-kommo
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-25 · Actualizado: 2026-12-25
+
+## En resumen
+
+- Kommo tiene tres planes con precio público: Básico (20 USD), Avanzado (30 USD) y Pro (45 USD), por usuario y mes. El plan Empresarial se cotiza a medida.
+- No se puede pagar mes a mes. El mínimo son seis meses por adelantado, así que un equipo de tres personas paga de 360 a 810 USD de una vez.
+- Todos los usuarios de una cuenta tienen que estar en el mismo plan.
+- Los agentes de IA empiezan en Avanzado, y la reserva de citas, en Pro.
+
+Nota de transparencia: este artículo lo publica IAEVA, que vende un asistente de WhatsApp para clínicas y compite en parte con Kommo. Los datos salen de la página de precios de Kommo, consultada el 25 de diciembre de 2026.
+
+## Cuánto cuesta Kommo: planes y precios
+
+  Plan | Por usuario al mes | Por usuario cada 6 meses | Leads por usuario | 
+
+  
+    Básico | 20 USD | 120 USD | 2.500 | 
+
+    Avanzado | 30 USD | 180 USD | 5.000 | 
+
+    Pro | 45 USD | 270 USD | 10.000 | 
+
+    Empresarial | A medida | A medida | A medida | 
+
+  
+
+Kommo solo factura en dólares, aunque dice que algunos socios oficiales lo revenden en moneda local. Si pagas con una tarjeta en pesos o en euros, suma el cambio de tu banco.
+
+## Lo que paga de verdad tu equipo
+
+El precio anunciado es por usuario y por mes, pero el primer pago es de seis meses y de todo el equipo. Hemos hecho la cuenta:
+
+  Usuarios | Básico, 6 meses | Avanzado, 6 meses | Pro, 6 meses | 
+
+  
+    1 | 120 USD | 180 USD | 270 USD | 
+
+    2 | 240 USD | 360 USD | 540 USD | 
+
+    3 | 360 USD | 540 USD | 810 USD | 
+
+    5 | 600 USD | 900 USD | 1.350 USD | 
+
+    10 | 1.200 USD | 1.800 USD | 2.700 USD | 
+
+  
+
+También se puede contratar por 9 meses, 1 año o 2 años. Como todos los usuarios deben tener el mismo plan, no puedes poner a una persona en Pro y al resto en Básico.
+
+## Qué incluye cada plan
+
+   | Básico | Avanzado | Pro | 
+
+  
+    Bandeja única de mensajes y embudos | Sí | Sí | Sí | 
+
+    Números de WhatsApp | 1 | 3 | Ilimitados | 
+
+    Bots sin código y difusiones | No | Sí | Sí | 
+
+    Agentes de IA | No | Hasta 3 | Hasta 50 | 
+
+    Créditos de IA por usuario al mes | 750 | 1.250 | 2.250 | 
+
+    Página de reservas y citas con IA | No | No | Sí | 
+
+  
+
+En Básico, cada usuario adicional añade un canal. En Avanzado también, cuando superas los incluidos.
+
+La IA de Básico ayuda a tu equipo: sugiere respuestas, resume y corrige textos. Para que la IA conteste sola a los clientes necesitas Avanzado, y para que además dé citas, Pro.
+
+## Costes que no salen en el precio
+
+  - Los mensajes de WhatsApp. Meta cobra las plantillas que envías, según el país. Están explicadas en qué es y cuánto cuesta la API de WhatsApp (https://iaeva.com/blog/whatsapp-business-api).
+
+  - Más créditos de IA. Los que no gastas no pasan al mes siguiente. Si se acaban, puedes comprar un paquete, añadir usuarios o subir de plan.
+
+  - Integraciones de terceros que tengan su propia cuota.
+
+  - La puesta en marcha. Diseñar embudos y bots lleva horas de tu equipo, o el presupuesto de un socio de Kommo.
+
+## Prueba gratis y cancelación
+
+Kommo ofrece 14 días de prueba con todas las funciones y sin tarjeta. El único límite que indica es de 10 GB para archivos. No hay un plan gratuito permanente en su página de precios.
+
+Puedes cancelar cuando quieras, pero la cancelación se aplica al final del periodo pagado. Aprovecha los 14 días para probar con conversaciones reales, porque después pagas medio año.
+
+## Qué plan elegir
+
+  - Básico, si solo quieres reunir WhatsApp e Instagram en una bandeja y no perder contactos.
+
+  - Avanzado, si quieres respuestas automáticas o enviar difusiones.
+
+  - Pro, si das citas o llevas varios equipos o sucursales. Es el que Kommo señala como más popular.
+
+## ¿Sirve Kommo para una clínica?
+
+Sirve para la parte comercial: responder a quien pregunta por un tratamiento, seguir presupuestos y saber de qué anuncio llegó cada persona. Suele encajar en estética, implantes u otros tratamientos que se deciden en varias conversaciones.
+
+No es un programa clínico. No tiene historia clínica ni odontograma, así que necesitarás otro para eso. Tampoco conviene guardar en él datos de salud sin revisar antes el contrato de tratamiento de datos.
+
+  Si buscas | Mira | 
+
+  
+    Un embudo de ventas por chat | Kommo | 
+
+    Comparar varios CRM | CRM para clínicas (https://iaeva.com/blog/crm-para-clinicas) | 
+
+    Agenda, ficha y cobros | AgendaPro y otras opciones (https://iaeva.com/blog/precios-agendapro-doctoralia-dentalink-kommo) | 
+
+    Que alguien conteste WhatsApp y dé citas | Un asistente como IAEVA | 
+
+  
+
+IAEVA, nuestro programa, está hecho solo para clínicas: da y cambia citas por WhatsApp, envía recordatorios y avisa a una persona cuando hace falta. Cuesta 39, 79 o 149 USD al mes por clínica, no por usuario, más los mensajes de Meta, y se paga mes a mes si quieres. A cambio, no tiene embudos de venta ni atiende Instagram.
+
+## Preguntas frecuentes
+
+**¿Cuánto cuesta Kommo al mes?**
+Básico cuesta 20 USD, Avanzado 30 USD y Pro 45 USD por usuario al mes. El mínimo es de seis meses por adelantado: 120, 180 o 270 USD por usuario.
+
+**¿Kommo tiene plan gratis?**
+No aparece un plan gratuito en su página de precios. Hay una prueba de 14 días con todas las funciones y sin tarjeta.
+
+**¿Se puede pagar Kommo mes a mes?**
+No. La página de Kommo indica que el pago mensual no está disponible y que el periodo mínimo es de seis meses.
+
+**¿Los mensajes de WhatsApp están incluidos en el precio de Kommo?**
+La cuota paga el programa. Las plantillas de WhatsApp las cobra Meta aparte, según el país del destinatario y el tipo de mensaje.
+
+**¿Qué plan de Kommo permite reservar citas?**
+El plan Pro, de 45 USD por usuario al mes. Incluye la página de reservas y la programación de citas con IA.
+
+## Fuentes
+
+- Kommo: precios y comparación de planes: https://www.kommo.com/es/precios/comparar-planes/
+- Kommo para el sector salud: https://www.kommo.com/es/industrias/salud/
+
+
+---
+
+# Cuánto cuesta Doctoralia para médicos: precios en España y México (2026)
+
+URL: https://iaeva.com/blog/cuanto-cuesta-doctoralia
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-25 · Actualizado: 2026-12-25
+
+## En resumen
+
+- En España, Doctoralia cuesta 89, 109 o 129 € + IVA al mes por especialista, con facturación anual.
+- En México cuesta 1.740, 2.340 o 2.970 MXN + IVA al mes, también con facturación anual y con una permanencia mínima de 12 meses.
+- Los recordatorios por WhatsApp empiezan en el plan Plus. En Starter, los recordatorios son por email y por la app.
+- Hay una versión gratuita. Las clínicas con varios especialistas tienen que pedir presupuesto.
+
+Nota de transparencia: este artículo lo publica IAEVA, que vende un asistente de WhatsApp para clínicas. Los precios salen de la web oficial de Doctoralia, consultada el 25 de diciembre de 2026. Pueden cambiar: confírmalos en los enlaces del final.
+
+## Precios de Doctoralia en España
+
+Son los planes para un especialista. La cuota se anuncia al mes, pero se factura por años.
+
+  Plan | Al mes, sin IVA | Al año, sin IVA | Al año, con IVA (21 %) | 
+
+  
+    Starter | 89 € | 1.068 € | 1.292,28 € | 
+
+    Plus | 109 € | 1.308 € | 1.582,68 € | 
+
+    VIP | 129 € | 1.548 € | 1.873,08 € | 
+
+  
+
+Los totales anuales los hemos calculado nosotros, multiplicando la cuota por 12.
+
+## Precios de Doctoralia en México
+
+  Plan | Al mes, sin IVA | Al año, sin IVA | Al año, con IVA (16 %) | 
+
+  
+    Starter | 1.740 MXN | 20.880 MXN | 24.220,80 MXN | 
+
+    Plus | 2.340 MXN | 28.080 MXN | 32.572,80 MXN | 
+
+    VIP | 2.970 MXN | 35.640 MXN | 41.342,40 MXN | 
+
+  
+
+En México también existe Doctoralia Practice, un programa de gestión que se anuncia a 720 MXN + IVA al mes como promoción de lanzamiento. Pregunta cuánto dura esa promoción y qué precio queda después.
+
+No hemos podido consultar los precios de Colombia, Chile, Perú ni Argentina. Si trabajas en uno de esos países, pide la tarifa a Doctoralia y no uses la de México como referencia.
+
+## Qué incluye cada plan
+
+  Plan | España | México | 
+
+  
+    Starter | Perfil de pago, reserva online, recordatorios por email y app, pagos online | Reserva online, recordatorios por email y app, un consultorio presencial y uno en línea | 
+
+    Plus | Lo anterior, más expediente digital, recetas digitales y recordatorios por SMS y WhatsApp | Lo anterior, más episodios clínicos, pagos online, recordatorios por SMS y WhatsApp y dos consultorios presenciales | 
+
+    VIP | Lo anterior, más perfil mejorado, lista de espera, página web, estadísticas avanzadas y comisiones de pago más bajas | Lo anterior, más perfil mejorado, lista de espera, recetas digitales, comisiones más bajas y cinco consultorios presenciales | 
+
+  
+
+Fíjate en que no es igual en los dos países. Los pagos online, por ejemplo, entran en Starter en España y en Plus en México.
+
+Todos los planes permiten enviar campañas a tus pacientes: 300, 1.000 o 5.000 mensajes al mes, según el plan.
+
+## Lo que se paga aparte
+
+  - Noa Notes, que escribe las notas de la consulta con IA: 30 € + IVA al mes en España. En México, la página para clínicas indica 950 MXN + IVA al mes y la de especialistas dice «precio personalizado».
+
+  - First Class y Media 360, para ganar visibilidad: precio a medida.
+
+  - Comisión por pagos online: la página dice que baja en el plan VIP. Pide el porcentaje exacto de tu plan.
+
+## Precio de Doctoralia para clínicas
+
+Las tarifas anteriores son para especialistas. En México, la página para centros médicos habla de una «tarifa personalizada» y pide solicitar cotización. Si tienes varios profesionales, pregunta si pagas por cada uno, por centro o por resultados.
+
+## Permanencia y cambios de plan
+
+En México, las preguntas frecuentes de Doctoralia indican tres reglas:
+
+  - El periodo mínimo es de 12 meses.
+
+  - Puedes subir de plan en cualquier momento.
+
+  - Para bajar de plan tienes que pedirlo como tarde 30 días antes de la renovación.
+
+En la página de España no hemos visto un periodo mínimo, aunque la facturación es anual. Pide la condición por escrito antes de firmar y apunta la fecha de renovación.
+
+## ¿Merece la pena pagar Doctoralia?
+
+Doctoralia es, sobre todo, un directorio donde los pacientes buscan médico. Merece la pena si te trae pacientes que no habrían llegado por otro lado. Se calcula así:
+
+Visitas nuevas que necesitas al año = coste anual ÷ lo que te queda por visita.
+
+Un ejemplo: si pagas el plan Starter en España (1.068 € al año) y te quedan 40 € por visita, necesitas 27 visitas nuevas al año, algo más de dos al mes. Los 40 € son un supuesto: pon tu cifra.
+
+Para saberlo de verdad, pregunta a cada paciente nuevo cómo te encontró y anótalo durante tres meses. Muchos llegan por recomendación y solo usan Doctoralia para reservar.
+
+## Qué plan elegir
+
+  Tu situación | Por dónde empezar | 
+
+  
+    Quieres comprobar si te buscan ahí | Versión gratuita | 
+
+    Quieres que te reserven online | Starter | 
+
+    Necesitas recordatorios por WhatsApp o expediente digital | Plus | 
+
+    Hay mucha competencia en tu ciudad y especialidad | VIP, después de medir Plus | 
+
+    Ya tienes pacientes y lo que falta es contestarles | Un asistente de WhatsApp, no un directorio | 
+
+  
+
+## Alternativas según lo que necesites
+
+  - Agenda y ficha de pacientes: compara con los precios de AgendaPro (https://iaeva.com/blog/precios-agendapro-doctoralia-dentalink-kommo), que tiene un plan individual desde 299 MXN + IVA al mes.
+
+  - Clínica dental: mira qué incluye Dentalink y cuánto cuesta (https://iaeva.com/blog/cuanto-cuesta-dentalink).
+
+  - Contestar WhatsApp y dar citas: es lo que hace IAEVA, nuestro programa. Atiende el WhatsApp de la clínica, da y cambia citas, envía recordatorios y pasa a una persona lo que lo necesita. Cuesta 39, 79 o 149 USD al mes (en España, los mismos importes en euros), más los mensajes de Meta. No es un directorio: no te trae pacientes nuevos por sí solo.
+
+Se pueden combinar. Un directorio sirve para que te encuentren, y el WhatsApp, para que quien te escribe acabe con una cita.
+
+## Preguntas frecuentes
+
+**¿Cuánto cuesta Doctoralia al mes para un médico?**
+En España, 89, 109 o 129 € + IVA al mes. En México, 1.740, 2.340 o 2.970 MXN + IVA al mes. En los dos países la facturación es anual. Son precios consultados el 25 de diciembre de 2026.
+
+**¿Doctoralia es gratis para los médicos?**
+Su web de México ofrece una versión gratuita, sin detallar qué incluye. La reserva online y los recordatorios aparecen en los planes de pago.
+
+**¿Doctoralia envía recordatorios por WhatsApp?**
+Sí, a partir del plan Plus. El plan Starter envía los recordatorios por email y por la app.
+
+**¿Doctoralia tiene permanencia?**
+En México, su web indica un mínimo de 12 meses. En la página de España no hemos visto un mínimo, pero la facturación es anual, así que conviene pedir la condición por escrito.
+
+## Fuentes
+
+- Doctoralia España: precios: https://pro.doctoralia.es/precios
+- Doctoralia México: precios para especialistas: https://pro.doctoralia.com.mx/precios/medicos-y-especialistas
+- Noa Notes, de Doctoralia: https://noa.ai/es-es/noa-notes
+
+
+---
+
+# Dentalink: precio, planes y qué se paga aparte (2026)
+
+URL: https://iaeva.com/blog/cuanto-cuesta-dentalink
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-25 · Actualizado: 2026-12-25
+
+## En resumen
+
+- Dentalink no publica el precio de sus tres planes (Esencial, Pro y Titanium). Hay que pedir una cotización.
+- El único precio público que hemos encontrado es el de su Contact Center IA para un solo profesional: 1.000 MXN al mes en México, IVA incluido, o 50 € en España, con hasta 80 conversaciones.
+- Se paga cada mes, cada semestre o cada año, y su web dice que no hay plazo mínimo.
+- El análisis de radiografías, el Contact Center, los reportes con IA, la firma de documentos y la API se pagan aparte en todos los planes.
+
+Nota de transparencia: este artículo lo publica IAEVA, que vende un asistente de WhatsApp para clínicas y compite con uno de los módulos de Dentalink. Los datos salen de las páginas de Dentalink para México y España, consultadas el 25 de diciembre de 2026.
+
+## Cuánto cuesta Dentalink
+
+No hay un precio público. La web muestra los planes Esencial, Pro y Titanium con un botón para pedir cotización, y explica que el precio varía según tus necesidades.
+
+En otras páginas verás cifras de Dentalink. No las repetimos porque no hemos podido comprobarlas en su web. Esto es lo que sí publica:
+
+  Concepto | Lo que dice Dentalink | 
+
+  
+    Planes Esencial, Pro y Titanium | Precio bajo cotización | 
+
+    Forma de pago | Mensual, semestral o anual | 
+
+    Plazo mínimo | No hay | 
+
+    Usuarios | Los que quieras | 
+
+    Contact Center IA para un profesional | 1.000 MXN al mes, IVA incluido, o 50 € en España; hasta 80 conversaciones | 
+
+  
+
+El precio del Contact Center se anuncia como promoción para consultas de un solo profesional.
+
+## Qué incluye cada plan
+
+  Función | Esencial | Pro | Titanium | 
+
+  
+    Agenda y reserva online | Sí | Sí | Sí | 
+
+    Historia clínica, odontograma y periodontograma | Sí | Sí | Sí | 
+
+    Cobros, cuotas y control de caja | Sí | Sí | Sí | 
+
+    Notas por voz, resumen clínico y simulador de sonrisa con IA | Sí | Sí | Sí | 
+
+    Convenios, laboratorios, inventario y gastos | No | Sí | Sí | 
+
+    Cálculo del pago a odontólogos | No | Sí | Sí | 
+
+    Reportes en gráficos y en Excel | No | Sí | Sí | 
+
+    Soporte por teléfono | No | Sí | Sí | 
+
+    Ortodoncia y estética facial | No | No | Sí | 
+
+    Campañas por email y encuestas | No | No | Sí | 
+
+    Tareas automáticas de citas y morosidad | No | No | Sí | 
+
+  
+
+Las funciones de IA incluidas tienen un cupo: 70, 170 o 300 usos («tokens»), según el plan. Pregunta cuántos gasta cada nota o cada simulación.
+
+## Lo que se paga aparte en todos los planes
+
+  - Contact Center IA: CRM y asistente que atiende WhatsApp. Las llamadas solo están disponibles en Chile, México y Colombia.
+
+  - Análisis de radiografías con IA.
+
+  - Reportes IA.
+
+  - Firma de documentos.
+
+  - Telemedicina.
+
+  - API, para conectar otros programas.
+
+También hay una duda que conviene aclarar. El Contralor IA aparece como incluido en la descripción de los planes, pero la tabla comparativa lo marca como adicional. Pide que te lo pongan en la cotización.
+
+## Qué plan necesita tu clínica
+
+  - Esencial: consultorio con uno o dos sillones, sin colaboradores a porcentaje.
+
+  - Pro: pagas a odontólogos por producción, controlas inventario o trabajas con aseguradoras.
+
+  - Titanium: haces ortodoncia o quieres campañas y seguimiento de pacientes dentro del programa.
+
+Es nuestra lectura de la tabla, no una recomendación de Dentalink.
+
+## Qué preguntar al pedir la cotización
+
+  - ¿Cuál es el precio final al mes, con impuestos, para mi número de profesionales y sedes?
+
+  - ¿Cuánto sube si añado un sillón, un profesional o una sede?
+
+  - ¿Cuánto cuestan los módulos que quiero, por separado?
+
+  - ¿Pasar mis datos desde el programa actual tiene coste? ¿Qué se traslada y qué no?
+
+  - ¿Cuánto descuenta el pago anual y qué ocurre si me voy antes?
+
+  - ¿Los mensajes de WhatsApp están incluidos o los paga la clínica?
+
+Pide la respuesta por escrito y compárala con otra opción para el mismo número de profesionales.
+
+## Qué pasa si dejas de pagar
+
+Este punto merece atención. Según las preguntas frecuentes de Dentalink, a los 15 días del vencimiento sin pagar se bloquea el acceso, y a los 30 días la cuenta se elimina definitivamente.
+
+Estás obligado a conservar las historias clínicas durante años, así que descarga una copia antes de darte de baja o cambiar de programa. Dentalink dice que puedes descargar tu información en cualquier momento.
+
+## Alternativas con precio público
+
+  - Clinic Cloud (España): 29, 49 o 79 € + IVA al mes. El odontograma aparece en el plan de 79 €.
+
+  - AgendaPro: desde 299 MXN + IVA al mes en México. Tienes la tabla completa en precios de AgendaPro por país (https://iaeva.com/blog/precios-agendapro-doctoralia-dentalink-kommo).
+
+  - IAEVA, nuestro programa: 39, 79 o 149 USD al mes (en España, los mismos importes en euros), más los mensajes de Meta. Solo atiende WhatsApp, da citas y envía recordatorios. No lleva la historia clínica, así que no sustituye a Dentalink.
+
+Si lo que te interesa es la inteligencia artificial, hemos comparado diez programas en IA para clínicas dentales (https://iaeva.com/blog/5-herramientas-ia-clinica-dental-2026). Y si solo necesitas un odontograma puntual, puedes rellenar uno gratis en el navegador (https://iaeva.com/herramientas/odontograma).
+
+## Preguntas frecuentes
+
+**¿Cuál es el precio de Dentalink?**
+Dentalink no publica el precio de los planes Esencial, Pro y Titanium: hay que pedir una cotización. Solo anuncia el de su Contact Center IA para un profesional, 1.000 MXN al mes en México o 50 € en España, con hasta 80 conversaciones.
+
+**¿Dentalink tiene permanencia?**
+Su web dice que no hay contratos ni plazos mínimos y que puedes darte de baja en cualquier momento. Se paga cada mes, cada semestre o cada año.
+
+**¿Dentalink incluye WhatsApp?**
+La atención por WhatsApp con IA es el módulo Contact Center IA y se paga aparte en todos los planes.
+
+**¿Dentalink es gratis?**
+No hemos encontrado un plan gratuito en su web. Se puede pedir una demostración con el equipo de ventas.
+
+## Fuentes
+
+- Dentalink México: planes: https://www.softwaredentalink.com/mx/planes
+- Dentalink España: planes: https://www.softwaredentalink.com/es/planes
+- Dentalink México: Contact Center IA: https://www.softwaredentalink.com/mx/inteligencia-artificial/contact-center
+- Dentalink España: Contact Center IA: https://www.softwaredentalink.com/es/inteligencia-artificial/contact-center
+- Clinic Cloud: tarifas: https://clinic-cloud.com/tarifas
+- AgendaPro México: planes: https://agendapro.com/mx/planes
+
+
+---
+
+# CRM para clínicas: cuál elegir en 2026, con precios y WhatsApp
+
+URL: https://iaeva.com/blog/crm-para-clinicas
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-25 · Actualizado: 2026-12-25
+
+## En resumen
+
+- Un CRM sigue a quien todavía no es paciente: quién preguntó, por qué tratamiento, qué presupuesto recibió y cuándo hay que volver a llamarle.
+- Compensa si vendes tratamientos que se piensan durante semanas, como implantes, ortodoncia o estética. Si solo das citas, suele bastar tu agenda y un buen WhatsApp.
+- Para un equipo de tres con WhatsApp, Clientify cuesta 69 € al mes con pago anual, y Kommo, de 60 a 135 USD.
+- HubSpot tiene un plan gratis, pero WhatsApp en su bandeja exige el plan Pro, de 90 € por licencia al mes.
+
+Nota de transparencia: este artículo lo publica IAEVA, que vende un asistente de WhatsApp para clínicas. IAEVA no es un CRM, aunque a veces resuelve el mismo problema. Los precios salen de la web de cada empresa, consultada el 25 de diciembre de 2026.
+
+## Qué es un CRM y en qué se diferencia del programa de la clínica
+
+   | CRM | Programa de gestión clínica | 
+
+  
+    De quién se ocupa | De quien pregunta y aún no ha venido | De quien ya es paciente | 
+
+    Qué guarda | Origen, interés, presupuesto y próximos pasos | Historia clínica, citas, cobros | 
+
+    Pregunta que responde | ¿A quién tengo que volver a escribir hoy? | ¿A quién atiendo hoy? | 
+
+  
+
+No se sustituyen. Una clínica puede necesitar los dos, y muchas solo necesitan el segundo.
+
+## ¿Tu clínica necesita un CRM?
+
+Probablemente sí si inviertes en anuncios, entregas presupuestos altos o alguien del equipo se dedica a vender tratamientos.
+
+Probablemente no si la mayoría de los mensajes son «quiero una cita» o «tengo que cambiar la hora». Ahí el problema no es seguir la venta, sino contestar a tiempo.
+
+Para comprobarlo, abre los últimos 50 chats de la clínica y cuenta dos cosas: cuántos presupuestos quedaron sin seguimiento y cuántas personas esperaron horas para una cita. El número mayor te dice qué arreglar primero.
+
+## Comparativa de CRM para clínicas
+
+  Programa | Precio | WhatsApp | Pensado para | 
+
+  
+    Clientify | 39 € al mes con pago anual, o 65 € mes a mes, más impuestos | Incluido, con bandeja para el equipo | Pymes de cualquier sector | 
+
+    Kommo | 20, 30 o 45 USD por usuario al mes, mínimo seis meses | Incluido en todos los planes | Vender por chat | 
+
+    HubSpot | Gratis; Pro, 90 € por licencia al mes | Desde Pro | Equipos de marketing y ventas | 
+
+    Clinic Cloud Max | 79 € + IVA al mes | Recordatorios y confirmaciones | Clínicas en España | 
+
+    Dentalink con Contact Center | Plan bajo cotización, más el módulo | En el módulo | Clínicas dentales | 
+
+  
+
+Los mensajes de plantilla que envías por WhatsApp los cobra Meta aparte en todos los casos.
+
+## Cuánto paga un equipo de tres personas
+
+  Programa | Al mes | Compromiso | 
+
+  
+    Clientify | 69 € (39 + dos asientos de 15), más impuestos | Un año | 
+
+    Kommo Básico | 60 USD | Seis meses | 
+
+    Kommo Avanzado | 90 USD | Seis meses | 
+
+    Kommo Pro | 135 USD | Seis meses | 
+
+    HubSpot Pro | 270 € | Precio con facturación anual | 
+
+  
+
+Son cálculos nuestros con las tarifas publicadas, sin mensajes de Meta ni complementos.
+
+## Clientify
+
+Empresa española con soporte en español. El precio incluye un asiento con ventas y comunicación, usuarios ilimitados sin ese acceso y cinco canales en la bandeja. Cada asiento extra cuesta 15 € al mes. Tiene automatizaciones, presupuestos y firma electrónica. El chatbot con IA se paga según lo que gastas.
+
+Encaja en clínicas que quieren email, WhatsApp y presupuestos en un solo sitio.
+
+## Kommo
+
+Es el más centrado en el chat. Las respuestas automáticas con IA empiezan en Avanzado y la reserva de citas, en Pro. Tienes el coste por equipo en precios de Kommo (https://iaeva.com/blog/precios-kommo).
+
+Encaja en clínicas de estética o dentales que reciben muchas preguntas de Instagram y WhatsApp.
+
+## HubSpot
+
+El plan gratuito admite dos usuarios y sirve para ordenar contactos y negocios. El plan Starter se anuncia a 7 € por licencia al mes con un descuento temporal del 65 %, así que pregunta el precio de la renovación.
+
+Hay dos límites importantes para una clínica. Conectar WhatsApp a la bandeja requiere Pro o Enterprise. Y la función para «proteger y almacenar los datos sensibles» aparece solo en Enterprise, de 175 € por licencia al mes.
+
+Encaja en grupos con un equipo de marketing propio.
+
+## Programas de clínica con CRM
+
+  - Clinic Cloud Max añade el seguimiento de clientes potenciales a la agenda y la historia clínica. Evitas pasar datos de un programa a otro.
+
+  - Dentalink tiene un CRM dentro de su Contact Center IA, que se paga aparte. Lo explicamos en cuánto cuesta Dentalink (https://iaeva.com/blog/cuanto-cuesta-dentalink).
+
+Si vas a cambiar de programa de todas formas, empieza por aquí. Si el tuyo funciona, es más sencillo añadir un CRM al lado.
+
+## Qué datos no debes meter en un CRM general
+
+Un CRM de ventas no está pensado para la historia clínica. Guarda lo mínimo: nombre, teléfono, origen, tratamiento por el que pregunta y estado del presupuesto.
+
+El interés por un tratamiento ya puede revelar algo sobre la salud. Firma el contrato de tratamiento de datos, limita quién lo ve y pide consentimiento antes de enviar promociones. Tienes más detalle en WhatsApp y protección de datos de pacientes (https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos).
+
+## Un embudo sencillo para empezar
+
+  - Ha preguntado. Responde el mismo día.
+
+  - Tiene cita de valoración. Envía un recordatorio.
+
+  - Tiene presupuesto. Escríbele a los dos o tres días para resolver dudas.
+
+  - Ha aceptado. Pasa a tu programa de gestión.
+
+  - No por ahora. Anota el motivo y, si te dio permiso, la fecha para volver a escribir.
+
+Cinco etapas bastan. Si nadie las actualiza, el CRM no sirve, por bueno que sea. Para los tratamientos dentales puedes preparar el presupuesto con nuestra herramienta gratuita (https://iaeva.com/herramientas/presupuesto-dental).
+
+## Cuándo te basta con un asistente de WhatsApp
+
+Si lo que pierdes son citas y no ventas largas, IAEVA contesta el WhatsApp de la clínica, da y cambia citas, envía recordatorios y pasa a una persona lo que lo necesita. Cuesta 39, 79 o 149 USD al mes por clínica (en España, los mismos importes en euros), más los mensajes de Meta, con 14 días de prueba.
+
+No tiene embudo de ventas, campañas de email ni seguimiento de anuncios. Si necesitas eso, elige un CRM. Para comparar asistentes, mira chatbots de WhatsApp para clínicas (https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas).
+
+## Preguntas frecuentes
+
+**¿Cuál es el mejor CRM para una clínica?**
+Clientify si quieres email, WhatsApp y presupuestos en español en un solo programa. Kommo si casi todo te llega por chat. HubSpot si tienes equipo de marketing. Si vas a cambiar también de programa de gestión, mira los que ya incluyen CRM, como Clinic Cloud Max.
+
+**¿Hay un CRM gratis para clínicas?**
+HubSpot tiene un plan gratuito para dos usuarios. Sirve para ordenar contactos, pero no incluye WhatsApp en la bandeja, que requiere el plan Pro.
+
+**¿Qué CRM se integra con WhatsApp?**
+Clientify y Kommo lo incluyen en sus planes. HubSpot lo permite desde Pro. En todos, Meta cobra aparte los mensajes de plantilla.
+
+**¿Un CRM sustituye al software de la clínica?**
+No. El CRM sigue a quien todavía no es paciente. La historia clínica, el odontograma o la facturación van en el programa de gestión.
+
+**¿Cuánto cuesta un CRM dental?**
+Un CRM general cuesta desde 20 USD por usuario al mes en Kommo o 39 € al mes en Clientify con pago anual. El CRM de Dentalink forma parte de su módulo Contact Center, que se paga aparte del plan.
+
+## Fuentes
+
+- Clientify: precios: https://clientify.com/precios
+- Kommo: precios y comparación de planes: https://www.kommo.com/es/precios/comparar-planes/
+- HubSpot: precios: https://www.hubspot.es/pricing/
+- HubSpot: conectar WhatsApp a la bandeja de conversaciones: https://knowledge.hubspot.com/es/inbox/connect-whatsapp-to-the-conversations-inbox
+- Clinic Cloud: tarifas: https://clinic-cloud.com/tarifas
+- Clinic Cloud: funciones: https://clinic-cloud.com/
+- Dentalink España: planes: https://www.softwaredentalink.com/es/planes
+
+
+---
+
+# Mensaje de bienvenida de WhatsApp Business: 14 ejemplos para clínicas
+
+URL: https://iaeva.com/blog/mensaje-de-bienvenida-whatsapp-business-clinica
+Autor: Kelvin Rivera, Fundador de IAEVA
+Publicado: 2026-12-25 · Actualizado: 2026-12-25
+
+## En resumen
+
+- Para activarlo, abre WhatsApp Business y ve a Herramientas > Mensaje de bienvenida. Es gratis y lo recibe quien escribe por primera vez.
+- Un buen mensaje dice qué clínica es, qué datos necesitas para dar la cita y cuándo vais a responder.
+- Añade siempre qué hacer en una urgencia. WhatsApp no es un canal de emergencias.
+- El mensaje de bienvenida saluda, pero no contesta ni da citas. Para eso hace falta una persona o un asistente.
+
+## Mensaje de bienvenida listo para copiar
+
+Si solo quieres uno, usa este y cambia lo que va entre corchetes:
+
+Hola 👋 Gracias por escribir a [Clínica]. Para darte cita, dinos tu nombre, qué necesitas y qué días te vienen mejor. Respondemos de lunes a viernes, de [9:00] a [19:00]. Si es una urgencia, llama al [teléfono de emergencias].
+
+Pide todo en un solo mensaje. Así, cuando la recepción abre el chat, ya puede proponer un horario.
+
+## Cómo poner el mensaje de bienvenida en WhatsApp Business
+
+  - Instala WhatsApp Business, que es gratis. La app normal no tiene esta función.
+
+  - Entra en Herramientas &gt; Mensaje de bienvenida.
+
+  - Activa la opción, escribe el texto y guarda.
+
+  - Pide a alguien que nunca haya escrito a la clínica que mande un «hola» y comprueba cómo llega.
+
+Aprovecha para completar el perfil con horario, dirección y web. Muchas personas preguntan justo eso.
+
+## Ejemplos para cualquier clínica
+
+1. Corto
+
+Hola, has escrito a [Clínica]. Dinos tu nombre y en qué podemos ayudarte, y te respondemos en cuanto terminemos con el paciente que tenemos delante.
+
+2. Con opciones
+
+Hola 👋 Gracias por escribir a [Clínica]. Responde con un número:
+1. Pedir cita
+2. Cambiar o cancelar una cita
+3. Precios y seguros
+4. Hablar con recepción
+
+El mensaje de bienvenida no entiende el número: lo leerá tu equipo. Sirve para saber de qué se trata antes de abrir el chat.
+
+3. Con enlace para reservar
+
+Hola, gracias por escribir a [Clínica]. Puedes reservar ahora mismo en [enlace]. Si prefieres que te ayudemos, dinos qué días te vienen bien.
+
+4. Para quien llega de un anuncio
+
+Hola 👋 Gracias por tu interés en [Clínica]. ¿Sobre qué tratamiento quieres información? Te contamos en qué consiste, el precio orientativo y los horarios de valoración.
+
+## Ejemplos por especialidad
+
+5. Clínica dental
+
+Hola, has escrito a [Clínica dental]. ¿Es tu primera visita o ya eres paciente? Si tienes dolor o un golpe reciente, dínoslo en el primer mensaje para darte cita antes.
+
+6. Psicología
+
+Hola, gracias por escribir a [Consulta]. Dinos tu nombre, si prefieres sesión presencial u online y qué horarios te vienen bien. No hace falta que nos cuentes el motivo por aquí. Si estás en una situación de crisis, llama al [teléfono de emergencias].
+
+7. Fisioterapia
+
+Hola, has escrito a [Centro]. Para darte cita, dinos tu nombre, si vienes por primera vez y qué días puedes. Si tienes un informe médico, tráelo a la primera sesión.
+
+8. Medicina estética
+
+Hola 👋 Gracias por escribir a [Clínica]. La primera visita es una valoración con [profesional]. ¿Qué te gustaría consultar y qué días te vienen mejor?
+
+9. Pediatría
+
+Hola, has escrito a [Consulta]. Dinos el nombre y la edad de tu peque y si es revisión o está malito. Si le cuesta respirar o no responde, no esperes a este chat: llama al [teléfono de emergencias].
+
+En Argentina cambia «cita» por «turno» y en Chile, por «hora».
+
+## Mensajes de ausencia, para fuera de horario
+
+Es otra función: Herramientas &gt; Mensaje de ausencia. Puedes enviarlo siempre, en un horario concreto o solo fuera del horario de la clínica.
+
+10. Noche
+
+Gracias por escribir a [Clínica]. Ahora estamos cerrados y abrimos mañana a las [9:00]. Déjanos tu nombre y qué días te vienen bien, y te respondemos a primera hora.
+
+11. Fin de semana
+
+Hola. [Clínica] abre el lunes a las [9:00]. Tu mensaje queda guardado y te contestaremos por orden de llegada. Para urgencias, llama al [teléfono].
+
+12. Vacaciones
+
+Hola. Estamos cerrados del [día] al [día]. Si necesitas atención antes, puedes acudir a [centro de referencia]. Si es para pedir cita, déjanos tu nombre y te escribimos el [día].
+
+13. Consulta llena
+
+Hola, gracias por escribir. Ahora mismo estamos atendiendo en consulta y te responderemos antes de las [hora]. Si quieres cita, dinos ya qué días puedes y adelantamos.
+
+## Si responde un asistente con IA
+
+14. Presentación del asistente
+
+Hola 👋 Soy el asistente virtual de [Clínica]. Puedo darte cita, cambiarla o resolver dudas sobre horarios y precios. Si prefieres hablar con una persona, dímelo y aviso al equipo.
+
+El paciente tiene que saber que habla con una IA. En la Unión Europea es una obligación, que explicamos en AI Act para clínicas (https://iaeva.com/blog/cumplir-ai-act-2026-clinicas).
+
+## Errores que conviene evitar
+
+  - Prometer «te respondemos enseguida» si no es verdad. Mejor una hora concreta.
+
+  - Pedir síntomas o informes en el primer mensaje. Recoge lo justo para dar la cita.
+
+  - Escribir demasiado. Si no cabe en la pantalla del móvil, sobra texto.
+
+  - Olvidar las urgencias. Alguien puede escribir en un mal momento.
+
+  - Usar el mismo texto todo el año. Revisa los horarios antes de cada festivo.
+
+## Cuándo se queda corto
+
+El mensaje de bienvenida es un texto fijo. No sabe qué horarios tienes libres ni entiende la respuesta. Si por la noche te escriben diez personas, por la mañana tendrás diez chats pendientes.
+
+Las respuestas rápidas ayudan a contestar antes: guardas un texto y lo envías escribiendo «/». Siguen necesitando a una persona.
+
+Si eso no basta, un asistente conectado a tu agenda responde y da la cita a cualquier hora. Es lo que hace IAEVA, nuestro programa, con 14 días de prueba (https://app.iaeva.com/signup). Antes de decidir, mira la diferencia entre la app y la API de WhatsApp Business (https://iaeva.com/blog/whatsapp-business-app-o-api-clinica).
+
+Cuando la cita esté dada, sigue con las plantillas para recordarla y confirmarla (https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas). Y para que te escriban más fácilmente, crea un enlace y un código QR de WhatsApp (https://iaeva.com/herramientas/enlace-whatsapp-clinica).
+
+## Preguntas frecuentes
+
+**¿Cómo se pone un mensaje de bienvenida en WhatsApp Business?**
+Abre WhatsApp Business, entra en Herramientas y después en Mensaje de bienvenida. Activa la opción, escribe el texto y guarda.
+
+**¿El mensaje de bienvenida de WhatsApp Business es gratis?**
+Sí. Forma parte de la app WhatsApp Business, que es gratuita.
+
+**¿Qué diferencia hay entre mensaje de bienvenida y mensaje de ausencia?**
+El de bienvenida saluda a quien escribe por primera vez. El de ausencia avisa de que no puedes contestar ahora y se puede programar para fuera del horario de la clínica.
+
+**¿Se puede poner un mensaje de bienvenida en WhatsApp normal?**
+No. Es una función de WhatsApp Business. Puedes pasar el número de la clínica a WhatsApp Business sin coste.
+
+**¿Qué debe decir el mensaje de bienvenida de una clínica?**
+El nombre de la clínica, los datos que necesitas para dar la cita, el horario de respuesta y qué hacer en caso de urgencia.
+
+## Fuentes
+
+- WhatsApp Business: configurar mensajes de bienvenida, de ausencia y respuestas rápidas: https://whatsappbusiness.com/es-la/resources/resource-library/automation-101-whatsapp-business-app/
+- WhatsApp Business: funciones de la app: https://whatsappbusiness.com/es-la/products/business-app-features/
+- Reglamento (UE) 2024/1689 de inteligencia artificial, artículo 50: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+
+
+---
+
 # Chatbot de WhatsApp para clínicas dentales: qué debe hacer y cómo implantarlo
 
 URL: https://iaeva.com/blog/chatbot-whatsapp-clinica-dental
@@ -438,7 +1503,7 @@ Sí, si el paciente pidió que le avisaran. Es una comunicación relacionada con
 
 URL: https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas
 Autor: Kelvin Rivera, Fundador de IAEVA
-Publicado: 2026-12-13 · Actualizado: 2026-12-13
+Publicado: 2026-12-13 · Actualizado: 2026-12-25
 
 ## En resumen
 
@@ -464,6 +1529,8 @@ Herramientas como Wati ofrecen acceso a la API, bandeja compartida, chatbots sin
 ### 3. CRM con WhatsApp
 
 CRM de ventas como Kommo tienen versiones para salud. Ventaja: seguimiento comercial de pacientes potenciales. Límite: están pensados para embudos de venta más que para la agenda diaria de una clínica.
+
+Los comparamos en CRM para clínicas (https://iaeva.com/blog/crm-para-clinicas).
 
 ### 4. Asistentes con IA especializados en citas
 
@@ -541,11 +1608,11 @@ Sí. Las herramientas que automatizan la app normal de WhatsApp en lugar de usar
 
 ---
 
-# 15 plantillas de WhatsApp para recordar y confirmar citas y turnos en tu clínica
+# Recordatorio de citas por WhatsApp: 15 plantillas para copiar en tu clínica
 
 URL: https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas
 Autor: Kelvin Rivera, Fundador de IAEVA
-Publicado: 2026-12-13 · Actualizado: 2026-12-13
+Publicado: 2026-12-13 · Actualizado: 2026-12-25
 
 ## En resumen
 
@@ -553,6 +1620,26 @@ Publicado: 2026-12-13 · Actualizado: 2026-12-13
 - Los recordatorios, confirmaciones y cambios son plantillas de «utilidad»; las campañas y la reactivación son «marketing» y necesitan consentimiento.
 - No incluyas datos de salud innecesarios: «tu cita en Clínica Sonrisa» es suficiente; «tu cita de endodoncia» no hace falta.
 - Las variables entre llaves dobles ({{1}}, {{2}}) son las que rellena el sistema para cada paciente.
+
+## Mensaje para confirmar una cita, listo para copiar
+
+Si solo necesitas uno, copia este y cambia lo que va entre corchetes:
+
+Hola, [nombre]. Te recordamos tu cita en [clínica] el [día] a las [hora]. ¿Nos confirmas que vienes? Responde SÍ para confirmar o CAMBIAR si necesitas otro horario.
+
+Si prefieres un tono más formal:
+
+Buenos días, [nombre]. Le recordamos su cita en [clínica] el [día] a las [hora]. Por favor, confirme su asistencia respondiendo a este mensaje. Gracias.
+
+## Cómo confirmar citas por WhatsApp gratis
+
+  - Crea el mensaje con nuestro generador de mensajes para confirmar citas (https://iaeva.com/herramientas/mensaje-confirmacion-cita), que no pide registro.
+
+  - Guárdalo como respuesta rápida en la app WhatsApp Business, que es gratuita.
+
+  - Cada tarde, abre los chats de los pacientes de mañana, escribe «/» y envíalo con sus datos.
+
+Con pocas citas al día funciona bien. Cuando enviarlos ocupa demasiado tiempo o alguien se olvida, toca automatizarlo con la API de WhatsApp, que cobra por mensaje.
 
 ## Reglas antes de copiar
 
@@ -563,8 +1650,6 @@ Publicado: 2026-12-13 · Actualizado: 2026-12-13
   - Categoría correcta. Si el texto promociona algo, Meta lo clasificará como marketing, que cuesta más y exige consentimiento. Mantén los recordatorios estrictamente informativos.
 
   - Identifícate. Si responde un asistente con IA, el primer mensaje de la conversación debe decirlo (AI Act, artículo 50).
-
-¿Solo necesitas un mensaje para copiar ahora? Usa el generador de mensajes para confirmar citas (https://iaeva.com/herramientas/mensaje-confirmacion-cita).
 
 En las plantillas, {{1}}, {{2}}… son variables que rellena el sistema para cada paciente.
 
@@ -593,7 +1678,7 @@ Hola, {{1}}. Te recordamos tu cita en {{2}} el {{3}} a las {{4}} con {{5}}. ¿No
 
 2. Recordatorio con dirección
 
-Hola, {{1}}. Mañana {{2}} a las {{3}} te esperamos en {{4}} ({{5}}). Si no puedes venir, avísanos por aquí y liberamos el hueco para otro paciente.
+Hola, {{1}}. Mañana {{2}} a las {{3}} te esperamos en {{4}} ({{5}}). Si no puedes venir, avísanos por aquí y dejamos el horario para otro paciente.
 
 3. Recordatorio corto, el mismo día
 
@@ -619,15 +1704,17 @@ Hecho, {{1}}: hemos cancelado tu cita del {{2}}. Cuando quieras volver a pedir c
 
 ## Lista de espera (utilidad)
 
-8. Hueco libre
+8. Horario libre
 
-Hola, {{1}}. Se ha liberado un hueco en {{2}} el {{3}} a las {{4}}. Estabas en la lista de espera: ¿lo quieres? Responde SÍ y te lo reservamos.
+Hola, {{1}}. Se ha liberado un horario en {{2}} el {{3}} a las {{4}}. Estabas en la lista de espera: ¿lo quieres? Responde SÍ y te lo reservamos.
 
-9. Hueco ya ocupado
+9. Horario ya ocupado
 
-{{1}}, ese hueco ya lo ha ocupado otra persona. Sigues en la lista de espera y te avisaremos del siguiente.
+{{1}}, ese horario ya lo ha reservado otra persona. Sigues en la lista de espera y te avisaremos del siguiente.
 
 Cómo organizar la lista para que funcione: rellenar los huecos de las cancelaciones (https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos).
+
+¿Buscas el saludo automático para quien escribe por primera vez? Está en mensajes de bienvenida para clínicas (https://iaeva.com/blog/mensaje-de-bienvenida-whatsapp-business-clinica).
 
 ## Primera visita y después de la cita (utilidad)
 
@@ -779,7 +1866,7 @@ En la Unión Europea, sí, desde el 2 de agosto de 2026: el aviso debe darse en 
 
 URL: https://iaeva.com/blog/whatsapp-business-app-o-api-clinica
 Autor: Kelvin Rivera, Fundador de IAEVA
-Publicado: 2026-12-13 · Actualizado: 2026-12-13
+Publicado: 2026-12-13 · Actualizado: 2026-12-25
 
 ## En resumen
 
@@ -820,6 +1907,8 @@ Qué es exactamente la API, qué hace falta para activarla y qué límites tiene
 Si eres un profesional que atiende solo, recibes pocos mensajes al día y puedes contestarlos entre pacientes, la app es suficiente. Configura un mensaje de ausencia con tu horario, respuestas rápidas para precios y dirección, y etiquetas para distinguir pacientes nuevos.
 
 Con la app ya puedes usar un enlace directo de WhatsApp con código QR (https://iaeva.com/herramientas/enlace-whatsapp-clinica) en tu web y en recepción.
+
+Si te quedas en la app, activa al menos el mensaje de bienvenida y el de ausencia (https://iaeva.com/blog/mensaje-de-bienvenida-whatsapp-business-clinica).
 
 ## Señales de que necesitas la API
 
@@ -1106,11 +2195,11 @@ Un asistente bien configurado no valora la urgencia: recuerda el número de emer
 
 ---
 
-# WhatsApp Business API: qué es, cuánto cuesta y cómo conseguirla (2026)
+# API de WhatsApp Business: precio por país, requisitos y cómo activarla (2026)
 
 URL: https://iaeva.com/blog/whatsapp-business-api
 Autor: Kelvin Rivera, Fundador de IAEVA
-Publicado: 2026-12-13 · Actualizado: 2026-12-13
+Publicado: 2026-12-13 · Actualizado: 2026-12-25
 
 ## En resumen
 
@@ -1410,11 +2499,15 @@ Precios al mes + IVA, con facturación anual, para especialistas. La diferencia 
 
 En México, la página indica un periodo mínimo de suscripción de 12 meses y ofrece aparte Doctoralia Practice, un software de gestión, a 720 MXN + IVA al mes como promoción de lanzamiento. El asistente de notas Noa Notes se cobra aparte (30 € + IVA al mes en España).
 
+El coste anual con IVA y las condiciones están en cuánto cuesta Doctoralia (https://iaeva.com/blog/cuanto-cuesta-doctoralia).
+
 ## Dentalink: precios
 
 Dentalink no publica el precio de sus planes (Esencial, Pro y Titanium): hay que pedir presupuesto, y la página indica que se puede pagar mensual, semestral o anualmente.
 
 WhatsApp: el Contact Center IA (atención por WhatsApp y llamadas con IA) es un módulo adicional disponible en cualquier plan; en México lo anuncia como promoción a 1.000 MXN al mes, IVA incluido, con hasta 80 conversaciones al mes para consultorios de un solo profesional.
+
+Qué incluye cada plan y qué preguntar al pedir la cotización: precio y planes de Dentalink (https://iaeva.com/blog/cuanto-cuesta-dentalink).
 
 ## Kommo: precios
 
@@ -1434,6 +2527,8 @@ En dólares, por usuario y mes, con pago mínimo de seis meses por adelantado (l
   
 
 Kommo no es un software sanitario: no tiene agenda clínica ni ficha de paciente. Los mensajes de plantilla de Meta se pagan aparte, como con cualquier herramienta que use la API de WhatsApp Business (https://iaeva.com/blog/whatsapp-business-api).
+
+El cálculo por tamaño de equipo está en precios de Kommo (https://iaeva.com/blog/precios-kommo), y otras opciones, en CRM para clínicas (https://iaeva.com/blog/crm-para-clinicas).
 
 ## Lo que suele quedar fuera del precio
 
@@ -1778,7 +2873,7 @@ Escuchan la consulta o tu dictado y redactan la nota. Tú la revisas antes de gu
 
   - Diagnocat: tiene un transcriptor que entrega un informe estructurado y una carta para el paciente.
 
-Si todavía trabajas en papel, empieza por una historia clínica odontológica (https://iaeva.com/herramientas/historia-clinica-odontologica) y un odontograma (https://iaeva.com/herramientas/odontograma) gratis que se rellenan en el navegador.
+Hay más opciones para otras especialidades en IA para médicos (https://iaeva.com/blog/ia-para-medicos). Si todavía trabajas en papel, empieza por una historia clínica odontológica (https://iaeva.com/herramientas/historia-clinica-odontologica) y un odontograma (https://iaeva.com/herramientas/odontograma) gratis que se rellenan en el navegador.
 
 ## Software de gestión dental con IA
 
@@ -1786,7 +2881,7 @@ Si todavía trabajas en papel, empieza por una historia clínica odontológica (
 
 Es el programa de la lista que reúne más funciones en un solo sitio. El dictado por voz, el resumen clínico y el simulador de sonrisa entran en todos los planes. El análisis de radiografías, los informes con IA y la atención por WhatsApp se pagan aparte.
 
-No publica el precio de sus planes. El módulo de WhatsApp se anuncia a 50 € al mes en España y a 1.000 MXN en México, con hasta 80 conversaciones y para consultas de un solo profesional. En su página de análisis de radiografías no hemos visto ninguna mención al marcado CE: pregúntalo si trabajas en la Unión Europea.
+No publica el precio de sus planes (https://iaeva.com/blog/cuanto-cuesta-dentalink). El módulo de WhatsApp se anuncia a 50 € al mes en España y a 1.000 MXN en México, con hasta 80 conversaciones y para consultas de un solo profesional. En su página de análisis de radiografías no hemos visto ninguna mención al marcado CE: pregúntalo si trabajas en la Unión Europea.
 
 ### Clinic Cloud
 
@@ -2005,11 +3100,11 @@ No. Lo práctico es dirigir las peticiones de cita a WhatsApp y mantener el tel�
 
 ---
 
-# Guía 2026: cómo reducir el 'no-show' en tu clínica
+# Cómo reducir el no-show en tu clínica: 10 medidas con evidencia (2026)
 
 URL: https://iaeva.com/blog/guia-2026-reducir-no-show
 Autor: Kelvin Rivera, Fundador de IAEVA
-Publicado: 2026-01-10 · Actualizado: 2026-12-13
+Publicado: 2026-01-10 · Actualizado: 2026-12-25
 
 ## En resumen
 
@@ -2028,7 +3123,7 @@ La revisión sistemática de Dantas y colaboradores (2018), con 105 estudios, si
 
 ### 1. Recordatorios automáticos
 
-Es la medida con más evidencia. La revisión de Hasvold y Wootton (2011), con 29 estudios, encontró una reducción relativa media del 34 % de las ausencias, y no vio diferencia entre recordar el día antes o la semana antes. La revisión Cochrane de 2013 halló que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. Por WhatsApp, además, el paciente responde en el mismo hilo.
+Es la medida con más evidencia. La revisión de Hasvold y Wootton (2011), con 29 estudios, encontró una reducción relativa media del 34 % de las ausencias, y no vio diferencia entre recordar el día antes o la semana antes. La revisión Cochrane de 2013 halló que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. Por WhatsApp, además, el paciente responde en el mismo hilo. Tienes el texto preparado en las plantillas de recordatorio de citas (https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas).
 
 ### 2. Pedir confirmación, no solo informar
 

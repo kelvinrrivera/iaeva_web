@@ -115,9 +115,13 @@ export const post: Post = {
 </table>
 <p>En México, la página indica un periodo mínimo de suscripción de 12 meses y ofrece aparte Doctoralia Practice, un software de gestión, a 720 MXN + IVA al mes como promoción de lanzamiento. El asistente de notas Noa Notes se cobra aparte (30 € + IVA al mes en España).</p>
 
+<p>El coste anual con IVA y las condiciones están en <a href="/blog/cuanto-cuesta-doctoralia">cuánto cuesta Doctoralia</a>.</p>
+
 <h2 id="dentalink">Dentalink: precios</h2>
 <p>Dentalink no publica el precio de sus planes (Esencial, Pro y Titanium): hay que pedir presupuesto, y la página indica que se puede pagar mensual, semestral o anualmente.</p>
 <p><strong>WhatsApp:</strong> el <strong>Contact Center IA</strong> (atención por WhatsApp y llamadas con IA) es un módulo adicional disponible en cualquier plan; en México lo anuncia como promoción a <strong>1.000 MXN al mes, IVA incluido, con hasta 80 conversaciones al mes</strong> para consultorios de un solo profesional.</p>
+
+<p>Qué incluye cada plan y qué preguntar al pedir la cotización: <a href="/blog/cuanto-cuesta-dentalink">precio y planes de Dentalink</a>.</p>
 
 <h2 id="kommo">Kommo: precios</h2>
 <p>En dólares, por usuario y mes, con pago mínimo de seis meses por adelantado (la página indica que el pago mensual no está disponible):</p>
@@ -131,6 +135,8 @@ export const post: Post = {
   </tbody>
 </table>
 <p>Kommo no es un software sanitario: no tiene agenda clínica ni ficha de paciente. Los mensajes de plantilla de Meta se pagan aparte, como con cualquier herramienta que use la <a href="/blog/whatsapp-business-api">API de WhatsApp Business</a>.</p>
+
+<p>El cálculo por tamaño de equipo está en <a href="/blog/precios-kommo">precios de Kommo</a>, y otras opciones, en <a href="/blog/crm-para-clinicas">CRM para clínicas</a>.</p>
 
 <h2 id="coste-real">Lo que suele quedar fuera del precio</h2>
 <ul>

@@ -8,7 +8,8 @@
 }
 
 /* Ajuste para secciones con ID para el scroll */
-.blog-content section[id] {
+.blog-content section[id],
+.blog-content h2[id] {
   scroll-margin-top: 100px;
 }
 

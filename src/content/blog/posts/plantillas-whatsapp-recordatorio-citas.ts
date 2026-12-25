@@ -2,11 +2,11 @@ import type { Post } from '../types';
 
 export const post: Post = {
   slug: 'plantillas-whatsapp-recordatorio-citas',
-  title: '15 plantillas de WhatsApp para recordar y confirmar citas y turnos en tu clínica',
+  title: 'Recordatorio de citas por WhatsApp: 15 plantillas para copiar en tu clínica',
   description:
-    'Plantillas de WhatsApp para copiar: recordatorio de cita o turno, confirmación, cambio, lista de espera y reactivación, con la categoría de Meta de cada una.',
+    'Mensajes de recordatorio de citas médicas listos para copiar: confirmar, cambiar o cancelar una cita o turno por WhatsApp, y cómo enviarlos gratis.',
   date: '2026-12-13',
-  updated: '2026-12-13',
+  updated: '2026-12-25',
   authorId: 'kelvin',
   category: 'Guías',
   tags: ['plantillas WhatsApp', 'recordatorio de cita', 'recordatorio de turnos', 'mensajes clínica', 'confirmación de citas'],
@@ -19,6 +19,20 @@ export const post: Post = {
     'Las variables entre llaves dobles ({{1}}, {{2}}) son las que rellena el sistema para cada paciente.',
   ],
   html: `
+<h2 id="mensaje-corto">Mensaje para confirmar una cita, listo para copiar</h2>
+<p>Si solo necesitas uno, copia este y cambia lo que va entre corchetes:</p>
+<blockquote>Hola, [nombre]. Te recordamos tu cita en [clínica] el [día] a las [hora]. ¿Nos confirmas que vienes? Responde SÍ para confirmar o CAMBIAR si necesitas otro horario.</blockquote>
+<p>Si prefieres un tono más formal:</p>
+<blockquote>Buenos días, [nombre]. Le recordamos su cita en [clínica] el [día] a las [hora]. Por favor, confirme su asistencia respondiendo a este mensaje. Gracias.</blockquote>
+
+<h2 id="gratis">Cómo confirmar citas por WhatsApp gratis</h2>
+<ol>
+  <li>Crea el mensaje con nuestro <a href="/herramientas/mensaje-confirmacion-cita">generador de mensajes para confirmar citas</a>, que no pide registro.</li>
+  <li>Guárdalo como respuesta rápida en la app WhatsApp Business, que es gratuita.</li>
+  <li>Cada tarde, abre los chats de los pacientes de mañana, escribe «/» y envíalo con sus datos.</li>
+</ol>
+<p>Con pocas citas al día funciona bien. Cuando enviarlos ocupa demasiado tiempo o alguien se olvida, toca automatizarlo con la API de WhatsApp, que cobra por mensaje.</p>
+
 <h2 id="reglas">Reglas antes de copiar</h2>
 <ul>
   <li><strong>Datos mínimos.</strong> El mensaje puede verlo cualquiera que mire la pantalla del móvil. Nombra la clínica y el profesional, no el tratamiento ni el motivo de consulta.</li>
@@ -26,7 +40,6 @@ export const post: Post = {
   <li><strong>Categoría correcta.</strong> Si el texto promociona algo, Meta lo clasificará como marketing, que cuesta más y exige consentimiento. Mantén los recordatorios estrictamente informativos.</li>
   <li><strong>Identifícate.</strong> Si responde un asistente con IA, el primer mensaje de la conversación debe decirlo (AI Act, artículo 50).</li>
 </ul>
-<p>¿Solo necesitas un mensaje para copiar ahora? Usa el <a href="/herramientas/mensaje-confirmacion-cita">generador de mensajes para confirmar citas</a>.</p>
 <p>En las plantillas, {{1}}, {{2}}… son variables que rellena el sistema para cada paciente.</p>
 
 <h2 id="cita-turno-hora">Cita, turno u hora: usa la palabra de tu país</h2>
@@ -45,7 +58,7 @@ export const post: Post = {
 <p><strong>1. Recordatorio estándar</strong></p>
 <blockquote>Hola, {{1}}. Te recordamos tu cita en {{2}} el {{3}} a las {{4}} con {{5}}. ¿Nos confirmas que vienes? Responde SÍ para confirmar o CAMBIAR si necesitas otra hora.</blockquote>
 <p><strong>2. Recordatorio con dirección</strong></p>
-<blockquote>Hola, {{1}}. Mañana {{2}} a las {{3}} te esperamos en {{4}} ({{5}}). Si no puedes venir, avísanos por aquí y liberamos el hueco para otro paciente.</blockquote>
+<blockquote>Hola, {{1}}. Mañana {{2}} a las {{3}} te esperamos en {{4}} ({{5}}). Si no puedes venir, avísanos por aquí y dejamos el horario para otro paciente.</blockquote>
 <p><strong>3. Recordatorio corto, el mismo día</strong></p>
 <blockquote>{{1}}, te esperamos hoy a las {{2}} en {{3}}. Si te retrasas, escríbenos por aquí.</blockquote>
 
@@ -60,11 +73,13 @@ export const post: Post = {
 <blockquote>Hecho, {{1}}: hemos cancelado tu cita del {{2}}. Cuando quieras volver a pedir cita, escríbenos por aquí.</blockquote>
 
 <h2 id="lista-espera">Lista de espera (utilidad)</h2>
-<p><strong>8. Hueco libre</strong></p>
-<blockquote>Hola, {{1}}. Se ha liberado un hueco en {{2}} el {{3}} a las {{4}}. Estabas en la lista de espera: ¿lo quieres? Responde SÍ y te lo reservamos.</blockquote>
-<p><strong>9. Hueco ya ocupado</strong></p>
-<blockquote>{{1}}, ese hueco ya lo ha ocupado otra persona. Sigues en la lista de espera y te avisaremos del siguiente.</blockquote>
+<p><strong>8. Horario libre</strong></p>
+<blockquote>Hola, {{1}}. Se ha liberado un horario en {{2}} el {{3}} a las {{4}}. Estabas en la lista de espera: ¿lo quieres? Responde SÍ y te lo reservamos.</blockquote>
+<p><strong>9. Horario ya ocupado</strong></p>
+<blockquote>{{1}}, ese horario ya lo ha reservado otra persona. Sigues en la lista de espera y te avisaremos del siguiente.</blockquote>
 <p>Cómo organizar la lista para que funcione: <a href="/blog/lista-de-espera-clinica-rellenar-huecos">rellenar los huecos de las cancelaciones</a>.</p>
+
+<p>¿Buscas el saludo automático para quien escribe por primera vez? Está en <a href="/blog/mensaje-de-bienvenida-whatsapp-business-clinica">mensajes de bienvenida para clínicas</a>.</p>
 
 <h2 id="primera-visita">Primera visita y después de la cita (utilidad)</h2>
 <p><strong>10. Instrucciones de primera visita</strong></p>

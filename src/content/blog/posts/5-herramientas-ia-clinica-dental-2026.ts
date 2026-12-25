@@ -70,12 +70,12 @@ export const post: Post = {
   <li><strong>Dentalink:</strong> incluye notas por voz en todos sus planes, con un número limitado de usos.</li>
   <li><strong>Diagnocat:</strong> tiene un transcriptor que entrega un informe estructurado y una carta para el paciente.</li>
 </ul>
-<p>Si todavía trabajas en papel, empieza por una <a href="/herramientas/historia-clinica-odontologica">historia clínica odontológica</a> y un <a href="/herramientas/odontograma">odontograma</a> gratis que se rellenan en el navegador.</p>
+<p>Hay más opciones para otras especialidades en <a href="/blog/ia-para-medicos">IA para médicos</a>. Si todavía trabajas en papel, empieza por una <a href="/herramientas/historia-clinica-odontologica">historia clínica odontológica</a> y un <a href="/herramientas/odontograma">odontograma</a> gratis que se rellenan en el navegador.</p>
 
 <h2 id="gestion">Software de gestión dental con IA</h2>
 <h3>Dentalink</h3>
 <p>Es el programa de la lista que reúne más funciones en un solo sitio. El dictado por voz, el resumen clínico y el simulador de sonrisa entran en todos los planes. El análisis de radiografías, los informes con IA y la atención por WhatsApp se pagan aparte.</p>
-<p>No publica el precio de sus planes. El módulo de WhatsApp se anuncia a 50 € al mes en España y a 1.000 MXN en México, con hasta 80 conversaciones y para consultas de un solo profesional. En su página de análisis de radiografías no hemos visto ninguna mención al marcado CE: pregúntalo si trabajas en la Unión Europea.</p>
+<p>No publica <a href="/blog/cuanto-cuesta-dentalink">el precio de sus planes</a>. El módulo de WhatsApp se anuncia a 50 € al mes en España y a 1.000 MXN en México, con hasta 80 conversaciones y para consultas de un solo profesional. En su página de análisis de radiografías no hemos visto ninguna mención al marcado CE: pregúntalo si trabajas en la Unión Europea.</p>
 <h3>Clinic Cloud</h3>
 <p>Es un programa de gestión para clínicas en general, no solo dentales. Cuesta 29, 49 o 79 € + IVA al mes, y el odontograma aparece en el plan de 79 €. Su página dice que los planes incluyen Noa Notes, pero también lo ofrece a 20 € + IVA por usuario: pide que te aclaren qué entra.</p>
 

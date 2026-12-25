@@ -6,7 +6,7 @@ export const post: Post = {
   description:
     'Los cuatro tipos de herramientas de WhatsApp para clínicas, 10 criterios para elegir entre ellas y qué preguntar en la demo antes de contratar.',
   date: '2026-12-13',
-  updated: '2026-12-13',
+  updated: '2026-12-25',
   authorId: 'kelvin',
   category: 'Guías',
   tags: ['mejor chatbot WhatsApp clínica', 'comparativa', 'software clínica WhatsApp', 'asistente IA'],
@@ -29,6 +29,7 @@ export const post: Post = {
 <p>Herramientas como Wati ofrecen acceso a la API, bandeja compartida, chatbots sin código y plantillas aprobadas, para cualquier sector. Ventaja: flexibles y con buena bandeja de equipo. Límite: no traen agenda médica; hay que construir los flujos y conectarlos con tu agenda.</p>
 <h3>3. CRM con WhatsApp</h3>
 <p>CRM de ventas como Kommo tienen versiones para salud. Ventaja: seguimiento comercial de pacientes potenciales. Límite: están pensados para embudos de venta más que para la agenda diaria de una clínica.</p>
+<p>Los comparamos en <a href="/blog/crm-para-clinicas">CRM para clínicas</a>.</p>
 <h3>4. Asistentes con IA especializados en citas</h3>
 <p>Es la categoría de IAEVA: un asistente que conversa por WhatsApp, da citas con la disponibilidad real, envía recordatorios y gestiona la lista de espera, con una bandeja para que el equipo intervenga. Ventaja: resuelve la conversación completa sin construir flujos. Límite: no sustituye al programa de gestión clínica (historia clínica, facturación), sino que se conecta con él.</p>
 

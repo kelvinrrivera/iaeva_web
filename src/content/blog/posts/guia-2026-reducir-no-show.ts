@@ -2,11 +2,11 @@ import type { Post } from '../types';
 
 export const post: Post = {
   slug: 'guia-2026-reducir-no-show',
-  title: "Guía 2026: cómo reducir el 'no-show' en tu clínica",
+  title: 'Cómo reducir el no-show en tu clínica: 10 medidas con evidencia (2026)',
   description:
-    'Diez medidas para reducir las ausencias de pacientes, ordenadas por impacto: recordatorios con confirmación, lista de espera, menos demora y más. Con evidencia.',
+    'El no-show medio ronda el 23 %. Diez medidas para bajarlo en tu clínica, de más a menos impacto, con estudios: recordatorios, confirmación, lista de espera y más.',
   date: '2026-01-10',
-  updated: '2026-12-13',
+  updated: '2026-12-25',
   authorId: 'kelvin',
   category: 'Gestión Médica',
   tags: ['no-show', 'reducir ausencias', 'recordatorios de citas', 'gestión de clínica'],
@@ -25,7 +25,7 @@ export const post: Post = {
 
 <h2 id="medidas">10 medidas, de más a menos impacto</h2>
 <h3>1. Recordatorios automáticos</h3>
-<p>Es la medida con más evidencia. La revisión de Hasvold y Wootton (2011), con 29 estudios, encontró una reducción relativa media del 34 % de las ausencias, y no vio diferencia entre recordar el día antes o la semana antes. La revisión Cochrane de 2013 halló que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. Por WhatsApp, además, el paciente responde en el mismo hilo.</p>
+<p>Es la medida con más evidencia. La revisión de Hasvold y Wootton (2011), con 29 estudios, encontró una reducción relativa media del 34 % de las ausencias, y no vio diferencia entre recordar el día antes o la semana antes. La revisión Cochrane de 2013 halló que la asistencia pasaba del 67,8 % al 78,6 % con recordatorios por mensaje al móvil. Por WhatsApp, además, el paciente responde en el mismo hilo. Tienes el texto preparado en las <a href="/blog/plantillas-whatsapp-recordatorio-citas">plantillas de recordatorio de citas</a>.</p>
 <h3>2. Pedir confirmación, no solo informar</h3>
 <p>Un recordatorio que pide «responde SÍ o CAMBIAR» convierte una ausencia probable en una cancelación avisada. Y una cancelación avisada se puede recuperar.</p>
 <h3>3. Lista de espera conectada</h3>

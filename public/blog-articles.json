@@ -5,6 +5,188 @@
     {
       "@type": "BlogPosting",
       "position": 1,
+      "url": "https://iaeva.com/blog/ia-para-medicos",
+      "headline": "IA para médicos: qué herramientas usar en consulta en 2026",
+      "description": "Qué IA puede usar un médico en 2026 para escribir notas, consultar evidencia y gestionar citas. Precios, opciones gratis, países disponibles y riesgos.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://iaeva.com/blog/ia-para-medicos"
+      },
+      "image": "https://iaeva.com/images/blog/covers/ia-para-medicos.webp",
+      "author": {
+        "@type": "Person",
+        "name": "Kelvin Rivera"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IAEVA",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://iaeva.com/logo/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "position": 2,
+      "url": "https://iaeva.com/blog/ia-para-psicologos",
+      "headline": "IA para psicólogos: herramientas, precios y límites éticos en 2026",
+      "description": "Comparamos la IA para psicólogos en 2026: Eholo, Heidi, Upheal y Mentalyc. Qué cuesta cada una, qué hay gratis y cómo pedir permiso al paciente para usarla.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://iaeva.com/blog/ia-para-psicologos"
+      },
+      "image": "https://iaeva.com/images/blog/covers/ia-para-psicologos.webp",
+      "author": {
+        "@type": "Person",
+        "name": "Kelvin Rivera"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IAEVA",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://iaeva.com/logo/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "position": 3,
+      "url": "https://iaeva.com/blog/precios-kommo",
+      "headline": "Precios de Kommo en 2026: planes, coste real por equipo y límites",
+      "description": "Kommo cuesta 20, 30 o 45 USD por usuario al mes, con un pago mínimo de seis meses. Calculamos lo que paga cada equipo y qué incluye cada plan de WhatsApp e IA.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://iaeva.com/blog/precios-kommo"
+      },
+      "image": "https://iaeva.com/images/blog/covers/precios-kommo.webp",
+      "author": {
+        "@type": "Person",
+        "name": "Kelvin Rivera"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IAEVA",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://iaeva.com/logo/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "position": 4,
+      "url": "https://iaeva.com/blog/cuanto-cuesta-doctoralia",
+      "headline": "Cuánto cuesta Doctoralia para médicos: precios en España y México (2026)",
+      "description": "Precios de Doctoralia en 2026: de 89 a 129 € + IVA al mes en España y de 1.740 a 2.970 MXN + IVA en México. Qué incluye cada plan y cuánto pagas al año.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://iaeva.com/blog/cuanto-cuesta-doctoralia"
+      },
+      "image": "https://iaeva.com/images/blog/covers/cuanto-cuesta-doctoralia.webp",
+      "author": {
+        "@type": "Person",
+        "name": "Kelvin Rivera"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IAEVA",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://iaeva.com/logo/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "position": 5,
+      "url": "https://iaeva.com/blog/cuanto-cuesta-dentalink",
+      "headline": "Dentalink: precio, planes y qué se paga aparte (2026)",
+      "description": "Dentalink no publica el precio de sus planes: hay que pedirlo. Te contamos qué incluye cada uno, qué módulos se pagan aparte y qué preguntar antes de contratar.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://iaeva.com/blog/cuanto-cuesta-dentalink"
+      },
+      "image": "https://iaeva.com/images/blog/covers/cuanto-cuesta-dentalink.webp",
+      "author": {
+        "@type": "Person",
+        "name": "Kelvin Rivera"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IAEVA",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://iaeva.com/logo/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "position": 6,
+      "url": "https://iaeva.com/blog/crm-para-clinicas",
+      "headline": "CRM para clínicas: cuál elegir en 2026, con precios y WhatsApp",
+      "description": "Qué CRM usar en una clínica médica, dental o estética en 2026. Precios de Clientify, Kommo, HubSpot y Clinic Cloud, qué hacen con WhatsApp y cuándo no te hace falta.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://iaeva.com/blog/crm-para-clinicas"
+      },
+      "image": "https://iaeva.com/images/blog/covers/crm-para-clinicas.webp",
+      "author": {
+        "@type": "Person",
+        "name": "Kelvin Rivera"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IAEVA",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://iaeva.com/logo/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "position": 7,
+      "url": "https://iaeva.com/blog/mensaje-de-bienvenida-whatsapp-business-clinica",
+      "headline": "Mensaje de bienvenida de WhatsApp Business: 14 ejemplos para clínicas",
+      "description": "14 mensajes de bienvenida y de ausencia de WhatsApp Business para copiar en tu clínica, dental, psicología o estética, y cómo activarlos gratis paso a paso.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://iaeva.com/blog/mensaje-de-bienvenida-whatsapp-business-clinica"
+      },
+      "image": "https://iaeva.com/images/blog/covers/mensaje-de-bienvenida-whatsapp-business-clinica.webp",
+      "author": {
+        "@type": "Person",
+        "name": "Kelvin Rivera"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IAEVA",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://iaeva.com/logo/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "position": 8,
       "url": "https://iaeva.com/blog/chatbot-whatsapp-clinica-dental",
       "headline": "Chatbot de WhatsApp para clínicas dentales: qué debe hacer y cómo implantarlo",
       "description": "Qué tareas puede llevar un asistente de WhatsApp en una clínica dental (primeras visitas, revisiones, tratamientos por fases) y dónde debe intervenir una persona.",
@@ -30,7 +212,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 2,
+      "position": 9,
       "url": "https://iaeva.com/blog/coste-ausencias-pacientes-calculo",
       "headline": "Cuánto le cuestan a tu clínica los pacientes que no vienen (y cómo calcularlo)",
       "description": "Fórmula para calcular el coste de las ausencias en una clínica, con un ejemplo paso a paso, la tasa media según la evidencia y cuánto se puede recuperar con recordatorios.",
@@ -56,7 +238,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 3,
+      "position": 10,
       "url": "https://iaeva.com/blog/cuanto-cuesta-whatsapp-api-clinica",
       "headline": "Cuánto cuesta WhatsApp para una clínica: tarifas de Meta por país (2026)",
       "description": "Precio por mensaje de la API de WhatsApp en España, México, Colombia, Argentina, Chile y República Dominicana, con un ejemplo de coste para una clínica.",
@@ -82,7 +264,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 4,
+      "position": 11,
       "url": "https://iaeva.com/blog/integrar-whatsapp-software-gestion-clinica",
       "headline": "Cómo integrar WhatsApp con el software de gestión de tu clínica",
       "description": "Tres formas de conectar un asistente de WhatsApp con el programa de gestión o historia clínica: integración nativa, API y webhooks, o calendario. Qué pedir a tu proveedor.",
@@ -108,7 +290,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 5,
+      "position": 12,
       "url": "https://iaeva.com/blog/lista-de-espera-clinica-rellenar-huecos",
       "headline": "Lista de espera en la clínica: cómo rellenar los huecos de las cancelaciones",
       "description": "Cómo montar una lista de espera que funcione: qué datos pedir, en qué orden avisar, cuánto tiempo dar para responder y cómo automatizarlo por WhatsApp.",
@@ -134,12 +316,12 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 6,
+      "position": 13,
       "url": "https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas",
       "headline": "Cómo elegir un chatbot de WhatsApp para tu clínica: tipos, criterios y alternativas (2026)",
       "description": "Los cuatro tipos de herramientas de WhatsApp para clínicas, 10 criterios para elegir entre ellas y qué preguntar en la demo antes de contratar.",
       "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://iaeva.com/blog/mejores-chatbots-whatsapp-clinicas"
@@ -160,12 +342,12 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 7,
+      "position": 14,
       "url": "https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas",
-      "headline": "15 plantillas de WhatsApp para recordar y confirmar citas y turnos en tu clínica",
-      "description": "Plantillas de WhatsApp para copiar: recordatorio de cita o turno, confirmación, cambio, lista de espera y reactivación, con la categoría de Meta de cada una.",
+      "headline": "Recordatorio de citas por WhatsApp: 15 plantillas para copiar en tu clínica",
+      "description": "Mensajes de recordatorio de citas médicas listos para copiar: confirmar, cambiar o cancelar una cita o turno por WhatsApp, y cómo enviarlos gratis.",
       "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://iaeva.com/blog/plantillas-whatsapp-recordatorio-citas"
@@ -186,7 +368,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 8,
+      "position": 15,
       "url": "https://iaeva.com/blog/que-puede-hacer-chatbot-clinica",
       "headline": "Qué puede hacer (y qué no) un chatbot con IA en una clínica",
       "description": "Límites de un asistente con IA en sanidad: citas, horarios y precios sí; diagnóstico, triaje y consejos médicos no. Por qué importa para el paciente y para el AI Act.",
@@ -212,12 +394,12 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 9,
+      "position": 16,
       "url": "https://iaeva.com/blog/whatsapp-business-app-o-api-clinica",
       "headline": "WhatsApp Business app o API: cuál elegir para tu clínica",
       "description": "Diferencias entre la app gratuita de WhatsApp Business y la API para clínicas: automatización, varios usuarios, recordatorios, costes y cuándo compensa dar el salto.",
       "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://iaeva.com/blog/whatsapp-business-app-o-api-clinica"
@@ -238,7 +420,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 10,
+      "position": 17,
       "url": "https://iaeva.com/blog/whatsapp-pacientes-proteccion-datos",
       "headline": "¿Puede una clínica usar WhatsApp con sus pacientes? Protección de datos en España y Latinoamérica",
       "description": "Qué exige la ley para usar WhatsApp con pacientes en España, México, Colombia, Argentina, Chile y República Dominicana: base legal, datos de salud y consentimiento.",
@@ -264,7 +446,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 11,
+      "position": 18,
       "url": "https://iaeva.com/blog/whatsapp-para-clinicas",
       "headline": "WhatsApp para clínicas: guía completa para gestionar citas y pacientes (2026)",
       "description": "Cómo usar WhatsApp en una clínica: app o API, recordatorios, chatbot con IA, costes de Meta, protección de datos y AI Act. Guía práctica para España y Latinoamérica.",
@@ -290,12 +472,12 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 12,
+      "position": 19,
       "url": "https://iaeva.com/blog/whatsapp-business-api",
-      "headline": "WhatsApp Business API: qué es, cuánto cuesta y cómo conseguirla (2026)",
-      "description": "Qué es la API de WhatsApp Business, qué necesitas para activarla, cuánto cobra Meta por mensaje en cada país y qué límites de envío tiene una cuenta nueva.",
+      "headline": "API de WhatsApp Business: precio por país, requisitos y cómo activarla (2026)",
+      "description": "Meta no cobra cuota por la API de WhatsApp Business: cobra por mensaje. Mira la tarifa de tu país, los 1.000 mensajes gratis al mes y los pasos para activarla.",
       "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://iaeva.com/blog/whatsapp-business-api"
@@ -316,7 +498,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 13,
+      "position": 20,
       "url": "https://iaeva.com/blog/precios-agendapro-doctoralia-dentalink-kommo",
       "headline": "AgendaPro: precios en 2026 por plan y por profesional, frente a Doctoralia, Dentalink y Kommo",
       "description": "Cuánto cuesta AgendaPro en México, Chile y Colombia según tu equipo, qué incluye de WhatsApp y cómo queda frente a Doctoralia, Dentalink y Kommo.",
@@ -342,7 +524,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 14,
+      "position": 21,
       "url": "https://iaeva.com/blog/colaboracion-ia-humanos-salud",
       "headline": "Colaboración IA + humanos en la clínica: cómo repartir el trabajo sin riesgos",
       "description": "Qué hace la IA y qué hace el equipo en una recepción híbrida: traspaso de conversaciones, bandeja compartida, cuándo debe callar la IA y cómo encaja con el AI Act.",
@@ -368,7 +550,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 15,
+      "position": 22,
       "url": "https://iaeva.com/blog/cumplir-ai-act-2026-clinicas",
       "headline": "IA en atención médica: cumplir el AI Act en clínicas europeas (actualizado tras el Ómnibus Digital)",
       "description": "Qué exige el AI Act a una clínica que usa IA: transparencia del artículo 50 desde agosto de 2026, alto riesgo, el aplazamiento del Ómnibus Digital y las multas.",
@@ -394,7 +576,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 16,
+      "position": 23,
       "url": "https://iaeva.com/blog/5-herramientas-ia-clinica-dental-2026",
       "headline": "IA para clínicas dentales: comparativa de software y precios en 2026",
       "description": "Comparamos 10 programas de IA dental en 2026: radiografías, CBCT, notas clínicas, gestión y WhatsApp. Qué hace cada uno, qué cuesta y qué preguntar.",
@@ -420,7 +602,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 17,
+      "position": 24,
       "url": "https://iaeva.com/blog/ia-vs-call-center-costes-2026",
       "headline": "IA y equipo humano: el modelo híbrido para la recepción de la clínica en 2026",
       "description": "Recepción propia, call center externo o asistente con IA: qué cuesta cada opción, qué cubre y por qué el modelo híbrido suele ser el más eficiente.",
@@ -446,7 +628,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 18,
+      "position": 25,
       "url": "https://iaeva.com/blog/clinica-pierde-dinero-telefono-2026",
       "headline": "Por qué tu clínica pierde pacientes en el teléfono (y cómo arreglarlo en 2026)",
       "description": "Llamadas sin contestar, horario limitado y recepción saturada: por qué el teléfono hace perder pacientes nuevos y cómo pasar las citas a WhatsApp sin perder el trato humano.",
@@ -472,12 +654,12 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 19,
+      "position": 26,
       "url": "https://iaeva.com/blog/guia-2026-reducir-no-show",
-      "headline": "Guía 2026: cómo reducir el 'no-show' en tu clínica",
-      "description": "Diez medidas para reducir las ausencias de pacientes, ordenadas por impacto: recordatorios con confirmación, lista de espera, menos demora y más. Con evidencia.",
+      "headline": "Cómo reducir el no-show en tu clínica: 10 medidas con evidencia (2026)",
+      "description": "El no-show medio ronda el 23 %. Diez medidas para bajarlo en tu clínica, de más a menos impacto, con estudios: recordatorios, confirmación, lista de espera y más.",
       "datePublished": "2026-01-10",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://iaeva.com/blog/guia-2026-reducir-no-show"
@@ -498,7 +680,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 20,
+      "position": 27,
       "url": "https://iaeva.com/blog/caso-practico-optimizacion-agenda-medica-ia",
       "headline": "Caso práctico: optimización de la agenda médica con inteligencia artificial",
       "description": "Un ejemplo paso a paso de cómo se reorganiza la agenda de un centro médico con un asistente de IA: diagnóstico inicial, configuración, primeras semanas y qué medir.",
@@ -524,7 +706,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 21,
+      "position": 28,
       "url": "https://iaeva.com/blog/ventajas-asistente-virtual-ia-gestion-citas",
       "headline": "10 ventajas de implementar un asistente virtual con IA en la gestión de citas",
       "description": "Las ventajas reales de un asistente virtual con IA para citas médicas (atención 24/7, menos ausencias, lista de espera, recepción liberada) y los límites que conviene conocer.",
@@ -550,7 +732,7 @@
     },
     {
       "@type": "BlogPosting",
-      "position": 22,
+      "position": 29,
       "url": "https://iaeva.com/blog/automatizacion-reduce-ausencias-clinicas",
       "headline": "Cómo la automatización reduce las ausencias en clínicas: lo que dice la evidencia",
       "description": "Qué dicen las revisiones sistemáticas sobre recordatorios automáticos y ausencias de pacientes, cuánto reducen realmente y cómo aplicarlo en una clínica con WhatsApp.",

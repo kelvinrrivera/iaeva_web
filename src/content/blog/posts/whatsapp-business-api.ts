@@ -2,11 +2,11 @@ import type { Post } from '../types';
 
 export const post: Post = {
   slug: 'whatsapp-business-api',
-  title: 'WhatsApp Business API: qué es, cuánto cuesta y cómo conseguirla (2026)',
+  title: 'API de WhatsApp Business: precio por país, requisitos y cómo activarla (2026)',
   description:
-    'Qué es la API de WhatsApp Business, qué necesitas para activarla, cuánto cobra Meta por mensaje en cada país y qué límites de envío tiene una cuenta nueva.',
+    'Meta no cobra cuota por la API de WhatsApp Business: cobra por mensaje. Mira la tarifa de tu país, los 1.000 mensajes gratis al mes y los pasos para activarla.',
   date: '2026-12-13',
-  updated: '2026-12-13',
+  updated: '2026-12-25',
   authorId: 'kelvin',
   category: 'Guías',
   tags: ['WhatsApp Business API', 'API de WhatsApp', 'precio WhatsApp API', 'Meta', 'Cloud API'],

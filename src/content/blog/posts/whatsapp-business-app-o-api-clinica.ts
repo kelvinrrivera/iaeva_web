@@ -6,7 +6,7 @@ export const post: Post = {
   description:
     'Diferencias entre la app gratuita de WhatsApp Business y la API para clínicas: automatización, varios usuarios, recordatorios, costes y cuándo compensa dar el salto.',
   date: '2026-12-13',
-  updated: '2026-12-13',
+  updated: '2026-12-25',
   authorId: 'kelvin',
   category: 'Guías',
   tags: ['WhatsApp Business', 'WhatsApp API', 'clínicas', 'recepción'],
@@ -41,6 +41,8 @@ export const post: Post = {
 <p>Si eres un profesional que atiende solo, recibes pocos mensajes al día y puedes contestarlos entre pacientes, la app es suficiente. Configura un mensaje de ausencia con tu horario, respuestas rápidas para precios y dirección, y etiquetas para distinguir pacientes nuevos.</p>
 
 <p>Con la app ya puedes usar un <a href="/herramientas/enlace-whatsapp-clinica">enlace directo de WhatsApp con código QR</a> en tu web y en recepción.</p>
+
+<p>Si te quedas en la app, activa al menos el <a href="/blog/mensaje-de-bienvenida-whatsapp-business-clinica">mensaje de bienvenida y el de ausencia</a>.</p>
 
 <h2 id="senales">Señales de que necesitas la API</h2>
 <ul>

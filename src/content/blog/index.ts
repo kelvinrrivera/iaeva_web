@@ -26,6 +26,13 @@ import { post as pWhatsappPacientesProteccionDatos } from './posts/whatsapp-paci
 import { post as pWhatsappParaClinicas } from './posts/whatsapp-para-clinicas';
 import { post as pWhatsappBusinessApi } from './posts/whatsapp-business-api';
 import { post as pPreciosAgendaproDoctoraliaDentalinkKommo } from './posts/precios-agendapro-doctoralia-dentalink-kommo';
+import { post as pIaParaMedicos } from './posts/ia-para-medicos';
+import { post as pIaParaPsicologos } from './posts/ia-para-psicologos';
+import { post as pPreciosKommo } from './posts/precios-kommo';
+import { post as pCuantoCuestaDoctoralia } from './posts/cuanto-cuesta-doctoralia';
+import { post as pCuantoCuestaDentalink } from './posts/cuanto-cuesta-dentalink';
+import { post as pCrmParaClinicas } from './posts/crm-para-clinicas';
+import { post as pMensajeDeBienvenidaWhatsappBusinessClinica } from './posts/mensaje-de-bienvenida-whatsapp-business-clinica';
 
 const ALL: Post[] = [
   p5HerramientasIaClinicaDental2026,
@@ -50,6 +57,13 @@ const ALL: Post[] = [
   pWhatsappParaClinicas,
   pWhatsappBusinessApi,
   pPreciosAgendaproDoctoraliaDentalinkKommo,
+  pIaParaMedicos,
+  pIaParaPsicologos,
+  pPreciosKommo,
+  pCuantoCuestaDoctoralia,
+  pCuantoCuestaDentalink,
+  pCrmParaClinicas,
+  pMensajeDeBienvenidaWhatsappBusinessClinica,
 ];
 
 /** Más recientes primero (por fecha de publicación). */
