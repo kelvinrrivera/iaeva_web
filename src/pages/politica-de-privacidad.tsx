@@ -40,7 +40,7 @@ const PrivacyPolicy = () => {
             <h1 className="text-3xl md:text-4xl font-bold mb-8">Política de privacidad</h1>
             
             <div className="prose prose-lg max-w-none">
-              <p className="text-gray-500 mb-8">Última actualización: 23 de diciembre de 2026</p>
+              <p className="text-gray-500 mb-8">Última actualización: 25 de diciembre de 2026</p>
               
               <p>En IAEVA, respetamos tu privacidad y nos comprometemos a proteger tus datos personales. Esta política de privacidad te explica cómo cuidamos tus datos personales cuando visitas nuestro sitio web o utilizas nuestros servicios, cuáles son tus derechos de privacidad y cómo te protege la ley.</p>
               
@@ -52,6 +52,7 @@ const PrivacyPolicy = () => {
               <ul>
                 <li><strong>Datos de identidad:</strong> Nombre, apellidos, nombre de usuario o identificador similar.</li>
                 <li><strong>Datos de contacto:</strong> Dirección de correo electrónico y números de teléfono.</li>
+                <li><strong>Datos de tu clínica al pedir una demo:</strong> Nombre, país, número de sucursales, web y sistema de gestión que usas, además de las notas del seguimiento comercial.</li>
                 <li><strong>Datos técnicos:</strong> Dirección IP, datos de inicio de sesión, tipo y versión del navegador, configuración de zona horaria y ubicación, tipos y versiones de plug-ins del navegador, sistema operativo y plataforma.</li>
                 <li><strong>Datos de perfil:</strong> Tu nombre de usuario y contraseña, tus interacciones con el servicio, tus preferencias, comentarios y respuestas a encuestas.</li>
                 <li><strong>Datos de uso:</strong> Información sobre cómo utiliza nuestro sitio web, productos y servicios.</li>

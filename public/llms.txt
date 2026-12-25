@@ -70,7 +70,7 @@ estética médica y consultorios que gestionan citas por WhatsApp.
 ## Páginas principales
 
 - [Inicio](https://iaeva.com/): qué es, cómo funciona y precios
-- [Reserva una demo](https://iaeva.com/reservar-demo): videollamada de 10 minutos con el equipo de IAEVA
+- [Reserva una demo](https://iaeva.com/reservar-demo): videollamada de una hora con el equipo de IAEVA
 - [Cumplimiento normativo](https://iaeva.com/cumplimiento-normativo): RGPD y AI Act
 - [Documentación de la API](https://app.iaeva.com/developers): para proveedores de software de gestión
 - [Recepcionista virtual médica](https://iaeva.com/recepcionista-virtual-medica)

@@ -19,7 +19,7 @@ const PolitiqueDeConfidentialite = () => {
           
           <div className="prose prose-lg max-w-none">
             <p className="text-lg text-gray-600 mb-6">
-              Date de dernière mise à jour: 23 décembre 2026
+              Date de dernière mise à jour: 25 décembre 2026
             </p>
             
             <h2 className="text-2xl font-semibold mt-8 mb-4">1. Introduction</h2>
@@ -34,6 +34,7 @@ const PolitiqueDeConfidentialite = () => {
             <ul className="list-disc pl-6 mb-6">
               <li><strong>Données d'identité:</strong> Nom, prénom, nom d'utilisateur ou identifiant similaire.</li>
               <li><strong>Données de contact:</strong> Adresse e-mail, numéro de téléphone, adresse postale.</li>
+              <li><strong>Données de votre clinique lors d'une demande de démo:</strong> Nom, pays, nombre d'établissements, site web et logiciel de gestion utilisé, ainsi que les notes de suivi commercial.</li>
               <li><strong>Données d'utilisation:</strong> Informations sur la façon dont vous utilisez notre plateforme et services.</li>
               <li><strong>Données de configuration:</strong> Préférences et réglages effectués sur la plateforme.</li>
               <li><strong>Données opérationnelles:</strong> Informations générées par l'utilisation d'IAEVA dans votre centre médical, comme les statistiques de rendez-vous, annulations ou métriques d'interaction.</li>

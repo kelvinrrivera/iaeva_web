@@ -26,7 +26,7 @@ const ReservarDemo = () => {
     <PageLayout>
       <SEOHead
         title="Reserva una demo de IAEVA para tu clínica"
-        description="Elige día y hora para una videollamada de 10 minutos y mira cómo contestaría IAEVA a los pacientes de tu clínica por WhatsApp. Gratis y sin compromiso."
+        description="Reserva una videollamada de una hora y mira cómo contestaría IAEVA a los pacientes de tu clínica por WhatsApp. Gratis y sin compromiso."
         canonicalUrl="/reservar-demo"
         keywords="demo IAEVA, demo asistente WhatsApp clínica, demo software citas clínica"
         structuredData={[organizationSchema]}
@@ -39,7 +39,7 @@ const ReservarDemo = () => {
             Te enseñamos IAEVA con los servicios de tu clínica
           </h1>
           <p className="mb-8 mt-4 max-w-2xl text-lg text-gray-700">
-            Una videollamada de 10 minutos con Kelvin, fundador de IAEVA. Elige la hora y te llega la confirmación por WhatsApp, igual que a tus pacientes.
+            Una videollamada de una hora con Kelvin, fundador de IAEVA. Elige la hora y te llega la confirmación por WhatsApp, igual que a tus pacientes.
           </p>
           {!PRERENDER && (
             <iframe
