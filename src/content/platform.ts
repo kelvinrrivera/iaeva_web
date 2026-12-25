@@ -104,7 +104,7 @@ export const PLANS: Plan[] = [
     usd: 39,
     tagline: 'Para quien atiende solo',
     features: [
-      '1 profesional',
+      '1 profesional, con acceso para recepción',
       'Asistente de WhatsApp 24/7 que agenda, cambia y cancela citas',
       'Confirmaciones y recordatorios automáticos',
       'Agenda, sala de espera y pantalla de turnos',
