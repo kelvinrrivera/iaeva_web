@@ -16,7 +16,7 @@
 /fr/medical-center-efficiency      /medical-center-efficiency      301
 /fr/ophthalmology-patient-care     /ophthalmology-patient-care     301
 /fr/patient-management-solutions   /patient-management-solutions   301
-/fr/physiotherapy-practice-management /physiotherapy-practice-management 301
+/fr/physiotherapy-practice-management /asistente-ia-fisioterapia 301
 /fr/calculatrice-roi               /calculadora-roi                301
 /fr/politique-de-confidentialite   /politica-de-privacidad         301
 /fr/politique-des-cookies          /politica-de-cookies            301
@@ -36,6 +36,11 @@
 #
 # La portada ya enseña el recorrido del mensaje a la cita.
 /como-funciona                     /                               301
+
+# ── Fisioterapia, dos páginas en una (2026-12-25) ─────────────────────────────
+#
+# Competían por lo mismo. Se queda la que ya recibe visitas.
+/physiotherapy-practice-management /asistente-ia-fisioterapia      301
 
 # ── Guía antigua ──────────────────────────────────────────────────────────────
 #

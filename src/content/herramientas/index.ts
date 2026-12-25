@@ -315,6 +315,62 @@ ${REVISAR}
     updated: '2026-12-25',
   },
   {
+    slug: 'consentimiento-informado-estetica',
+    nombre: 'Consentimiento informado en estética',
+    grupo: 'Consentimientos',
+    title: 'Consentimiento informado en estética: formato gratis',
+    h1: 'Consentimiento informado para tratamientos estéticos',
+    description: 'Consentimiento informado para toxina botulínica, relleno de ácido hialurónico, peeling y depilación láser. Elige el tratamiento y descárgalo en Word o PDF.',
+    intro: 'Elige el tratamiento y se rellenan riesgos, precauciones y alternativas. Un profesional debe revisarlo antes de usarlo.',
+    html: `
+<h2 id="antes">Antes de usarlo</h2>
+<p><strong>Este modelo necesita la revisión de un profesional sanitario.</strong> Los riesgos salen de fuentes públicas, pero cambian con el producto, la dosis, la zona y la persona. Compáralos con el prospecto o el manual del equipo que usas. Quién puede aplicar cada tratamiento depende también de tu país.</p>
+
+<h2 id="tratamientos">Qué no puede faltar en cada tratamiento</h2>
+<table>
+  <thead><tr><th>Tratamiento</th><th>Lo que hay que explicar</th><th>Lo que hay que preguntar</th></tr></thead>
+  <tbody>
+    <tr><td>Toxina botulínica</td><td>Efecto temporal, caída del párpado o la ceja y síntomas que son urgencia: dificultad para tragar, hablar o respirar</td><td>Enfermedades neuromusculares, embarazo, toxina reciente</td></tr>
+    <tr><td>Relleno de ácido hialurónico</td><td>Inyección accidental en un vaso: es rara, pero puede dañar la piel o la visión</td><td>Alergias, coagulación, infección en la zona, rellenos previos</td></tr>
+    <tr><td>Peeling químico</td><td>Cambios de color, tiempo de recuperación y protección solar</td><td>Herpes labial, isotretinoína, tendencia a cicatrices</td></tr>
+    <tr><td>Depilación láser</td><td>Quemaduras, cambios de color y que reduce el vello, no siempre lo elimina</td><td>Bronceado reciente, medicación, tatuajes en la zona</td></tr>
+  </tbody>
+</table>
+
+<h2 id="urgencias">Cuándo debe pedir ayuda el paciente</h2>
+<p>Déjalo por escrito en «Cuidados posteriores», con un teléfono:</p>
+<ul>
+  <li><strong>Tras un relleno:</strong> dolor intenso, piel blanca o morada, cambios en la visión, debilidad en la cara o dificultad para hablar. Es una urgencia.</li>
+  <li><strong>Tras la toxina botulínica:</strong> dificultad para tragar, hablar o respirar, o debilidad en el cuerpo. Es una urgencia, aunque hayan pasado días.</li>
+  <li><strong>Tras un peeling o láser:</strong> ampollas, dolor que aumenta, pus o fiebre.</li>
+</ul>
+
+<h2 id="expectativas">Por qué importa más en estética</h2>
+<p>El tratamiento no es necesario para la salud, así que quien lo pide debe poder comparar con calma el resultado, los riesgos y la opción de no hacer nada. Escribe qué resultado es realista y qué no se puede garantizar.</p>
+<p>Las fotos del antes y el después van aparte. Tomarlas para la historia no permite publicarlas: para eso hace falta otro permiso.</p>
+${LEYES_CONSENTIMIENTO}
+${REVISAR}
+`,
+    faqs: [
+      { q: '¿Hace falta consentimiento informado para el bótox o los rellenos?', a: 'Sí, por escrito. Son procedimientos con inyecciones y riesgos relevantes. Debe identificar el producto, la zona y los riesgos, y firmarse antes del tratamiento.' },
+      { q: '¿Sirve un solo consentimiento para todas las sesiones?', a: 'Puede servir para un plan de sesiones iguales si lo dice claramente. Haz uno nuevo si cambian el producto, la zona o la salud del paciente, y confirma antes de cada sesión que nada ha cambiado.' },
+      { q: '¿El consentimiento me permite publicar fotos del antes y el después?', a: 'No. Hace falta un permiso aparte que diga qué fotos, dónde y durante cuánto tiempo, y que se pueda retirar. Revisa también las normas de publicidad sanitaria de tu país.' },
+      { q: '¿Se puede tratar a un menor?', a: 'Depende del tratamiento y del país, y algunos no lo permiten sin una razón médica. Consulta la norma local antes de dar la cita.' },
+      FAQ_DATOS,
+    ],
+    sources: [
+      { label: 'MedlinePlus: inyección de onabotulinumtoxinA', url: 'https://medlineplus.gov/spanish/druginfo/meds/a608013-es.html' },
+      { label: 'FDA: rellenos dérmicos (en inglés)', url: 'https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers' },
+      { label: 'American Academy of Dermatology: peeling químico, preguntas frecuentes (en inglés)', url: 'https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs' },
+      { label: 'American Academy of Dermatology: cómo prepararse para un peeling (en inglés)', url: 'https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-preparation' },
+      { label: 'American Society of Plastic Surgeons: riesgos del peeling químico (en inglés)', url: 'https://www.plasticsurgery.org/cosmetic-procedures/chemical-peel/safety' },
+      { label: 'American Academy of Dermatology: depilación láser, preguntas frecuentes (en inglés)', url: 'https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs' },
+      LEYES.ES, LEYES.MX, LEYES.CO, LEYES.AR,
+    ],
+    relacionadas: ['historia-clinica-estetica', 'consentimiento-informado', 'mensaje-confirmacion-cita'],
+    updated: '2026-12-25',
+  },
+  {
     slug: 'historia-clinica',
     nombre: 'Historia clínica (general)',
     grupo: 'Historias clínicas',
@@ -534,6 +590,141 @@ ${REVISAR}
       FAQ_DATOS,
     ],
     sources: [LEYES.ES, LEYES.MX, LEYES.CO1995, LEYES.AR],
+    relacionadas: ['historia-clinica', 'consentimiento-informado', 'mensaje-confirmacion-cita'],
+    updated: '2026-12-25',
+  },
+  {
+    slug: 'historia-clinica-estetica',
+    nombre: 'Historia clínica de estética',
+    grupo: 'Historias clínicas',
+    title: 'Historia clínica de medicina estética: Word y PDF gratis',
+    h1: 'Historia clínica de medicina estética: formato para rellenar',
+    description: 'Ficha de medicina estética con antecedentes, tratamientos previos, fototipo, fotos, plan y registro de cada sesión. Rellénala y descárgala en Word o PDF.',
+    intro: 'Con expectativas, tratamientos anteriores, fototipo y registro de producto y lote en cada sesión.',
+    html: `
+<h2 id="partes">Qué debe incluir</h2>
+<ol>
+  <li><strong>Motivo y expectativas:</strong> qué le preocupa y qué resultado espera, en sus palabras.</li>
+  <li><strong>Antecedentes médicos:</strong> alergias, medicación, coagulación, enfermedades neuromusculares, embarazo.</li>
+  <li><strong>Antecedentes estéticos:</strong> qué se ha hecho, dónde, con qué producto y cuándo.</li>
+  <li><strong>Exploración</strong> de la piel y la zona, con fototipo y fotografías.</li>
+  <li><strong>Valoración y plan,</strong> o la razón para no tratar.</li>
+  <li><strong>Registro de cada sesión:</strong> producto, lote, cantidad, puntos e incidencias.</li>
+</ol>
+
+<h2 id="preguntas">Preguntas que cambian la decisión</h2>
+<table>
+  <thead><tr><th>Pregunta</th><th>Por qué importa</th></tr></thead>
+  <tbody>
+    <tr><td>¿Ha tomado isotretinoína?</td><td>Hay que saberlo antes de un peeling</td></tr>
+    <tr><td>¿Le salen calenturas en el labio?</td><td>Un peeling puede reactivar el herpes</td></tr>
+    <tr><td>¿Toma anticoagulantes o sangra con facilidad?</td><td>Más riesgo de hematoma con las inyecciones</td></tr>
+    <tr><td>¿Ha tomado el sol o rayos UVA hace poco?</td><td>Más riesgo de quemadura y manchas con el láser</td></tr>
+    <tr><td>¿Tiene alguna enfermedad de los músculos o los nervios?</td><td>Más riesgo de debilidad con la toxina botulínica</td></tr>
+    <tr><td>¿Lleva algún relleno? ¿Cuál?</td><td>Condiciona el producto y la técnica</td></tr>
+  </tbody>
+</table>
+
+<h2 id="fototipo">Fototipo de Fitzpatrick</h2>
+<table>
+  <thead><tr><th>Fototipo</th><th>Cómo reacciona al sol</th></tr></thead>
+  <tbody>
+    <tr><td>I</td><td>Siempre se quema, no se broncea</td></tr>
+    <tr><td>II</td><td>Se quema con facilidad, se broncea poco</td></tr>
+    <tr><td>III</td><td>A veces se quema, se broncea de forma gradual</td></tr>
+    <tr><td>IV</td><td>Se quema poco, se broncea con facilidad</td></tr>
+    <tr><td>V</td><td>Rara vez se quema, piel morena</td></tr>
+    <tr><td>VI</td><td>Casi nunca se quema, piel muy oscura</td></tr>
+  </tbody>
+</table>
+
+<h2 id="fotos">Fotografías que sirven para comparar</h2>
+<p>Usa la misma luz, distancia, fondo y expresión en cada visita, sin maquillaje. Guárdalas con la historia, no en el teléfono personal, y pide un permiso aparte si quieres publicarlas.</p>
+<p>Completa la ficha con el <a href="/herramientas/consentimiento-informado-estetica">consentimiento informado de estética</a>.</p>
+${CONSERVAR}
+${REVISAR}
+`,
+    faqs: [
+      { q: '¿Un centro de estética debe llevar historia clínica?', a: 'Si presta atención sanitaria, sí, con los requisitos de su país. Un centro que solo hace tratamientos cosméticos puede tener otras obligaciones, pero le conviene registrar alergias, tratamientos y productos.' },
+      { q: '¿Por qué hay que anotar el lote del producto?', a: 'Permite saber a quién se le aplicó si el fabricante retira un lote o aparece una reacción.' },
+      { q: '¿Qué hago si las expectativas no son realistas?', a: 'Anótalo, explica los límites y no trates si crees que el resultado no va a satisfacer a la persona. Dejar escrito por qué no se trató también forma parte de la historia.' },
+      FAQ_DATOS,
+    ],
+    sources: [
+      { label: 'American Academy of Dermatology: cómo prepararse para un peeling (en inglés)', url: 'https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-preparation' },
+      { label: 'American Academy of Dermatology: depilación láser, preguntas frecuentes (en inglés)', url: 'https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs' },
+      { label: 'FDA: rellenos dérmicos (en inglés)', url: 'https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers' },
+      { label: 'MedlinePlus: inyección de onabotulinumtoxinA', url: 'https://medlineplus.gov/spanish/druginfo/meds/a608013-es.html' },
+      LEYES.ES, LEYES.MX, LEYES.CO1995, LEYES.AR,
+    ],
+    relacionadas: ['consentimiento-informado-estetica', 'historia-clinica', 'mensaje-confirmacion-cita'],
+    updated: '2026-12-25',
+  },
+  {
+    slug: 'historia-clinica-oftalmologica',
+    nombre: 'Historia clínica oftalmológica',
+    grupo: 'Historias clínicas',
+    title: 'Historia clínica oftalmológica: formato Word y PDF',
+    h1: 'Historia clínica oftalmológica: formato para rellenar',
+    description: 'Formato de historia clínica oftalmológica con agudeza visual, refracción, presión intraocular y fondo de ojo por cada ojo. Descárgalo en Word o PDF.',
+    intro: 'Con agudeza visual, refracción, segmento anterior, presión y fondo de ojo, separados por ojo.',
+    html: `
+<h2 id="partes">Qué debe incluir</h2>
+<ol>
+  <li><strong>Motivo de consulta</strong> y qué ojo está afectado.</li>
+  <li><strong>Antecedentes</strong> oculares, generales y familiares, y uso de gafas o lentillas.</li>
+  <li><strong>Agudeza visual</strong> de cada ojo, sin corrección y con ella.</li>
+  <li><strong>Refracción,</strong> si procede.</li>
+  <li><strong>Pupilas, motilidad y campo visual.</strong></li>
+  <li><strong>Segmento anterior</strong> con lámpara de hendidura y <strong>presión intraocular.</strong></li>
+  <li><strong>Fondo de ojo,</strong> con las pupilas dilatadas cuando haga falta.</li>
+  <li><strong>Diagnóstico y plan</strong> por ojo, y cuándo volver.</li>
+</ol>
+
+<h2 id="abreviaturas">Abreviaturas habituales</h2>
+<table>
+  <thead><tr><th>Abreviatura</th><th>Significado</th></tr></thead>
+  <tbody>
+    <tr><td>OD, OI, AO</td><td>Ojo derecho, ojo izquierdo, ambos ojos</td></tr>
+    <tr><td>AV</td><td>Agudeza visual</td></tr>
+    <tr><td>sc / cc</td><td>Sin corrección / con corrección</td></tr>
+    <tr><td>PIO</td><td>Presión intraocular, en mmHg</td></tr>
+    <tr><td>BMC</td><td>Biomicroscopía, con lámpara de hendidura</td></tr>
+    <tr><td>FO</td><td>Fondo de ojo</td></tr>
+    <tr><td>OCT</td><td>Tomografía de coherencia óptica</td></tr>
+  </tbody>
+</table>
+<p>Escribe siempre el ojo derecho primero y no dejes un ojo en blanco: si es normal, anótalo.</p>
+
+<h2 id="alarma">Señales de alarma: no esperes a la cita</h2>
+<p>Necesita atención inmediata quien tenga:</p>
+<ul>
+  <li>pérdida brusca de visión, total o parcial;</li>
+  <li>muchas moscas volantes nuevas o destellos;</li>
+  <li>una sombra o cortina que tapa parte de la visión;</li>
+  <li>ojo rojo con dolor, visión borrosa o molestia a la luz;</li>
+  <li>un golpe fuerte, un cuerpo clavado o un producto químico en el ojo.</li>
+</ul>
+<p>Recepción debe conocer esta lista: son personas que no pueden esperar al primer horario libre.</p>
+
+<h2 id="dilatacion">Si vas a dilatar</h2>
+<p>Las gotas dejan la visión borrosa unas horas. Avisa al dar la cita de que no conviene venir conduciendo y de que traiga gafas de sol. Pregunta por alergias y por glaucoma: en raras ocasiones, las gotas provocan un ataque de glaucoma de ángulo estrecho. Anota el fármaco y la hora.</p>
+${CONSERVAR}
+${REVISAR}
+`,
+    faqs: [
+      { q: '¿Cómo se anota la agudeza visual?', a: 'Por separado en cada ojo, primero sin corrección y luego con ella, indicando la escala: decimal (1,0), 20/20 o 6/6. Usa siempre la misma para poder comparar visitas.' },
+      { q: '¿Qué significan OD y OI?', a: 'Ojo derecho y ojo izquierdo. AO significa ambos ojos.' },
+      { q: '¿Se puede conducir después de una dilatación?', a: 'Es mejor que no. La visión puede quedar borrosa unas horas, así que conviene venir con otra persona o en transporte público, y traer gafas de sol.' },
+      FAQ_DATOS,
+    ],
+    sources: [
+      { label: 'MedlinePlus: examen oftalmológico estándar', url: 'https://medlineplus.gov/spanish/ency/article/003434.htm' },
+      { label: 'American Academy of Ophthalmology: moscas volantes y destellos', url: 'https://www.aao.org/salud-ocular/enfermedades/moscas-volantes' },
+      { label: 'MedlinePlus: desprendimiento de retina', url: 'https://medlineplus.gov/spanish/ency/article/001027.htm' },
+      { label: 'National Eye Institute: uveítis (en inglés)', url: 'https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/uveitis' },
+      LEYES.ES, LEYES.MX, LEYES.CO1995, LEYES.AR,
+    ],
     relacionadas: ['historia-clinica', 'consentimiento-informado', 'mensaje-confirmacion-cita'],
     updated: '2026-12-25',
   },

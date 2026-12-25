@@ -3853,6 +3853,98 @@ No. El documento se crea en tu navegador: no se envía a ningún servidor ni se 
 
 ---
 
+# Consentimiento informado para tratamientos estéticos
+
+URL: https://iaeva.com/herramientas/consentimiento-informado-estetica
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Consentimiento informado para toxina botulínica, relleno de ácido hialurónico, peeling y depilación láser. Elige el tratamiento y descárgalo en Word o PDF.
+
+## Antes de usarlo
+
+Este modelo necesita la revisión de un profesional sanitario. Los riesgos salen de fuentes públicas, pero cambian con el producto, la dosis, la zona y la persona. Compáralos con el prospecto o el manual del equipo que usas. Quién puede aplicar cada tratamiento depende también de tu país.
+
+## Qué no puede faltar en cada tratamiento
+
+  Tratamiento | Lo que hay que explicar | Lo que hay que preguntar | 
+
+  
+    Toxina botulínica | Efecto temporal, caída del párpado o la ceja y síntomas que son urgencia: dificultad para tragar, hablar o respirar | Enfermedades neuromusculares, embarazo, toxina reciente | 
+
+    Relleno de ácido hialurónico | Inyección accidental en un vaso: es rara, pero puede dañar la piel o la visión | Alergias, coagulación, infección en la zona, rellenos previos | 
+
+    Peeling químico | Cambios de color, tiempo de recuperación y protección solar | Herpes labial, isotretinoína, tendencia a cicatrices | 
+
+    Depilación láser | Quemaduras, cambios de color y que reduce el vello, no siempre lo elimina | Bronceado reciente, medicación, tatuajes en la zona | 
+
+  
+
+## Cuándo debe pedir ayuda el paciente
+
+Déjalo por escrito en «Cuidados posteriores», con un teléfono:
+
+  - Tras un relleno: dolor intenso, piel blanca o morada, cambios en la visión, debilidad en la cara o dificultad para hablar. Es una urgencia.
+
+  - Tras la toxina botulínica: dificultad para tragar, hablar o respirar, o debilidad en el cuerpo. Es una urgencia, aunque hayan pasado días.
+
+  - Tras un peeling o láser: ampollas, dolor que aumenta, pus o fiebre.
+
+## Por qué importa más en estética
+
+El tratamiento no es necesario para la salud, así que quien lo pide debe poder comparar con calma el resultado, los riesgos y la opción de no hacer nada. Escribe qué resultado es realista y qué no se puede garantizar.
+
+Las fotos del antes y el después van aparte. Tomarlas para la historia no permite publicarlas: para eso hace falta otro permiso.
+
+## Qué pide la ley en cada país
+
+  País | Norma | Lo esencial | 
+
+  
+    España | Ley 41/2002, arts. 8 y 10 | Verbal como regla general. Por escrito en cirugía, procedimientos invasores y los que suponen riesgos relevantes para la salud. Hay que informar de consecuencias, riesgos personales, riesgos probables y contraindicaciones. | 
+
+    México | NOM-004-SSA3-2012, numeral 10.1 | Establecimiento, título, lugar y fecha, acto autorizado, riesgos y beneficios, autorización para atender urgencias, y nombres y firmas. | 
+
+    Colombia | Ley 23 de 1981, art. 15 | El profesional pide el consentimiento y explica antes las consecuencias del tratamiento. | 
+
+    Argentina | Ley 26.529, arts. 5 a 10 | Verbal, salvo internación, cirugía, procedimientos invasivos o con riesgos, que van por escrito y firmados. | 
+
+  
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Hace falta consentimiento informado para el bótox o los rellenos?**
+Sí, por escrito. Son procedimientos con inyecciones y riesgos relevantes. Debe identificar el producto, la zona y los riesgos, y firmarse antes del tratamiento.
+
+**¿Sirve un solo consentimiento para todas las sesiones?**
+Puede servir para un plan de sesiones iguales si lo dice claramente. Haz uno nuevo si cambian el producto, la zona o la salud del paciente, y confirma antes de cada sesión que nada ha cambiado.
+
+**¿El consentimiento me permite publicar fotos del antes y el después?**
+No. Hace falta un permiso aparte que diga qué fotos, dónde y durante cuánto tiempo, y que se pueda retirar. Revisa también las normas de publicidad sanitaria de tu país.
+
+**¿Se puede tratar a un menor?**
+Depende del tratamiento y del país, y algunos no lo permiten sin una razón médica. Consulta la norma local antes de dar la cita.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- MedlinePlus: inyección de onabotulinumtoxinA: https://medlineplus.gov/spanish/druginfo/meds/a608013-es.html
+- FDA: rellenos dérmicos (en inglés): https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers
+- American Academy of Dermatology: peeling químico, preguntas frecuentes (en inglés): https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs
+- American Academy of Dermatology: cómo prepararse para un peeling (en inglés): https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-preparation
+- American Society of Plastic Surgeons: riesgos del peeling químico (en inglés): https://www.plasticsurgery.org/cosmetic-procedures/chemical-peel/safety
+- American Academy of Dermatology: depilación láser, preguntas frecuentes (en inglés): https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- Colombia: Ley 23 de 1981, de ética médica: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68760
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
 # Historia clínica: formato para rellenar
 
 URL: https://iaeva.com/herramientas/historia-clinica
@@ -4222,6 +4314,219 @@ No. El documento se crea en tu navegador: no se envía a ningún servidor ni se 
 
 ## Fuentes
 
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- Colombia: Resolución 1995 de 1999, de la historia clínica (Ministerio de Salud): https://www.minsalud.gov.co/Normatividad_Nuevo/RESOLUCI%C3%93N%201995%20DE%201999.pdf
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
+# Historia clínica de medicina estética: formato para rellenar
+
+URL: https://iaeva.com/herramientas/historia-clinica-estetica
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Ficha de medicina estética con antecedentes, tratamientos previos, fototipo, fotos, plan y registro de cada sesión. Rellénala y descárgala en Word o PDF.
+
+## Qué debe incluir
+
+  - Motivo y expectativas: qué le preocupa y qué resultado espera, en sus palabras.
+
+  - Antecedentes médicos: alergias, medicación, coagulación, enfermedades neuromusculares, embarazo.
+
+  - Antecedentes estéticos: qué se ha hecho, dónde, con qué producto y cuándo.
+
+  - Exploración de la piel y la zona, con fototipo y fotografías.
+
+  - Valoración y plan, o la razón para no tratar.
+
+  - Registro de cada sesión: producto, lote, cantidad, puntos e incidencias.
+
+## Preguntas que cambian la decisión
+
+  Pregunta | Por qué importa | 
+
+  
+    ¿Ha tomado isotretinoína? | Hay que saberlo antes de un peeling | 
+
+    ¿Le salen calenturas en el labio? | Un peeling puede reactivar el herpes | 
+
+    ¿Toma anticoagulantes o sangra con facilidad? | Más riesgo de hematoma con las inyecciones | 
+
+    ¿Ha tomado el sol o rayos UVA hace poco? | Más riesgo de quemadura y manchas con el láser | 
+
+    ¿Tiene alguna enfermedad de los músculos o los nervios? | Más riesgo de debilidad con la toxina botulínica | 
+
+    ¿Lleva algún relleno? ¿Cuál? | Condiciona el producto y la técnica | 
+
+  
+
+## Fototipo de Fitzpatrick
+
+  Fototipo | Cómo reacciona al sol | 
+
+  
+    I | Siempre se quema, no se broncea | 
+
+    II | Se quema con facilidad, se broncea poco | 
+
+    III | A veces se quema, se broncea de forma gradual | 
+
+    IV | Se quema poco, se broncea con facilidad | 
+
+    V | Rara vez se quema, piel morena | 
+
+    VI | Casi nunca se quema, piel muy oscura | 
+
+  
+
+## Fotografías que sirven para comparar
+
+Usa la misma luz, distancia, fondo y expresión en cada visita, sin maquillaje. Guárdalas con la historia, no en el teléfono personal, y pide un permiso aparte si quieres publicarlas.
+
+Completa la ficha con el consentimiento informado de estética (https://iaeva.com/herramientas/consentimiento-informado-estetica).
+
+## Cuánto tiempo hay que guardarla
+
+  - España: como mínimo cinco años desde el alta de cada proceso asistencial (Ley 41/2002, art. 17). Algunas comunidades autónomas piden más.
+
+  - México: como mínimo 5 años desde el último acto médico (NOM-004-SSA3-2012, numeral 5.4).
+
+  - Argentina: como mínimo 10 años desde la última actuación registrada (Ley 26.529, art. 18).
+
+En Colombia, la Resolución 1995 de 1999 regula cómo se lleva y se custodia; consulta el plazo vigente con tu secretaría de salud.
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Un centro de estética debe llevar historia clínica?**
+Si presta atención sanitaria, sí, con los requisitos de su país. Un centro que solo hace tratamientos cosméticos puede tener otras obligaciones, pero le conviene registrar alergias, tratamientos y productos.
+
+**¿Por qué hay que anotar el lote del producto?**
+Permite saber a quién se le aplicó si el fabricante retira un lote o aparece una reacción.
+
+**¿Qué hago si las expectativas no son realistas?**
+Anótalo, explica los límites y no trates si crees que el resultado no va a satisfacer a la persona. Dejar escrito por qué no se trató también forma parte de la historia.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- American Academy of Dermatology: cómo prepararse para un peeling (en inglés): https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-preparation
+- American Academy of Dermatology: depilación láser, preguntas frecuentes (en inglés): https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs
+- FDA: rellenos dérmicos (en inglés): https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers
+- MedlinePlus: inyección de onabotulinumtoxinA: https://medlineplus.gov/spanish/druginfo/meds/a608013-es.html
+- España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
+- México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
+- Colombia: Resolución 1995 de 1999, de la historia clínica (Ministerio de Salud): https://www.minsalud.gov.co/Normatividad_Nuevo/RESOLUCI%C3%93N%201995%20DE%201999.pdf
+- Argentina: Ley 26.529, de derechos del paciente (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/160000-164999/160432/texact.htm
+
+
+---
+
+# Historia clínica oftalmológica: formato para rellenar
+
+URL: https://iaeva.com/herramientas/historia-clinica-oftalmologica
+Herramienta gratuita, sin registro. Actualizado: 2026-12-25
+
+Formato de historia clínica oftalmológica con agudeza visual, refracción, presión intraocular y fondo de ojo por cada ojo. Descárgalo en Word o PDF.
+
+## Qué debe incluir
+
+  - Motivo de consulta y qué ojo está afectado.
+
+  - Antecedentes oculares, generales y familiares, y uso de gafas o lentillas.
+
+  - Agudeza visual de cada ojo, sin corrección y con ella.
+
+  - Refracción, si procede.
+
+  - Pupilas, motilidad y campo visual.
+
+  - Segmento anterior con lámpara de hendidura y presión intraocular.
+
+  - Fondo de ojo, con las pupilas dilatadas cuando haga falta.
+
+  - Diagnóstico y plan por ojo, y cuándo volver.
+
+## Abreviaturas habituales
+
+  Abreviatura | Significado | 
+
+  
+    OD, OI, AO | Ojo derecho, ojo izquierdo, ambos ojos | 
+
+    AV | Agudeza visual | 
+
+    sc / cc | Sin corrección / con corrección | 
+
+    PIO | Presión intraocular, en mmHg | 
+
+    BMC | Biomicroscopía, con lámpara de hendidura | 
+
+    FO | Fondo de ojo | 
+
+    OCT | Tomografía de coherencia óptica | 
+
+  
+
+Escribe siempre el ojo derecho primero y no dejes un ojo en blanco: si es normal, anótalo.
+
+## Señales de alarma: no esperes a la cita
+
+Necesita atención inmediata quien tenga:
+
+  - pérdida brusca de visión, total o parcial;
+
+  - muchas moscas volantes nuevas o destellos;
+
+  - una sombra o cortina que tapa parte de la visión;
+
+  - ojo rojo con dolor, visión borrosa o molestia a la luz;
+
+  - un golpe fuerte, un cuerpo clavado o un producto químico en el ojo.
+
+Recepción debe conocer esta lista: son personas que no pueden esperar al primer horario libre.
+
+## Si vas a dilatar
+
+Las gotas dejan la visión borrosa unas horas. Avisa al dar la cita de que no conviene venir conduciendo y de que traiga gafas de sol. Pregunta por alergias y por glaucoma: en raras ocasiones, las gotas provocan un ataque de glaucoma de ángulo estrecho. Anota el fármaco y la hora.
+
+## Cuánto tiempo hay que guardarla
+
+  - España: como mínimo cinco años desde el alta de cada proceso asistencial (Ley 41/2002, art. 17). Algunas comunidades autónomas piden más.
+
+  - México: como mínimo 5 años desde el último acto médico (NOM-004-SSA3-2012, numeral 5.4).
+
+  - Argentina: como mínimo 10 años desde la última actuación registrada (Ley 26.529, art. 18).
+
+En Colombia, la Resolución 1995 de 1999 regula cómo se lleva y se custodia; consulta el plazo vigente con tu secretaría de salud.
+
+Es un modelo orientativo. Adáptalo a tu caso y revísalo con tu colegio profesional o tu asesoría antes de usarlo.
+
+## Preguntas frecuentes
+
+**¿Cómo se anota la agudeza visual?**
+Por separado en cada ojo, primero sin corrección y luego con ella, indicando la escala: decimal (1,0), 20/20 o 6/6. Usa siempre la misma para poder comparar visitas.
+
+**¿Qué significan OD y OI?**
+Ojo derecho y ojo izquierdo. AO significa ambos ojos.
+
+**¿Se puede conducir después de una dilatación?**
+Es mejor que no. La visión puede quedar borrosa unas horas, así que conviene venir con otra persona o en transporte público, y traer gafas de sol.
+
+**¿Se guardan los datos del paciente que escribo aquí?**
+No. El documento se crea en tu navegador: no se envía a ningún servidor ni se guarda. Imprímelo o descárgalo antes de cerrar la página.
+
+## Fuentes
+
+- MedlinePlus: examen oftalmológico estándar: https://medlineplus.gov/spanish/ency/article/003434.htm
+- American Academy of Ophthalmology: moscas volantes y destellos: https://www.aao.org/salud-ocular/enfermedades/moscas-volantes
+- MedlinePlus: desprendimiento de retina: https://medlineplus.gov/spanish/ency/article/001027.htm
+- National Eye Institute: uveítis (en inglés): https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/uveitis
 - España: Ley 41/2002, de autonomía del paciente (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188
 - México: NOM-004-SSA3-2012, del expediente clínico (DOF): https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012
 - Colombia: Resolución 1995 de 1999, de la historia clínica (Ministerio de Salud): https://www.minsalud.gov.co/Normatividad_Nuevo/RESOLUCI%C3%93N%201995%20DE%201999.pdf

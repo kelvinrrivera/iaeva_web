@@ -21,7 +21,7 @@ const DentalClinicAssistant = () => {
   const faqData = createFAQSchema([
     {
       question: "¿Cómo ayuda IAEVA a las clínicas dentales a reducir ausencias?",
-      answer: "IAEVA ayuda a reducir las ausencias en clínicas dentales con recordatorios automatizados personalizados enviados por WhatsApp, confirmación simplificada de citas, y algoritmos predictivos que identifican pacientes con alto riesgo de ausencia para aplicar protocolos específicos de recordatorio."
+      answer: "IAEVA ayuda a reducir las ausencias en clínicas dentales con recordatorios por WhatsApp y una confirmación el día antes para las citas con más riesgo de ausencia. El paciente confirma, cambia o cancela en el mismo chat, y si cancela, el horario se ofrece a la lista de espera."
     },
     {
       question: "¿Puede IAEVA integrarse con el software de gestión de mi clínica dental?",
@@ -29,7 +29,7 @@ const DentalClinicAssistant = () => {
     },
     {
       question: "¿Qué tipo de comunicaciones automatiza IAEVA en una clínica dental?",
-      answer: "IAEVA automatiza múltiples comunicaciones: recordatorios de citas, instrucciones pre y post tratamiento, seguimiento post-operatorio, recordatorios de revisiones periódicas, felicitaciones de cumpleaños, ofertas y promociones, encuestas de satisfacción, y respuestas a preguntas frecuentes sobre tratamientos y precios."
+      answer: "Confirmaciones y recordatorios de citas, instrucciones previas de cada tratamiento, avisos de revisión periódica a quien dio permiso y respuestas sobre horarios, servicios y precios. Las preguntas clínicas pasan a tu equipo."
     }
   ]);
 
@@ -141,9 +141,8 @@ const DentalClinicAssistant = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Gestión inteligente de citas</h3>
               <p className="text-gray-600">
-                Sistema avanzado de agendamiento que optimiza los horarios de los odontólogos,
-                facilita la programación según tipo de tratamiento y gestiona eficientemente
-                los cambios y cancelaciones.
+                Cada tratamiento tiene su duración y los odontólogos que lo hacen. El paciente
+                reserva, cambia o cancela por WhatsApp y la agenda se actualiza sola.
               </p>
             </motion.div>
 
@@ -159,9 +158,8 @@ const DentalClinicAssistant = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Comunicación multicanal</h3>
               <p className="text-gray-600">
-                Interacción con pacientes por WhatsApp para confirmaciones,
-                recordatorios e instrucciones pre y post tratamiento, adaptándose a las preferencias
-                de cada paciente.
+                Confirmaciones, recordatorios e instrucciones previas de cada tratamiento,
+                en el mismo chat donde el paciente pidió la cita.
               </p>
             </motion.div>
 
@@ -177,9 +175,8 @@ const DentalClinicAssistant = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Prevención de ausencias</h3>
               <p className="text-gray-600">
-                Algoritmos predictivos que identifican pacientes con riesgo de no asistir,
-                enviando recordatorios personalizados y facilitando la confirmación o
-                reprogramación con un solo clic.
+                Estima qué citas tienen más riesgo de ausencia y les escribe el día antes
+                para que el paciente confirme o la cambie.
               </p>
             </motion.div>
 
@@ -193,11 +190,10 @@ const DentalClinicAssistant = () => {
               <div className="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mb-4">
                 <Clock className="h-6 w-6 text-iaeva-blue" />
               </div>
-              <h3 className="text-xl font-semibold mb-3">Automatización de seguimiento</h3>
+              <h3 className="text-xl font-semibold mb-3">Revisiones periódicas</h3>
               <p className="text-gray-600">
-                Envío automático de instrucciones post-tratamiento, recordatorios de revisión
-                periódica y seguimiento personalizado para mejorar la adherencia a los tratamientos
-                dentales.
+                Indicas cada cuánto conviene volver, por ejemplo tras una limpieza, y escribe
+                a los pacientes que dieron permiso para recibir estos avisos.
               </p>
             </motion.div>
 
@@ -231,9 +227,8 @@ const DentalClinicAssistant = () => {
               </div>
               <h3 className="text-xl font-semibold mb-3">Analítica y reportes</h3>
               <p className="text-gray-600">
-                Dashboard con métricas clave sobre la gestión de citas, tasas de asistencia,
-                satisfacción del paciente y efectividad de los recordatorios para optimizar
-                continuamente los procesos.
+                Citas atendidas, canceladas y ausencias, para ver si la agenda mejora
+                mes a mes.
               </p>
             </motion.div>
           </div>

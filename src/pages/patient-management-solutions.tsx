@@ -256,15 +256,15 @@ const PatientManagementSolutions = () => {
                 <span className="w-2 h-2 rounded-full bg-iaeva-blue mr-2"></span>
                 <Link to="/dental-clinic-assistant">Clínicas dentales</Link>
               </h3>
-              <p className="text-gray-600">Gestión de citas, recordatorios de tratamientos y seguimiento personalizado.</p>
+              <p className="text-gray-600">Citas por tratamiento, confirmaciones y avisos de revisión periódica.</p>
             </div>
             
             <div className="bg-white p-6 rounded-xl shadow-sm">
               <h3 className="text-lg font-semibold mb-3 flex items-center">
                 <span className="w-2 h-2 rounded-full bg-iaeva-blue mr-2"></span>
-                <Link to="/physiotherapy-practice-management">Fisioterapia</Link>
+                <Link to="/asistente-ia-fisioterapia">Fisioterapia</Link>
               </h3>
-              <p className="text-gray-600">Programación de sesiones, seguimiento de tratamientos y recordatorios de ejercicios.</p>
+              <p className="text-gray-600">Sesiones, cambios de última hora, bonos e instrucciones previas.</p>
             </div>
             
             <div className="bg-white p-6 rounded-xl shadow-sm">
@@ -272,7 +272,7 @@ const PatientManagementSolutions = () => {
                 <span className="w-2 h-2 rounded-full bg-iaeva-blue mr-2"></span>
                 <Link to="/ophthalmology-patient-care">Oftalmología</Link>
               </h3>
-              <p className="text-gray-600">Gestión de citas, recordatorios para revisiones y seguimiento post-operatorio.</p>
+              <p className="text-gray-600">Citas por prueba, avisos antes de la dilatación y revisiones periódicas.</p>
             </div>
             
             <div className="bg-white p-6 rounded-xl shadow-sm">

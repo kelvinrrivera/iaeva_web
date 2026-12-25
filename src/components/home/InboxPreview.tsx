@@ -8,7 +8,7 @@
  */
 
 const CONVERSATIONS = [
-  { name: 'Pedro Antonio Matos', initials: 'PM', color: 'bg-sky-600', last: '¿Cuánto cuesta el blanqueamiento?', time: '09:41', waiting: true, active: true },
+  { name: 'Pedro Antonio Matos', initials: 'PM', color: 'bg-sky-600', last: '¿Cuánto cuesta el tratamiento?', time: '09:41', waiting: true, active: true },
   { name: 'Lucía Herrera', initials: 'LH', color: 'bg-teal-600', last: 'Perfecto, el jueves a las 10:00', time: '09:12' },
   { name: '+52 55 1234 5678', initials: '52', color: 'bg-slate-500', last: 'Hola, ¿atienden los sábados?', time: '08:55' },
 ];
@@ -58,12 +58,12 @@ const InboxPreview = () => (
         <div className="flex-1 space-y-2.5 p-4">
           <Bubble from="patient">Hola, quería cambiar mi cita del martes</Bubble>
           <Bubble from="ai">
-            Te atiende el asistente con IA de Clínica Sonrisa 🤖. Si prefieres hablar con una persona del equipo,
+            Te atiende el asistente con IA de la clínica 🤖. Si prefieres hablar con una persona del equipo,
             dímelo. Hola, Pedro: tengo libre el jueves a las 10:00 o a las 16:30. ¿Cuál te viene mejor?
           </Bubble>
-          <Bubble from="patient">El jueves a las 10. ¿Y cuánto cuesta el blanqueamiento?</Bubble>
+          <Bubble from="patient">El jueves a las 10. ¿Y cuánto cuesta el tratamiento?</Bubble>
           <Bubble from="ai">
-            Listo, tu cita queda el jueves a las 10:00. Sobre el blanqueamiento, te paso con recepción para darte el
+            Listo, tu cita queda el jueves a las 10:00. Sobre el tratamiento, te paso con recepción para darte el
             presupuesto.
           </Bubble>
         </div>

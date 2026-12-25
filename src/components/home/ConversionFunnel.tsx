@@ -50,7 +50,7 @@ const ConversionFunnel = () => {
             </div>
             <h4 className="text-xl font-semibold mb-3">Elige tu especialidad</h4>
             <p className="text-gray-600 dark:text-gray-300 mb-4">
-              Dental, fisioterapia, oftalmología o centro médico: qué hace IAEVA en cada caso.
+              Dental, estética, fisioterapia, psicología, oftalmología o centro médico: qué hace IAEVA en cada caso.
             </p>
             <CTAButton
               text="Ver especialidades"

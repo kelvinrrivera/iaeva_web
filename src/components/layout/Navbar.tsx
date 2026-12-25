@@ -145,11 +145,12 @@ const Navbar = () => {
       children: [
         { path: '/recepcionista-virtual-medica', label: 'Recepcionista Virtual Médica' },
         { path: '/ia-para-clinicas', label: 'IA para Clínicas' },
-        { path: '/asistente-ia-fisioterapia', label: 'Asistente IA Fisioterapia' },
-        { path: '/dental-clinic-assistant', label: 'Asistente para clínicas dentales' },
-        { path: '/physiotherapy-practice-management', label: 'Gestión de fisioterapia' },
-        { path: '/ophthalmology-patient-care', label: 'Atención oftalmológica' },
-        { path: '/medical-center-efficiency', label: 'Eficiencia en centros médicos' },
+        { path: '/medical-center-efficiency', label: 'Centros médicos' },
+        { path: '/dental-clinic-assistant', label: 'Clínicas dentales' },
+        { path: '/asistente-ia-estetica', label: 'Estética' },
+        { path: '/asistente-ia-fisioterapia', label: 'Fisioterapia' },
+        { path: '/asistente-ia-psicologia', label: 'Psicología' },
+        { path: '/ophthalmology-patient-care', label: 'Oftalmología' },
         { path: '/patient-management-solutions', label: 'Gestión de pacientes' }
       ]
     },

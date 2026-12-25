@@ -175,6 +175,75 @@ export const DOCUMENTOS: Record<string, Documento> = {
     firmas: FIRMAS_CONSENTIMIENTO_TESTIGOS,
   },
 
+  'consentimiento-informado-estetica': {
+    titulo: 'Consentimiento informado para tratamiento estético',
+    legal: LEGAL_CONSENTIMIENTO,
+    preajustes: {
+      label: 'Tratamiento',
+      opciones: {
+        'Toxina botulínica': {
+          procedimiento: 'Inyección de toxina botulínica para atenuar arrugas de expresión',
+          descripcion: 'Pequeñas inyecciones en músculos concretos de la cara para relajarlos y atenuar las arrugas de expresión. El efecto es temporal.',
+          beneficios: 'Atenuar las arrugas de expresión de la zona tratada durante un tiempo. El grado y la duración varían en cada persona.',
+          riesgos: 'Dolor, hinchazón o hematoma en el punto de inyección; dolor de cabeza; párpados o cejas caídos, en general temporal; ojos secos o visión doble o borrosa. De forma poco frecuente, el medicamento puede extenderse desde la zona inyectada y causar debilidad muscular o dificultad para hablar, tragar o respirar, que puede ser grave y requiere atención urgente.',
+          contraindicaciones: 'Infección en la zona o alergia previa a una toxina botulínica. Valorar con especial cuidado enfermedades neuromusculares, problemas para tragar o respirar, trastornos de la coagulación, embarazo, lactancia y toxina recibida hace poco.',
+          alternativas: 'Otros tratamientos de la piel o no tratarse. No tratarse no supone un riesgo para la salud.',
+        },
+        'Relleno de ácido hialurónico': {
+          procedimiento: 'Infiltración de relleno dérmico de ácido hialurónico',
+          descripcion: 'Inyectar un gel bajo la piel para dar volumen o suavizar pliegues en la zona acordada.',
+          beneficios: 'Aportar volumen o suavizar pliegues de forma temporal. La duración depende del producto y de la zona.',
+          riesgos: 'Frecuentes: hematoma, enrojecimiento, hinchazón, dolor, sensibilidad y picor. Menos frecuentes: bultos o nódulos, infección, heridas, reacción alérgica e inflamación tardía. Raros y graves: reacción alérgica generalizada, desplazamiento del producto e inyección accidental en un vaso sanguíneo, que puede causar muerte del tejido, pérdida de visión o ictus.',
+          contraindicaciones: 'Piel inflamada o infectada en la zona, alergias graves o alergia a la lidocaína u otros componentes. Valorar trastornos de la coagulación y tendencia a cicatrices queloides. No se conoce su seguridad en el embarazo ni en la lactancia.',
+          alternativas: 'Otros tratamientos de la piel, cirugía o no tratarse. No tratarse no supone un riesgo para la salud.',
+        },
+        'Peeling químico': {
+          procedimiento: 'Peeling químico',
+          descripcion: 'Aplicar una solución que retira capas de la piel para que se renueve. Producto, concentración y profundidad: (completar).',
+          beneficios: 'Mejorar el aspecto de manchas, marcas o textura de la piel. Puede necesitar varias sesiones y el resultado varía.',
+          riesgos: 'Enrojecimiento, que puede durar semanas o meses, descamación, escozor e hinchazón; oscurecimiento o aclarado de la piel, a veces permanente; reaparición de herpes labial; infección, quemadura y, raramente, cicatrices. El riesgo aumenta con la profundidad y con la exposición al sol.',
+          contraindicaciones: 'Avisar de herpes labial, isotretinoína actual o pasada, tendencia a cicatrices o queloides, tratamientos hormonales, embarazo y tratamientos recientes en la zona. Los tonos de piel más oscuros tienen más riesgo de cambios de color.',
+          alternativas: 'Tratamiento con cremas, láser u otras técnicas, o no tratarse. No tratarse no supone un riesgo para la salud.',
+        },
+        'Depilación láser': {
+          procedimiento: 'Depilación láser',
+          descripcion: 'Aplicar luz láser sobre la piel para dañar el folículo y reducir el crecimiento del vello. Se hace en varias sesiones, con protección ocular.',
+          beneficios: 'Reducir el vello de forma duradera. No garantiza que desaparezca por completo y puede necesitar sesiones de mantenimiento.',
+          riesgos: 'Molestia durante la sesión, enrojecimiento e hinchazón, en general pasajeros. Menos frecuentes: ampollas, quemaduras, cambios de color de la piel, que pueden ser permanentes, y cicatrices. Existe riesgo de lesión ocular si no se usa protección.',
+          contraindicaciones: 'Piel bronceada o expuesta al sol hace poco. Avisar de medicación, enfermedades de la piel, herpes en la zona, tatuajes y embarazo. Los tonos de piel más oscuros requieren un láser adecuado.',
+          alternativas: 'Afeitado, cera, cremas depilatorias, electrólisis o no tratarse. No tratarse no supone un riesgo para la salud.',
+        },
+      },
+    },
+    bloques: [
+      { campos: PACIENTE },
+      { titulo: 'Tratamiento', campos: [
+        { id: 'procedimiento', label: 'Tratamiento autorizado' },
+        { id: 'zona', label: 'Zona o zonas' },
+        { id: 'producto', label: 'Producto o equipo, dosis o parámetros y lote' },
+        { id: 'sesiones', label: 'Sesiones previstas' },
+        { id: 'descripcion', label: 'En qué consiste', largo: true },
+      ] },
+      { titulo: 'Información recibida', campos: [
+        { id: 'beneficios', label: 'Resultado que se espera y sus límites', largo: true },
+        { id: 'riesgos', label: 'Riesgos y molestias', largo: true },
+        { id: 'contraindicaciones', label: 'Contraindicaciones y precauciones', largo: true },
+        { id: 'personales', label: 'Alergias, medicación, enfermedades o embarazo y sus riesgos', largo: true },
+        { id: 'alternativas', label: 'Alternativas y qué ocurre si no se hace', largo: true },
+        { id: 'cuidados', label: 'Cuidados posteriores y a quién llamar si algo va mal', largo: true },
+      ] },
+      { titulo: 'Fotografías', texto: [
+        'Las fotografías tomadas para mi historia clínica solo se usarán para mi atención. Publicarlas o usarlas con fines promocionales requiere otro permiso, aparte y por escrito.',
+      ] },
+      { titulo: 'Declaración', texto: [
+        'Se me ha explicado que es un tratamiento estético, que el resultado varía en cada persona y que no se puede garantizar.',
+        'He informado de mis enfermedades, alergias, medicación y tratamientos estéticos anteriores. He podido hacer preguntas y me las han respondido de forma comprensible.',
+        'Acepto de forma voluntaria el tratamiento descrito y autorizo la atención de las urgencias que puedan derivarse de él. Sé que puedo retirar este consentimiento en cualquier momento antes de cada sesión.',
+      ] },
+    ],
+    firmas: FIRMAS_CONSENTIMIENTO_TESTIGOS,
+  },
+
   'historia-clinica': {
     titulo: 'Historia clínica',
     bloques: [
@@ -317,6 +386,91 @@ export const DOCUMENTOS: Record<string, Documento> = {
         { id: 'casa', label: 'Ejercicios y pautas para casa', largo: true },
       ] },
       { titulo: 'Evolución', campos: [{ id: 'evolucion', label: 'Fecha, tratamiento realizado y respuesta', largo: true }] },
+    ],
+    firmas: ['Nombre y firma del profesional'],
+  },
+
+  'historia-clinica-estetica': {
+    titulo: 'Historia clínica de medicina estética',
+    bloques: [
+      { titulo: 'Identificación', campos: IDENTIFICACION },
+      { titulo: 'Motivo de consulta', campos: [
+        { id: 'motivo', label: 'Qué le preocupa y qué quiere cambiar (en sus palabras)', largo: true },
+        { id: 'expectativas', label: 'Resultado que espera y por qué ahora', largo: true },
+      ] },
+      { titulo: 'Antecedentes médicos', campos: [
+        { id: 'enfermedades', label: 'Enfermedades: autoinmunes, neuromusculares, coagulación, diabetes, piel, otras', largo: true },
+        { id: 'alergias', label: 'Alergias: lidocaína, medicamentos, látex, cosméticos, otras', largo: true },
+        { id: 'medicacion', label: 'Medicación: anticoagulantes, isotretinoína, hormonas, suplementos', largo: true },
+        { id: 'cicatriz', label: 'Cicatrices queloides, herpes labial o manchas tras una inflamación' },
+        { id: 'embarazo', label: 'Embarazo o lactancia' },
+        { id: 'habitos', label: 'Tabaco, exposición al sol y cabinas de bronceado' },
+      ] },
+      { titulo: 'Antecedentes estéticos', campos: [
+        { id: 'previos', label: 'Tratamientos anteriores: cuál, zona, producto y fecha', largo: true },
+        { id: 'reacciones', label: 'Reacciones o complicaciones previas', largo: true },
+        { id: 'rutina', label: 'Cuidado de la piel habitual', largo: true },
+      ] },
+      { titulo: 'Exploración', campos: [
+        { id: 'fototipo', label: 'Fototipo de Fitzpatrick (I a VI)' },
+        { id: 'piel', label: 'Estado de la piel: lesiones, infección, manchas, cicatrices', largo: true },
+        { id: 'zona', label: 'Zona a tratar: asimetrías, volumen, movimiento, flacidez', largo: true },
+        { id: 'fotos', label: 'Fotografías iniciales: fecha, vistas y permiso' },
+      ] },
+      { titulo: 'Valoración y plan', campos: [
+        { id: 'valoracion', label: 'Valoración e indicación, o motivo para no tratar', largo: true },
+        { id: 'plan', label: 'Tratamiento propuesto, sesiones e intervalo', largo: true },
+        { id: 'consentimiento', label: 'Consentimiento informado: fecha y tratamiento' },
+      ] },
+      { titulo: 'Registro de cada sesión', campos: [
+        { id: 'sesion', label: 'Fecha, zona, producto y lote o equipo y parámetros, cantidad y puntos', largo: true },
+        { id: 'incidencias', label: 'Incidencias, cuidados indicados y próxima revisión', largo: true },
+      ] },
+    ],
+    firmas: ['Nombre y firma del profesional', 'Firma del paciente'],
+  },
+
+  'historia-clinica-oftalmologica': {
+    titulo: 'Historia clínica oftalmológica',
+    bloques: [
+      { titulo: 'Identificación', campos: IDENTIFICACION },
+      { titulo: 'Motivo de consulta', campos: [
+        { id: 'motivo', label: 'Motivo de consulta (en palabras del paciente)', largo: true },
+        { id: 'actual', label: 'Problema actual: qué ojo, inicio, evolución, dolor, visión', largo: true },
+        { id: 'alarma', label: 'Señales de alarma: pérdida brusca de visión, destellos, moscas volantes nuevas, sombra o cortina, dolor intenso, ojo rojo con molestia a la luz, golpe o producto químico', largo: true },
+      ] },
+      { titulo: 'Antecedentes', campos: [
+        { id: 'oculares', label: 'Oculares: gafas, lentillas, cirugías, traumatismos, glaucoma, tratamientos', largo: true },
+        { id: 'medicos', label: 'Generales: diabetes, hipertensión, enfermedades autoinmunes, otras', largo: true },
+        { id: 'medicacion', label: 'Medicación, incluidos colirios', largo: true },
+        { id: 'alergias', label: 'Alergias y reacciones previas a gotas o anestesia' },
+        { id: 'familiares', label: 'Familiares: glaucoma, degeneración macular, desprendimiento de retina, otras', largo: true },
+      ] },
+      { titulo: 'Visión y refracción', campos: [
+        { id: 'avod', label: 'Agudeza visual OD: sin corrección / con corrección / con estenopeico' },
+        { id: 'avoi', label: 'Agudeza visual OI: sin corrección / con corrección / con estenopeico' },
+        { id: 'cerca', label: 'Visión de cerca (AO)' },
+        { id: 'refod', label: 'Refracción OD: esfera, cilindro, eje, adición' },
+        { id: 'refoi', label: 'Refracción OI: esfera, cilindro, eje, adición' },
+      ] },
+      { titulo: 'Exploración', campos: [
+        { id: 'pupilas', label: 'Pupilas y reflejos' },
+        { id: 'motilidad', label: 'Motilidad ocular y alineación' },
+        { id: 'campo', label: 'Campo visual por confrontación y visión de colores' },
+        { id: 'anteriorod', label: 'Segmento anterior OD: párpados, conjuntiva, córnea, cámara, iris, cristalino', largo: true },
+        { id: 'anterioroi', label: 'Segmento anterior OI: párpados, conjuntiva, córnea, cámara, iris, cristalino', largo: true },
+        { id: 'pio', label: 'Presión intraocular OD / OI (mmHg), método y hora' },
+        { id: 'dilatacion', label: 'Dilatación: fármaco, hora y aviso de no conducir' },
+        { id: 'fondood', label: 'Fondo de ojo OD: papila, mácula, vasos, periferia', largo: true },
+        { id: 'fondooi', label: 'Fondo de ojo OI: papila, mácula, vasos, periferia', largo: true },
+        { id: 'pruebas', label: 'Otras pruebas: OCT, campimetría, topografía, angiografía', largo: true },
+      ] },
+      { titulo: 'Diagnóstico y plan', campos: [
+        { id: 'diagnostico', label: 'Diagnóstico por ojo', largo: true },
+        { id: 'plan', label: 'Tratamiento, graduación e indicaciones', largo: true },
+        { id: 'avisos', label: 'Síntomas por los que debe volver antes', largo: true },
+        { id: 'proxima', label: 'Próxima revisión' },
+      ] },
     ],
     firmas: ['Nombre y firma del profesional'],
   },

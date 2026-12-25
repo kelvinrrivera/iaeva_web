@@ -82,8 +82,18 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/physiotherapy-practice-management" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                <Link to="/asistente-ia-fisioterapia" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
                   {t('footer.links.solutions.physio')}
+                </Link>
+              </li>
+              <li>
+                <Link to="/asistente-ia-estetica" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  Estética
+                </Link>
+              </li>
+              <li>
+                <Link to="/asistente-ia-psicologia" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  Psicología
                 </Link>
               </li>
               <li>

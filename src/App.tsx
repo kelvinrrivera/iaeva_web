@@ -30,7 +30,6 @@ const PrivacyPolicy = lazy(() => import("./pages/politica-de-privacidad"));
 
 // Pilares de contenido - Healthcare Virtual Assistant Solutions
 const DentalClinicAssistant = lazy(() => import("./pages/dental-clinic-assistant"));
-const PhysiotherapyPracticeManagement = lazy(() => import("./pages/physiotherapy-practice-management"));
 const OphthalmologyPatientCare = lazy(() => import("./pages/ophthalmology-patient-care"));
 const MedicalCenterEfficiency = lazy(() => import("./pages/medical-center-efficiency"));
 const PatientManagementSolutions = lazy(() => import("./pages/patient-management-solutions"));
@@ -40,6 +39,8 @@ const CumplimientoNormativo = lazy(() => import("./pages/cumplimiento-normativo"
 const RecepcionistaVirtualMedica = lazy(() => import("./pages/recepcionista-virtual-medica"));
 const IAParaClinicas = lazy(() => import("./pages/ia-para-clinicas"));
 const AsistenteIAFisioterapia = lazy(() => import("./pages/asistente-ia-fisioterapia"));
+const AsistenteIAEstetica = lazy(() => import("./pages/asistente-ia-estetica"));
+const AsistenteIAPsicologia = lazy(() => import("./pages/asistente-ia-psicologia"));
 const GuiaEficienciaClinica = lazy(() => import("./pages/recursos/guia-eficiencia"));
 
 // Versiones en francés - Solutions en français
@@ -187,11 +188,8 @@ const App = () => {
                       <DentalClinicAssistant />
                     </Suspense>
                   } />
-                  <Route path="/physiotherapy-practice-management" element={
-                    <Suspense fallback={<PageLoader />}>
-                      <PhysiotherapyPracticeManagement />
-                    </Suspense>
-                  } />
+                  {/* Unida a la página de fisioterapia (2026-12-25); en el servidor, 301 en _redirects. */}
+                  <Route path="/physiotherapy-practice-management" element={<Navigate to="/asistente-ia-fisioterapia" replace />} />
                   <Route path="/ophthalmology-patient-care" element={
                     <Suspense fallback={<PageLoader />}>
                       <OphthalmologyPatientCare />
@@ -244,6 +242,16 @@ const App = () => {
                   <Route path="/asistente-ia-fisioterapia" element={
                     <Suspense fallback={<PageLoader />}>
                       <AsistenteIAFisioterapia />
+                    </Suspense>
+                  } />
+                  <Route path="/asistente-ia-estetica" element={
+                    <Suspense fallback={<PageLoader />}>
+                      <AsistenteIAEstetica />
+                    </Suspense>
+                  } />
+                  <Route path="/asistente-ia-psicologia" element={
+                    <Suspense fallback={<PageLoader />}>
+                      <AsistenteIAPsicologia />
                     </Suspense>
                   } />
                   <Route path="/reduccion-absentismo" element={

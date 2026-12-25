@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 const pathLanguageMap = {
   // Spanish (default) paths and their French equivalents
   'dental-clinic-assistant': '/fr/dental-clinic-assistant',
-  'physiotherapy-practice-management': '/fr/physiotherapy-practice-management',
+  'asistente-ia-fisioterapia': '/fr/asistente-ia-fisioterapia',
   'ophthalmology-patient-care': '/fr/ophthalmology-patient-care',
   'medical-center-efficiency': '/fr/medical-center-efficiency',
   'patient-management-solutions': '/fr/patient-management-solutions',
@@ -25,7 +25,8 @@ const pathLanguageMap = {
 
   // French paths and their Spanish equivalents
   'fr/dental-clinic-assistant': '/dental-clinic-assistant',
-  'fr/physiotherapy-practice-management': '/physiotherapy-practice-management',
+  'fr/physiotherapy-practice-management': '/asistente-ia-fisioterapia',
+  'fr/asistente-ia-fisioterapia': '/asistente-ia-fisioterapia',
   'fr/ophthalmology-patient-care': '/ophthalmology-patient-care',
   'fr/medical-center-efficiency': '/medical-center-efficiency',
   'fr/patient-management-solutions': '/patient-management-solutions',
