@@ -1,6 +1,7 @@
 
 import fs from 'fs';
 import path from 'path';
+import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -65,6 +66,26 @@ const staticRoutes = [
     // { loc: '/fr/politique-des-cookies', changefreq: 'yearly', priority: '0.3' },
 ];
 
+// Fecha real del último cambio (último commit) de los ficheros de cada página fija.
+// Google solo usa `lastmod` si es fiable, así que si no se puede saber, no se pone.
+const PAGE_FILES = {
+    '/': ['src/pages/Index.tsx', 'src/components/home'],
+    '/recursos/guia-eficiencia-clinica': ['src/pages/recursos/guia-eficiencia.tsx'],
+    '/calculadora-roi': ['src/pages/CalculadoraROI.tsx'],
+    '/politica-de-cookies': ['src/pages/PoliticaDeCookies.tsx'],
+};
+function lastCommit(loc) {
+    const files = (PAGE_FILES[loc] ?? [`src/pages${loc}.tsx`])
+        .filter(f => fs.existsSync(path.join(__dirname, '..', f)));
+    if (!files.length) return undefined;
+    try {
+        return execFileSync('git', ['log', '-1', '--format=%cs', '--', ...files],
+            { cwd: path.join(__dirname, '..'), encoding: 'utf8' }).trim() || undefined;
+    } catch {
+        return undefined;
+    }
+}
+
 function generateSitemap() {
     console.log('Generating sitemap...');
 
@@ -99,7 +120,7 @@ function generateSitemap() {
     const allRoutes = new Map();
 
     staticRoutes.forEach(route => {
-        allRoutes.set(route.loc, route);
+        allRoutes.set(route.loc, { ...route, lastmod: lastCommit(route.loc) });
     });
 
     blogPosts.forEach(post => {
@@ -110,6 +131,14 @@ function generateSitemap() {
     // Herramientas gratuitas (las escribe generate-blog-data.mjs)
     JSON.parse(fs.readFileSync(path.join(PUBLIC_DIR, 'herramientas.json'), 'utf8'))
         .forEach(h => allRoutes.set(h.loc, { ...h, changefreq: 'monthly', priority: '0.8' }));
+
+    // Los dos índices cambian cuando cambia lo que listan
+    for (const index of ['/blog', '/herramientas']) {
+        const dates = [...allRoutes.values()]
+            .filter(r => r.loc.startsWith(`${index}/`) && r.lastmod)
+            .map(r => r.lastmod.slice(0, 10)).sort();
+        allRoutes.get(index).lastmod = dates.at(-1);
+    }
 
     // Generate XML
     let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';

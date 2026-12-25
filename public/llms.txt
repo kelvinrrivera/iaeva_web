@@ -51,9 +51,9 @@ del equipo. Es una decisión de producto, no una limitación técnica.
 
 ## Precios
 
-Precios en USD al mes, sin permanencia. 14 días de prueba gratis: se pide la tarjeta al
+Precios en USD al mes, sin permanencia. En España se pagan en euros, con la misma cifra. 14 días de prueba gratis: se pide la tarjeta al
 empezar y el cobro es automático al terminar la prueba si no se cancela. El pago anual son
-10 cuotas (2 meses gratis): 390, 790 y 1.490 USD al año. Los mensajes de WhatsApp los
+10 cuotas (2 meses gratis): 390, 790 y 1.490 al año. Los mensajes de WhatsApp los
 factura Meta aparte.
 
 - Consulta: 39 USD
@@ -79,6 +79,8 @@ estética médica y consultorios que gestionan citas por WhatsApp.
 - [Asistente para clínicas dentales](https://iaeva.com/dental-clinic-assistant)
 - [Reducción del absentismo](https://iaeva.com/reduccion-absentismo)
 - [Calculadora de ROI](https://iaeva.com/calculadora-roi)
+- [Herramientas gratuitas](https://iaeva.com/herramientas): odontograma, historias clínicas, consentimientos y mensajes
+- [Guía de eficiencia clínica](https://iaeva.com/recursos/guia-eficiencia-clinica)
 - [Blog](https://iaeva.com/blog)
 
 <!-- blog:start -->
