@@ -6,7 +6,6 @@ import { cn } from '@/lib/utils';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import logo from "/logo/logo.svg";
-import LanguageSwitcher from './LanguageSwitcher';
 import { TFunction } from 'i18next';
 
 const Navbar = () => {
@@ -287,9 +286,6 @@ const Navbar = () => {
                 </motion.div>
               )
             ))}
-
-            {/* Selector de idioma */}
-            <LanguageSwitcher className="ml-2" />
           </nav>
 
           {/* Botón CTA */}
@@ -419,14 +415,6 @@ const Navbar = () => {
                   </motion.div>
                 )
               ))}
-            </motion.div>
-
-            {/* Versión móvil del selector de idioma */}
-            <motion.div
-              variants={menuItemVariants}
-              className="absolute bottom-8 w-full flex justify-center"
-            >
-              <LanguageSwitcher variant="mobile" />
             </motion.div>
           </motion.div>
         )}
