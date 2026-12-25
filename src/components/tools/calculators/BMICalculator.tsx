@@ -381,7 +381,7 @@ const BMICalculator = () => {
       doc.setFont("helvetica", "bold");
       doc.text("www.iaeva.com", 190, footer1Y, { align: 'right' });
       doc.setFont("helvetica", "normal");
-      doc.text("info@iaeva.com", 190, footer2Y, { align: 'right' });
+      doc.text("hola@iaeva.com", 190, footer2Y, { align: 'right' });
       
       // Guardar el PDF
       doc.save("IAEVA-Informe-IMC.pdf");

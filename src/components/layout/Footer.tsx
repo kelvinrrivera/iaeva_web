@@ -165,8 +165,8 @@ const Footer = () => {
               </li>
               <li className="mt-4 flex items-center">
                 <Mail className="mr-2 text-iaeva-light-blue flex-shrink-0" size={18} />
-                <a href="mailto:info@iaeva.com" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
-                  info@iaeva.com
+                <a href="mailto:hola@iaeva.com" className="text-gray-300 hover:text-iaeva-light-blue transition-colors">
+                  hola@iaeva.com
                 </a>
               </li>
             </ul>

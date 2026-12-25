@@ -29,7 +29,7 @@ export const organizationSchema = {
     "@type": "ContactPoint",
     "telephone": "+34-649-06-17-30",
     "contactType": "customer service",
-    "email": "info@iaeva.com",
+    "email": "hola@iaeva.com",
     "availableLanguage": ["Spanish"]
   }
 };

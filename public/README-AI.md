@@ -5,7 +5,7 @@ IAEVA es un asistente de WhatsApp con inteligencia artificial para clínicas y c
 - **Web:** https://iaeva.com
 - **Titular:** Kelvin Rivera (KelvinScale)
 - **Instagram:** https://www.instagram.com/iaeva.ia/
-- **Contacto:** info@iaeva.com
+- **Contacto:** hola@iaeva.com
 
 ## Qué hace
 

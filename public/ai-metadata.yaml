@@ -1,154 +1,42 @@
-website: "IAEVA - Inteligencia Artificial para Optimización Sanitaria"
+website: "IAEVA - Asistente de WhatsApp para clínicas"
 url: https://iaeva.com
-description: |
-  IAEVA ofrece soluciones de inteligencia artificial especializadas para el sector sanitario, 
-  con foco en optimización de agendas médicas, reducción de ausencias de pacientes y 
-  mejora de la eficiencia clínica en hospitales y centros de salud.
-
+description: "Asistente de WhatsApp con inteligencia artificial para clínicas y centros de salud: da citas, envía recordatorios, gestiona la lista de espera y pasa la conversación al equipo cuando hace falta"
 primaryLanguages:
   - es
-  - fr
-
 organization:
   name: IAEVA
   founded: 2024
   type: Software as a Service (SaaS)
-  industry: Healthcare Technology
   parent: KelvinScale (Kelvin Rivera, micro-entrepreneur)
-  mission: |
-    Transformar la gestión sanitaria mediante inteligencia artificial, mejorando 
-    la eficiencia operativa y la experiencia del paciente de forma simultánea.
   founder: Kelvin Rivera
   headquarters: Francia
-  contactEmail: info@iaeva.com
+  contactEmail: hola@iaeva.com
   socialMedia:
     instagram: https://www.instagram.com/iaeva.ia/
-
-solutions:
-  - name: IAEVA
-    description: |
-      Asistente de WhatsApp con inteligencia artificial para clínicas y centros de salud: da citas, envía recordatorios, gestiona la lista de espera y pasa la conversación al equipo cuando hace falta.
-    features:
-      - Da, cambia y cancela citas por WhatsApp a cualquier hora
-      - Recordatorios y confirmación de citas
-      - Lista de espera
-      - Bandeja compartida para el equipo
-      - Notas de voz
-      - Google Calendar y API pública
-
-medicalTools:
-  - name: Calculadora IMC Avanzada
-    url: https://iaeva.com/recursos/calculadora-imc
-    description: |
-      Herramienta que permite calcular el IMC con interpretación clínica
-      personalizada y recomendaciones específicas según el perfil del paciente.
-    status: available
-    features:
-      - Cálculo preciso según estándares de la OMS
-      - Interpretación médica según edad y género
-      - Estimación de grasa corporal
-      - Recomendaciones personalizadas
-      - Gráfico visual de rangos saludables
-    keywords:
-      - calculadora IMC avanzada
-      - índice de masa corporal
-      - calcular peso ideal
-      - grasa corporal estimada
-      - IMC profesional sanitario
-
-  - name: Conversor de Unidades Médicas
-    url: https://iaeva.com/recursos/conversor-unidades
-    description: |
-      Conversor para unidades médicas comunes, incluyendo valores de laboratorio,
-      dosis de medicamentos y unidades de insulina.
-    status: available
-    features:
-      - Conversión bidireccional entre sistemas de unidades
-      - Valores de laboratorio clínico
-      - Unidades de concentración y dosis
-      - Referencias de valores normales
-      - Interfaz intuitiva para profesionales
-    keywords:
-      - conversor unidades médicas
-      - unidades laboratorio médico
-      - conversor valores analítica
-      - conversión mg/dl a mmol/l
-      - unidades médicas internacionales
-
-keyPages:
-  - name: Inicio
-    url: https://iaeva.com
-    description: Página principal con información general sobre IAEVA
-    keywords: IA sanitaria, asistente virtual médico, optimización agenda médica
-
-  - name: Calculadora ROI
+features:
+  - "Da, cambia y cancela citas por WhatsApp a cualquier hora"
+  - "Recordatorios y confirmación de citas"
+  - "Lista de espera"
+  - "Bandeja compartida para el equipo"
+  - "Notas de voz"
+  - "Google Calendar y API pública"
+notIncluded:
+  - "Diagnósticos u opiniones médicas"
+  - "Triaje"
+  - "Historia clínica"
+resources:
+  - name: "Herramientas gratuitas"
+    url: https://iaeva.com/herramientas
+    description: "Odontograma, historias clínicas, consentimientos, presupuesto dental y mensajes, sin registro"
+  - name: "Calculadora ROI"
     url: https://iaeva.com/calculadora-roi
-    description: Calcula el retorno de inversión de implementar IAEVA
-    keywords: ROI asistente virtual sanitario, retorno inversión IA médica
-
-  - name: Recursos
-    url: https://iaeva.com/recursos
-    description: Herramientas médicas gratuitas para profesionales sanitarios
-    keywords: herramientas médicas gratuitas, calculadoras sanitarias, recursos clínicos
-
-  - name: Blog
+    description: "Estima el retorno de un asistente de WhatsApp en tu clínica"
+  - name: "Blog"
     url: https://iaeva.com/blog
-    description: Artículos sobre IA en salud y optimización sanitaria
-    keywords: blog IA salud, artículos optimización sanitaria, reducción ausencias
-
-  - name: Contacto
-    url: https://iaeva.com/contacto
-    description: Información de contacto y formulario de consulta
-    keywords: contacto IAEVA, solicitar demostración, consulta asistente virtual
-
-legalInformation:
-  spanish:
-    - name: Política de Privacidad
-      url: https://iaeva.com/politica-de-privacidad
-      updated: 2025-05-01
-      
-    - name: Términos y Condiciones
-      url: https://iaeva.com/terminos-y-condiciones
-      updated: 2025-05-01
-      
-    - name: Política de Cookies
-      url: https://iaeva.com/politica-de-cookies
-      updated: 2025-05-01
-      
-  french:
-    - name: Politique de Confidentialité
-      url: https://iaeva.com/politique-de-confidentialite
-      updated: 2025-05-01
-      
-    - name: Conditions d'Utilisation
-      url: https://iaeva.com/conditions-utilisation
-      updated: 2025-05-01
-      
-    - name: Politique des Cookies
-      url: https://iaeva.com/politique-des-cookies
-      updated: 2025-05-01
-
-keywords:
-  - IA en salud
-  - asistente virtual médico
-  - optimización agenda médica
-  - reducción ausencias pacientes
-  - eficiencia hospitalaria
-  - automatización sanitaria
-  - gestión citas médicas
-  - inteligencia artificial salud
-  - transformación digital clínicas
-  - software gestión hospitalaria
-  - calculadora IMC profesional
-  - herramientas médicas gratuitas
-  - recursos para médicos
-  - conversor unidades médicas
-  - interacciones medicamentosas
-  - CIE-10 buscador
-  - optimización sanitaria
-  - IA conversacional salud
-  - predicción ausencias pacientes
-  - análisis clínico IA
+    description: "Guías y comparativas de precios para clínicas"
+  - name: "Resumen para sistemas de IA"
+    url: https://iaeva.com/llms.txt
+    description: "Qué hace IAEVA, qué no hace, precios y todos los artículos"
 
 faq:
   - question: "¿Qué es IAEVA?"
@@ -162,7 +50,7 @@ faq:
 
 contact:
   website: https://iaeva.com/contacto
-  email: info@iaeva.com
+  email: hola@iaeva.com
   phone: "+34649061730"
   
   socialProfiles:
